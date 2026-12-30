@@ -1,0 +1,2132 @@
+{
+  "sha256": {
+    "before": "0656e26ed9532037b0bc04925893f1527a693aad64a8595c355cd858149df21a",
+    "reuse": "1f3391af9f73ae1ccc72a292551e3af83478ff6f51016f3cdab88f5059317dd9"
+  },
+  "blood": "blood 0.0.25 (store vintage #e480e909)",
+  "threads": "1",
+  "samples": [
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 4.940403645833333,
+        "count": 768,
+        "median_us": 8.652,
+        "p95_us": 13.749,
+        "roundtrips_per_second": 85452.11176869182
+      },
+      "pair": 1,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 3864
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 5.65895703125,
+        "count": 768,
+        "median_us": 8.821,
+        "p95_us": 15.458,
+        "roundtrips_per_second": 85318.06140034267
+      },
+      "pair": 1,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 139.76079947916665,
+        "count": 768,
+        "median_us": 90.0325,
+        "p95_us": 314.541,
+        "roundtrips_per_second": 5792.812896261778
+      },
+      "pair": 1,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 103.26372786458333,
+        "count": 768,
+        "median_us": 102.962,
+        "p95_us": 313.571,
+        "roundtrips_per_second": 6184.627660209277
+      },
+      "pair": 1,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 4.810096354166667,
+        "count": 768,
+        "median_us": 8.564,
+        "p95_us": 13.39,
+        "roundtrips_per_second": 96490.42464455905
+      },
+      "pair": 2,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.87207421875,
+        "count": 768,
+        "median_us": 13.809,
+        "p95_us": 20.7,
+        "roundtrips_per_second": 58190.10145459342
+      },
+      "pair": 2,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 3932
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 159.36754296875,
+        "count": 768,
+        "median_us": 142.4955,
+        "p95_us": 360.963,
+        "roundtrips_per_second": 3868.2966674886125
+      },
+      "pair": 2,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "quiet": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 149.04098046875,
+        "count": 768,
+        "median_us": 147.2975,
+        "p95_us": 811.316,
+        "roundtrips_per_second": 2545.9542335753026
+      },
+      "pair": 2,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 11.5985703125,
+        "count": 768,
+        "median_us": 13.897,
+        "p95_us": 74.262,
+        "roundtrips_per_second": 12077.769322815044
+      },
+      "pair": 3,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4580,
+        "private_dirty_kib": 3928
+      },
+      "burst": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "quiet": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.1479140625,
+        "count": 768,
+        "median_us": 13.765,
+        "p95_us": 41.506,
+        "roundtrips_per_second": 25995.038806226585
+      },
+      "pair": 3,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 148.2925234375,
+        "count": 768,
+        "median_us": 149.3685,
+        "p95_us": 461.635,
+        "roundtrips_per_second": 3503.3181143811744
+      },
+      "pair": 3,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 158.41512369791667,
+        "count": 768,
+        "median_us": 137.019,
+        "p95_us": 472.147,
+        "roundtrips_per_second": 3753.0442356517124
+      },
+      "pair": 3,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4580,
+        "private_dirty_kib": 3928
+      },
+      "burst": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "quiet": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 11.370395833333333,
+        "count": 768,
+        "median_us": 14.5595,
+        "p95_us": 89.798,
+        "roundtrips_per_second": 14341.69545058638
+      },
+      "pair": 4,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.41923828125,
+        "count": 768,
+        "median_us": 12.7495,
+        "p95_us": 15.842,
+        "roundtrips_per_second": 67069.05186804339
+      },
+      "pair": 4,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 136.28656119791665,
+        "count": 768,
+        "median_us": 136.6875,
+        "p95_us": 414.033,
+        "roundtrips_per_second": 4092.259674657363
+      },
+      "pair": 4,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 186.27473046875,
+        "count": 768,
+        "median_us": 181.759,
+        "p95_us": 3160.356,
+        "roundtrips_per_second": 1248.673546529481
+      },
+      "pair": 4,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 10.407790364583335,
+        "count": 768,
+        "median_us": 14.756,
+        "p95_us": 70.43,
+        "roundtrips_per_second": 17018.411528059238
+      },
+      "pair": 5,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 11.013897135416666,
+        "count": 768,
+        "median_us": 14.312,
+        "p95_us": 135.43,
+        "roundtrips_per_second": 12967.697179281031
+      },
+      "pair": 5,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 156.68191536458335,
+        "count": 768,
+        "median_us": 159.036,
+        "p95_us": 804.814,
+        "roundtrips_per_second": 3108.8688466519193
+      },
+      "pair": 5,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 3932
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 276.66323828125,
+        "count": 768,
+        "median_us": 147.2515,
+        "p95_us": 610.814,
+        "roundtrips_per_second": 1797.4669183410567
+      },
+      "pair": 5,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 3864
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 3996
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.621684895833333,
+        "count": 768,
+        "median_us": 13.3185,
+        "p95_us": 17.253,
+        "roundtrips_per_second": 42359.31921293517
+      },
+      "pair": 6,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.934385416666667,
+        "count": 768,
+        "median_us": 14.371,
+        "p95_us": 17.487,
+        "roundtrips_per_second": 60604.721486583316
+      },
+      "pair": 6,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 140.11392578125,
+        "count": 768,
+        "median_us": 142.782,
+        "p95_us": 461.926,
+        "roundtrips_per_second": 3680.534776335555
+      },
+      "pair": 6,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "quiet": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 171.63548958333334,
+        "count": 768,
+        "median_us": 158.208,
+        "p95_us": 905.08,
+        "roundtrips_per_second": 2670.1055586598236
+      },
+      "pair": 6,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.744548177083335,
+        "count": 768,
+        "median_us": 13.172,
+        "p95_us": 22.655,
+        "roundtrips_per_second": 56125.306177064966
+      },
+      "pair": 7,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 12.14608203125,
+        "count": 768,
+        "median_us": 13.972,
+        "p95_us": 35.062,
+        "roundtrips_per_second": 27335.4960171684
+      },
+      "pair": 7,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 399.6863893229167,
+        "count": 768,
+        "median_us": 269.1315,
+        "p95_us": 2619.774,
+        "roundtrips_per_second": 806.7904772725699
+      },
+      "pair": 7,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 3864
+      },
+      "burst": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 4120
+      },
+      "quiet": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 4120
+      },
+      "resumed": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 4120
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 144.18946484375,
+        "count": 768,
+        "median_us": 149.7375,
+        "p95_us": 435.052,
+        "roundtrips_per_second": 3532.4744330263547
+      },
+      "pair": 7,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4580,
+        "private_dirty_kib": 3928
+      },
+      "burst": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "quiet": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 4060
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.7308515625,
+        "count": 768,
+        "median_us": 13.743,
+        "p95_us": 45.234,
+        "roundtrips_per_second": 50935.66089849047
+      },
+      "pair": 8,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.62953515625,
+        "count": 768,
+        "median_us": 14.449,
+        "p95_us": 22.027,
+        "roundtrips_per_second": 36070.93236127181
+      },
+      "pair": 8,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 4124
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 147.47920572916667,
+        "count": 768,
+        "median_us": 151.917,
+        "p95_us": 2127.816,
+        "roundtrips_per_second": 2208.6479143198526
+      },
+      "pair": 8,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21160,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21160,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21160,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 141.93873567708334,
+        "count": 768,
+        "median_us": 148.8085,
+        "p95_us": 4050.226,
+        "roundtrips_per_second": 1408.890615644143
+      },
+      "pair": 8,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4640,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.121256510416668,
+        "count": 768,
+        "median_us": 14.634,
+        "p95_us": 37.437,
+        "roundtrips_per_second": 12114.641992926752
+      },
+      "pair": 9,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 3868
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 4000
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.915897135416666,
+        "count": 768,
+        "median_us": 13.938,
+        "p95_us": 46.902,
+        "roundtrips_per_second": 26448.627123397724
+      },
+      "pair": 9,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4580,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21096,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21096,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21096,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 140.87866536458336,
+        "count": 768,
+        "median_us": 149.276,
+        "p95_us": 3938.984,
+        "roundtrips_per_second": 1255.3109378059924
+      },
+      "pair": 9,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 3932
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 4188
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 147.91270442708336,
+        "count": 768,
+        "median_us": 151.708,
+        "p95_us": 642.337,
+        "roundtrips_per_second": 2246.8872449137875
+      },
+      "pair": 9,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2860
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": -384,
+      "echo": {
+        "server_main_thread_us": 9.386575520833334,
+        "count": 768,
+        "median_us": 15.056,
+        "p95_us": 27.155,
+        "roundtrips_per_second": 20184.81723278771
+      },
+      "pair": 10,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4576,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4708,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4708,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4708,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.988830729166667,
+        "count": 768,
+        "median_us": 13.637,
+        "p95_us": 20.509,
+        "roundtrips_per_second": 31138.25653495914
+      },
+      "pair": 10,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 163.0683828125,
+        "count": 768,
+        "median_us": 158.0035,
+        "p95_us": 3537.012,
+        "roundtrips_per_second": 1556.1846422966341
+      },
+      "pair": 10,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "quiet": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 139.59064453125,
+        "count": 768,
+        "median_us": 142.838,
+        "p95_us": 758.89,
+        "roundtrips_per_second": 2188.4693754571745
+      },
+      "pair": 10,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.131658854166666,
+        "count": 768,
+        "median_us": 14.532,
+        "p95_us": 36.723,
+        "roundtrips_per_second": 27894.172994430755
+      },
+      "pair": 11,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 10.262709635416666,
+        "count": 768,
+        "median_us": 14.8325,
+        "p95_us": 85.827,
+        "roundtrips_per_second": 23372.52298807846
+      },
+      "pair": 11,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 138.79502734375,
+        "count": 768,
+        "median_us": 143.2275,
+        "p95_us": 399.228,
+        "roundtrips_per_second": 2762.072407095177
+      },
+      "pair": 11,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 236.30582552083334,
+        "count": 768,
+        "median_us": 162.1715,
+        "p95_us": 4130.871,
+        "roundtrips_per_second": 876.6781213072325
+      },
+      "pair": 11,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.257059895833335,
+        "count": 768,
+        "median_us": 15.2525,
+        "p95_us": 18.883,
+        "roundtrips_per_second": 31824.989080879397
+      },
+      "pair": 12,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4644,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.08194921875,
+        "count": 768,
+        "median_us": 14.0485,
+        "p95_us": 18.998,
+        "roundtrips_per_second": 24313.238852973573
+      },
+      "pair": 12,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 151.14088151041665,
+        "count": 768,
+        "median_us": 159.453,
+        "p95_us": 3399.933,
+        "roundtrips_per_second": 1573.5022000050085
+      },
+      "pair": 12,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 156.6198359375,
+        "count": 768,
+        "median_us": 152.593,
+        "p95_us": 3365.584,
+        "roundtrips_per_second": 1737.7002398030857
+      },
+      "pair": 12,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.988661458333334,
+        "count": 768,
+        "median_us": 14.4035,
+        "p95_us": 45.151,
+        "roundtrips_per_second": 25667.807502673397
+      },
+      "pair": 13,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.562872395833335,
+        "count": 768,
+        "median_us": 15.0285,
+        "p95_us": 39.872,
+        "roundtrips_per_second": 26405.351787190193
+      },
+      "pair": 13,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "quiet": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 160.26372395833334,
+        "count": 768,
+        "median_us": 182.047,
+        "p95_us": 2032.281,
+        "roundtrips_per_second": 1776.1746568045494
+      },
+      "pair": 13,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4776,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 146.69535677083334,
+        "count": 768,
+        "median_us": 151.871,
+        "p95_us": 1820.645,
+        "roundtrips_per_second": 2113.6329066531393
+      },
+      "pair": 13,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.770858072916665,
+        "count": 768,
+        "median_us": 14.111,
+        "p95_us": 41.701,
+        "roundtrips_per_second": 24602.008062026787
+      },
+      "pair": 14,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.1135234375,
+        "count": 768,
+        "median_us": 14.261,
+        "p95_us": 36.339,
+        "roundtrips_per_second": 13153.390836258679
+      },
+      "pair": 14,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 131.92086328125,
+        "count": 768,
+        "median_us": 137.15,
+        "p95_us": 353.212,
+        "roundtrips_per_second": 4998.499246160578
+      },
+      "pair": 14,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4512,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "quiet": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed": {
+        "rss_kib": 21028,
+        "private_dirty_kib": 18860
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 169.7579609375,
+        "count": 768,
+        "median_us": 176.796,
+        "p95_us": 2057.478,
+        "roundtrips_per_second": 1683.8260711592134
+      },
+      "pair": 14,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4640,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4772,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 8.57830078125,
+        "count": 768,
+        "median_us": 13.7105,
+        "p95_us": 72.427,
+        "roundtrips_per_second": 24863.56201281542
+      },
+      "pair": 15,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2344
+      },
+      "burst": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "quiet": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed": {
+        "rss_kib": 4648,
+        "private_dirty_kib": 2476
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 7.837834635416667,
+        "count": 768,
+        "median_us": 13.612,
+        "p95_us": 17.36,
+        "roundtrips_per_second": 63059.22468190603
+      },
+      "pair": 15,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 133.99836458333334,
+        "count": 768,
+        "median_us": 138.981,
+        "p95_us": 407.701,
+        "roundtrips_per_second": 3788.2135673665366
+      },
+      "pair": 15,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 122.62258072916667,
+        "count": 768,
+        "median_us": 133.411,
+        "p95_us": 288.878,
+        "roundtrips_per_second": 4737.663277503982
+      },
+      "pair": 15,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4520,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4652,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.095627604166665,
+        "count": 768,
+        "median_us": 15.403,
+        "p95_us": 35.143,
+        "roundtrips_per_second": 32795.50274587606
+      },
+      "pair": 16,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 512,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4580,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 2480
+      },
+      "quiet": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 2480
+      },
+      "resumed": {
+        "rss_kib": 4712,
+        "private_dirty_kib": 2480
+      },
+      "resumed_delta_kib": 132,
+      "echo": {
+        "server_main_thread_us": 9.344216145833334,
+        "count": 768,
+        "median_us": 14.128,
+        "p95_us": 43.234,
+        "roundtrips_per_second": 28444.44760493862
+      },
+      "pair": 16,
+      "mode": "before"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4584,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "quiet": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed": {
+        "rss_kib": 4840,
+        "private_dirty_kib": 2604
+      },
+      "resumed_delta_kib": 256,
+      "echo": {
+        "server_main_thread_us": 144.22358854166666,
+        "count": 768,
+        "median_us": 152.5975,
+        "p95_us": 968.468,
+        "roundtrips_per_second": 1918.653963515261
+      },
+      "pair": 16,
+      "mode": "reuse"
+    },
+    {
+      "binary": "chat",
+      "connections": 128,
+      "payload_bytes": 61440,
+      "wait_ms": 25,
+      "warm": {
+        "rss_kib": 4516,
+        "private_dirty_kib": 2348
+      },
+      "burst": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "quiet": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed": {
+        "rss_kib": 21032,
+        "private_dirty_kib": 18864
+      },
+      "resumed_delta_kib": 16516,
+      "echo": {
+        "server_main_thread_us": 156.17978515625,
+        "count": 768,
+        "median_us": 164.9155,
+        "p95_us": 2499.776,
+        "roundtrips_per_second": 1575.1981862364075
+      },
+      "pair": 16,
+      "mode": "before"
+    }
+  ],
+  "summary": [
+    {
+      "payload_bytes": 512,
+      "metric": "resumed_delta_kib",
+      "before": 132.0,
+      "reuse": 132.0,
+      "median_paired_change": 0.0,
+      "lower": 1,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 512,
+      "metric": "server_main_thread_us",
+      "before": 8.349778645833334,
+      "reuse": 9.005762369791665,
+      "median_paired_change": 0.39060872395833357,
+      "lower": 7,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 512,
+      "metric": "median_us",
+      "before": 14.08825,
+      "reuse": 14.0415,
+      "median_paired_change": 0.03525000000000045,
+      "lower": 8,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 512,
+      "metric": "p95_us",
+      "before": 29.497,
+      "reuse": 37.5075,
+      "median_paired_change": 3.5355000000000008,
+      "lower": 7,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 61440,
+      "metric": "resumed_delta_kib",
+      "before": 16516.0,
+      "reuse": 256.0,
+      "median_paired_change": -16260.0,
+      "lower": 16,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 61440,
+      "metric": "server_main_thread_us",
+      "before": 152.6103828125,
+      "reuse": 147.08728125,
+      "median_paired_change": -8.42736914062501,
+      "lower": 9,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 61440,
+      "metric": "median_us",
+      "before": 150.98075,
+      "reuse": 148.49450000000002,
+      "median_paired_change": -8.67725,
+      "lower": 10,
+      "pairs": 16
+    },
+    {
+      "payload_bytes": 61440,
+      "metric": "p95_us",
+      "before": 1468.6805,
+      "reuse": 541.4805,
+      "median_paired_change": -327.395,
+      "lower": 12,
+      "pairs": 16
+    }
+  ]
+}

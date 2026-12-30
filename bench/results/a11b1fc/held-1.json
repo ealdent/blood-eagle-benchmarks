@@ -1,0 +1,447 @@
+{
+  "binary_sha256": "547a2ed1eb400d509f36b744b96f362e76fe6a93f709eb2309bbc786a1026cb4",
+  "rounds": 20,
+  "hold_ms": 120,
+  "samples": [
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1453314,
+      "elapsed_ns": 128888441,
+      "wait_ns": 120541124,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1995973,
+      "elapsed_ns": 2113123,
+      "wait_ns": 120337918,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 4847653,
+      "elapsed_ns": 2336120,
+      "wait_ns": 120411042,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1523817,
+      "elapsed_ns": 124981383,
+      "wait_ns": 120246999,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1903567,
+      "elapsed_ns": 125487709,
+      "wait_ns": 120269736,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1982470,
+      "elapsed_ns": 1851665,
+      "wait_ns": 120551705,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1957698,
+      "elapsed_ns": 3058461,
+      "wait_ns": 120304276,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 2009575,
+      "elapsed_ns": 126504500,
+      "wait_ns": 120230609,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 2643309,
+      "elapsed_ns": 124703490,
+      "wait_ns": 120237172,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 2326258,
+      "elapsed_ns": 5163185,
+      "wait_ns": 122503860,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1015120,
+      "elapsed_ns": 2518766,
+      "wait_ns": 120541453,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 940840,
+      "elapsed_ns": 126382205,
+      "wait_ns": 122129875,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1769939,
+      "elapsed_ns": 125266211,
+      "wait_ns": 120318914,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1003331,
+      "elapsed_ns": 1776726,
+      "wait_ns": 120315866,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 2274202,
+      "elapsed_ns": 3538258,
+      "wait_ns": 120307754,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1567753,
+      "elapsed_ns": 125627631,
+      "wait_ns": 120245970,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1913182,
+      "elapsed_ns": 126776271,
+      "wait_ns": 120441603,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1400697,
+      "elapsed_ns": 1724366,
+      "wait_ns": 120284833,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1017277,
+      "elapsed_ns": 1977699,
+      "wait_ns": 129438364,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1916761,
+      "elapsed_ns": 124167713,
+      "wait_ns": 120379387,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 947248,
+      "elapsed_ns": 125167823,
+      "wait_ns": 120321047,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 891482,
+      "elapsed_ns": 1438851,
+      "wait_ns": 120386388,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1911686,
+      "elapsed_ns": 1695843,
+      "wait_ns": 120329661,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1082887,
+      "elapsed_ns": 124516823,
+      "wait_ns": 120290771,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1001798,
+      "elapsed_ns": 125739761,
+      "wait_ns": 120312846,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 2189533,
+      "elapsed_ns": 1666522,
+      "wait_ns": 120220847,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 841856,
+      "elapsed_ns": 1478370,
+      "wait_ns": 120416540,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 5104581,
+      "elapsed_ns": 130219532,
+      "wait_ns": 120562327,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 2248754,
+      "elapsed_ns": 124864957,
+      "wait_ns": 120328486,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1414676,
+      "elapsed_ns": 2002292,
+      "wait_ns": 121078215,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 929191,
+      "elapsed_ns": 1816860,
+      "wait_ns": 122243793,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 754175,
+      "elapsed_ns": 127735219,
+      "wait_ns": 121278275,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 930526,
+      "elapsed_ns": 125436351,
+      "wait_ns": 120282139,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 1242119,
+      "elapsed_ns": 2118710,
+      "wait_ns": 120255520,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 998328,
+      "elapsed_ns": 1568578,
+      "wait_ns": 120287529,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 1748895,
+      "elapsed_ns": 125054292,
+      "wait_ns": 120307132,
+      "before_release": false
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 2027567,
+      "elapsed_ns": 135321363,
+      "wait_ns": 120292621,
+      "before_release": false
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 795803,
+      "elapsed_ns": 2181753,
+      "wait_ns": 120450718,
+      "before_release": true
+    },
+    {
+      "per_book": 2,
+      "duplicates": [
+        412,
+        503
+      ],
+      "read_ns": 736927,
+      "elapsed_ns": 1792139,
+      "wait_ns": 120367695,
+      "before_release": true
+    },
+    {
+      "per_book": 0,
+      "duplicates": [
+        412,
+        412
+      ],
+      "read_ns": 2201370,
+      "elapsed_ns": 125779232,
+      "wait_ns": 120374451,
+      "before_release": false
+    }
+  ]
+}

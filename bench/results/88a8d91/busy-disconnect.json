@@ -1,0 +1,679 @@
+{
+  "sha256": "fb7c1db055c5a799954841034536d1a35a8bd18e456306e231e3d0e0a5f50c85",
+  "pairs": 16,
+  "delay_ms": 200,
+  "workers": 1,
+  "max_in_flight": 2,
+  "samples": [
+    {
+      "pair": 1,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 31967454,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 7478063,
+      "other_delay_ms": 4
+    },
+    {
+      "pair": 1,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 217245996,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 211128891,
+      "other_delay_ms": 209
+    },
+    {
+      "pair": 1,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 217327091,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 231019354,
+      "other_delay_ms": 209
+    },
+    {
+      "pair": 1,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 817384,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1887505,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 2,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 210666364,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 207871052,
+      "other_delay_ms": 207
+    },
+    {
+      "pair": 2,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 3209313,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1794755,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 2,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 27484350,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 30544132,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 2,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 219936640,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 211408211,
+      "other_delay_ms": 210
+    },
+    {
+      "pair": 3,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 14160319,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 3202835,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 3,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 272419317,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 213691405,
+      "other_delay_ms": 212
+    },
+    {
+      "pair": 3,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 234304889,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 235392320,
+      "other_delay_ms": 209
+    },
+    {
+      "pair": 3,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 73743219,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 68769729,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 4,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 204452302,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 206190262,
+      "other_delay_ms": 201
+    },
+    {
+      "pair": 4,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 2753087,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 3923732,
+      "other_delay_ms": 3
+    },
+    {
+      "pair": 4,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 746641,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 2373675,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 4,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 217137119,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 210360536,
+      "other_delay_ms": 209
+    },
+    {
+      "pair": 5,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 402323,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1410727,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 5,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 232258558,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 232198478,
+      "other_delay_ms": 228
+    },
+    {
+      "pair": 5,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 200095083,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 200266393,
+      "other_delay_ms": 197
+    },
+    {
+      "pair": 5,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 31640670,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 4017154,
+      "other_delay_ms": 4
+    },
+    {
+      "pair": 6,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 207618039,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 203835715,
+      "other_delay_ms": 203
+    },
+    {
+      "pair": 6,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 30914570,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 27903185,
+      "other_delay_ms": 23
+    },
+    {
+      "pair": 6,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 927457,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1323980,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 6,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 205419613,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 206653992,
+      "other_delay_ms": 205
+    },
+    {
+      "pair": 7,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 316919,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 3626770,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 7,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 204136596,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 203894638,
+      "other_delay_ms": 200
+    },
+    {
+      "pair": 7,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 213352158,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 206273645,
+      "other_delay_ms": 207
+    },
+    {
+      "pair": 7,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 7870496,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 498893,
+      "other_delay_ms": 9
+    },
+    {
+      "pair": 8,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 265997911,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 236175543,
+      "other_delay_ms": 232
+    },
+    {
+      "pair": 8,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 1488526,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 2083712,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 8,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 2390015,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1933359,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 8,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 215538989,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 209737141,
+      "other_delay_ms": 208
+    },
+    {
+      "pair": 9,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 352214,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 2682623,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 9,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 200160114,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 201438990,
+      "other_delay_ms": 197
+    },
+    {
+      "pair": 9,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 207475330,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 203472553,
+      "other_delay_ms": 203
+    },
+    {
+      "pair": 9,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 2322560,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 3349969,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 10,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 213300492,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 212837943,
+      "other_delay_ms": 213
+    },
+    {
+      "pair": 10,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 4004781,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 2681574,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 10,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 2068821,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 4129053,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 10,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 202099504,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 200563340,
+      "other_delay_ms": 196
+    },
+    {
+      "pair": 11,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 15710703,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 7862893,
+      "other_delay_ms": 4
+    },
+    {
+      "pair": 11,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 240446569,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 221573686,
+      "other_delay_ms": 219
+    },
+    {
+      "pair": 11,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 272661176,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 263864600,
+      "other_delay_ms": 263
+    },
+    {
+      "pair": 11,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 4466653,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 4169980,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 12,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 428798745,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 289387237,
+      "other_delay_ms": 289
+    },
+    {
+      "pair": 12,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 91248506,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 130844084,
+      "other_delay_ms": 5
+    },
+    {
+      "pair": 12,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 2760826,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 11176,
+      "other_delay_ms": 3
+    },
+    {
+      "pair": 12,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 203314487,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 204628603,
+      "other_delay_ms": 198
+    },
+    {
+      "pair": 13,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 9953887,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1902019,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 13,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 196418151,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 200454649,
+      "other_delay_ms": 191
+    },
+    {
+      "pair": 13,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 207398758,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 200324470,
+      "other_delay_ms": 200
+    },
+    {
+      "pair": 13,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 524189,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1511369,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 14,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 212382626,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 215052301,
+      "other_delay_ms": 211
+    },
+    {
+      "pair": 14,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 352484,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1827413,
+      "other_delay_ms": 1
+    },
+    {
+      "pair": 14,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 665620,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 1025151,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 14,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 208765319,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 207124435,
+      "other_delay_ms": 203
+    },
+    {
+      "pair": 15,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 6814631,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 13742290,
+      "other_delay_ms": 2
+    },
+    {
+      "pair": 15,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 211291553,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 200279226,
+      "other_delay_ms": 200
+    },
+    {
+      "pair": 15,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 226689766,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 206407155,
+      "other_delay_ms": 205
+    },
+    {
+      "pair": 15,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 1875143,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 3377633,
+      "other_delay_ms": 0
+    },
+    {
+      "pair": 16,
+      "mode": "serve",
+      "close": "reset",
+      "elapsed_ns": 270894041,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 245848784,
+      "other_delay_ms": 239
+    },
+    {
+      "pair": 16,
+      "mode": "linked",
+      "close": "reset",
+      "elapsed_ns": 7527894,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 5493835,
+      "other_delay_ms": 3
+    },
+    {
+      "pair": 16,
+      "mode": "linked",
+      "close": "ordinary",
+      "elapsed_ns": 17123316,
+      "abandoned_status": 499,
+      "abandoned_stage": "catalog.cancelled",
+      "abandoned_ns": 11361082,
+      "other_delay_ms": 4
+    },
+    {
+      "pair": 16,
+      "mode": "serve",
+      "close": "ordinary",
+      "elapsed_ns": 237381770,
+      "abandoned_status": 200,
+      "abandoned_stage": "render",
+      "abandoned_ns": 229454376,
+      "other_delay_ms": 229
+    }
+  ],
+  "summary": [
+    {
+      "close": "reset",
+      "mode": "serve",
+      "cancelled": 0,
+      "median_ms": 212.841559,
+      "median_other_delay_ms": 210.0
+    },
+    {
+      "close": "reset",
+      "mode": "linked",
+      "cancelled": 16,
+      "median_ms": 5.409706,
+      "median_other_delay_ms": 1.0
+    },
+    {
+      "close": "ordinary",
+      "mode": "serve",
+      "cancelled": 0,
+      "median_ms": 214.4455735,
+      "median_other_delay_ms": 206.0
+    },
+    {
+      "close": "ordinary",
+      "mode": "linked",
+      "cancelled": 16,
+      "median_ms": 2.3562875,
+      "median_other_delay_ms": 0.0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "node": "v24.22.3",
+  "streams": 2,
+  "workers": 2,
+  "delay_ms": 20,
+  "rows": [
+    {
+      "tls": false,
+      "elapsed_ms": 2603,
+      "fast_first": 120,
+      "delayed_ms": {
+        "count": 120,
+        "p50": 20.924,
+        "p95": 23.104,
+        "p99": 40.214
+      },
+      "fast_ms": {
+        "count": 120,
+        "p50": 0.844,
+        "p95": 3.271,
+        "p99": 7.468
+      }
+    },
+    {
+      "tls": true,
+      "elapsed_ms": 2662,
+      "fast_first": 120,
+      "delayed_ms": {
+        "count": 120,
+        "p50": 20.983,
+        "p95": 23.436,
+        "p99": 39.623
+      },
+      "fast_ms": {
+        "count": 120,
+        "p50": 0.815,
+        "p95": 2.875,
+        "p99": 7.208
+      }
+    },
+    {
+      "tls": true,
+      "connections": 2,
+      "delayed_protocol": "http/1.1",
+      "fast_protocol": "h2",
+      "elapsed_ms": 2601,
+      "fast_first": 120,
+      "delayed_ms": {
+        "count": 120,
+        "p50": 21.263,
+        "p95": 23.854,
+        "p99": 25.069
+      },
+      "fast_ms": {
+        "count": 120,
+        "p50": 0.994,
+        "p95": 3.472,
+        "p99": 4.533
+      }
+    },
+    {
+      "tls": true,
+      "connections": 2,
+      "delayed_protocol": "h2",
+      "fast_protocol": "http/1.1",
+      "elapsed_ms": 2569,
+      "fast_first": 120,
+      "delayed_ms": {
+        "count": 120,
+        "p50": 21.14,
+        "p95": 23.094,
+        "p99": 23.696
+      },
+      "fast_ms": {
+        "count": 120,
+        "p50": 1.039,
+        "p95": 2.989,
+        "p99": 3.461
+      }
+    }
+  ]
+}

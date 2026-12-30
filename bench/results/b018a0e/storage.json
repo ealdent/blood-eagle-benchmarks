@@ -1,0 +1,1380 @@
+{
+  "sha256": "455967b275362c69582cc2e5189adc7c750db265c02dafdca481fcf2f2566d6b",
+  "postgres": "17.12 (Debian 17.12-0+deb13u1)",
+  "runtime_threads": "4",
+  "split": false,
+  "clock_ticks": 100,
+  "rounds": 4,
+  "warmup_ms": 200,
+  "duration_ms": 1100,
+  "rows": [
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100053655,
+      "responses": 6646,
+      "rps": 6041.5,
+      "latency_ns": {
+        "p50": 131777,
+        "p95": 332351,
+        "p99": 731921,
+        "max": 4472148
+      },
+      "server_cpu_ns_per_response": 100813,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.179
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100421366,
+      "responses": 3434,
+      "rps": 3120.6,
+      "latency_ns": {
+        "p50": 223054,
+        "p95": 639664,
+        "p99": 1634508,
+        "max": 19147760
+      },
+      "server_cpu_ns_per_response": 177635,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 40769,
+      "client_cpu_cores": 0.135
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100463551,
+      "responses": 5679,
+      "rps": 5160.6,
+      "latency_ns": {
+        "p50": 156769,
+        "p95": 310009,
+        "p99": 529089,
+        "max": 55487634
+      },
+      "server_cpu_ns_per_response": 112696,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.138
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100201864,
+      "responses": 3516,
+      "rps": 3195.8,
+      "latency_ns": {
+        "p50": 210021,
+        "p95": 641077,
+        "p99": 1680129,
+        "max": 22634071
+      },
+      "server_cpu_ns_per_response": 159272,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 42662,
+      "client_cpu_cores": 0.129
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100195486,
+      "responses": 5940,
+      "rps": 5399.0,
+      "latency_ns": {
+        "p50": 139245,
+        "p95": 337338,
+        "p99": 843509,
+        "max": 12377439
+      },
+      "server_cpu_ns_per_response": 121212,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.169
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100154833,
+      "responses": 3656,
+      "rps": 3323.2,
+      "latency_ns": {
+        "p50": 252877,
+        "p95": 497492,
+        "p99": 1073004,
+        "max": 9833141
+      },
+      "server_cpu_ns_per_response": 169584,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 41028,
+      "client_cpu_cores": 0.117
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100722491,
+      "responses": 29104,
+      "rps": 26440.8,
+      "latency_ns": {
+        "p50": 245034,
+        "p95": 639194,
+        "p99": 1135436,
+        "max": 4193156
+      },
+      "server_cpu_ns_per_response": 69063,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.465
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100582602,
+      "responses": 11271,
+      "rps": 10240.9,
+      "latency_ns": {
+        "p50": 706625,
+        "p95": 1184342,
+        "p99": 2352851,
+        "max": 9851066
+      },
+      "server_cpu_ns_per_response": 119776,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 33715,
+      "client_cpu_cores": 0.264
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100148474,
+      "responses": 36388,
+      "rps": 33075.5,
+      "latency_ns": {
+        "p50": 207564,
+        "p95": 443824,
+        "p99": 748124,
+        "max": 6199505
+      },
+      "server_cpu_ns_per_response": 73925,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.466
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100604951,
+      "responses": 16613,
+      "rps": 15094.4,
+      "latency_ns": {
+        "p50": 449873,
+        "p95": 1014702,
+        "p99": 1686598,
+        "max": 33204291
+      },
+      "server_cpu_ns_per_response": 116776,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 40932,
+      "client_cpu_cores": 0.303
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1102962585,
+      "responses": 32771,
+      "rps": 29711.8,
+      "latency_ns": {
+        "p50": 233290,
+        "p95": 486786,
+        "p99": 788277,
+        "max": 6556724
+      },
+      "server_cpu_ns_per_response": 81474,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.417
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100304557,
+      "responses": 14918,
+      "rps": 13558.1,
+      "latency_ns": {
+        "p50": 445263,
+        "p95": 1060675,
+        "p99": 1973365,
+        "max": 105611777
+      },
+      "server_cpu_ns_per_response": 140770,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 52286,
+      "client_cpu_cores": 0.3
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1100696679,
+      "responses": 45876,
+      "rps": 41679.1,
+      "latency_ns": {
+        "p50": 307099,
+        "p95": 754875,
+        "p99": 1336735,
+        "max": 27360309
+      },
+      "server_cpu_ns_per_response": 57328,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.504
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1101812255,
+      "responses": 12812,
+      "rps": 11628.1,
+      "latency_ns": {
+        "p50": 1249061,
+        "p95": 2256213,
+        "p99": 3408210,
+        "max": 4986752
+      },
+      "server_cpu_ns_per_response": 96784,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 30440,
+      "client_cpu_cores": 0.323
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100646018,
+      "responses": 43854,
+      "rps": 39843.9,
+      "latency_ns": {
+        "p50": 355288,
+        "p95": 722982,
+        "p99": 1197687,
+        "max": 12102084
+      },
+      "server_cpu_ns_per_response": 65900,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.577
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100749002,
+      "responses": 19766,
+      "rps": 17956.9,
+      "latency_ns": {
+        "p50": 832080,
+        "p95": 1396022,
+        "p99": 2203266,
+        "max": 45898812
+      },
+      "server_cpu_ns_per_response": 95113,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 33391,
+      "client_cpu_cores": 0.411
+    },
+    {
+      "round": 1,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100289912,
+      "responses": 40053,
+      "rps": 36402.2,
+      "latency_ns": {
+        "p50": 403458,
+        "p95": 764301,
+        "p99": 1156806,
+        "max": 5876842
+      },
+      "server_cpu_ns_per_response": 71655,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.485
+    },
+    {
+      "round": 1,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100762072,
+      "responses": 22938,
+      "rps": 20838.3,
+      "latency_ns": {
+        "p50": 678836,
+        "p95": 1281662,
+        "p99": 2029319,
+        "max": 60999436
+      },
+      "server_cpu_ns_per_response": 105066,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 40544,
+      "client_cpu_cores": 0.38
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100077145,
+      "responses": 4289,
+      "rps": 3898.8,
+      "latency_ns": {
+        "p50": 218318,
+        "p95": 468475,
+        "p99": 896394,
+        "max": 3489040
+      },
+      "server_cpu_ns_per_response": 149219,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 41968,
+      "client_cpu_cores": 0.103
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100177755,
+      "responses": 6875,
+      "rps": 6249.0,
+      "latency_ns": {
+        "p50": 121166,
+        "p95": 291439,
+        "p99": 543731,
+        "max": 24990221
+      },
+      "server_cpu_ns_per_response": 100364,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.163
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100202976,
+      "responses": 3371,
+      "rps": 3064.0,
+      "latency_ns": {
+        "p50": 249253,
+        "p95": 603386,
+        "p99": 1848667,
+        "max": 10621874
+      },
+      "server_cpu_ns_per_response": 180955,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 38564,
+      "client_cpu_cores": 0.095
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100037176,
+      "responses": 6959,
+      "rps": 6326.1,
+      "latency_ns": {
+        "p50": 119161,
+        "p95": 310589,
+        "p99": 635245,
+        "max": 25251196
+      },
+      "server_cpu_ns_per_response": 94841,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.169
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100057661,
+      "responses": 5284,
+      "rps": 4803.4,
+      "latency_ns": {
+        "p50": 171432,
+        "p95": 366819,
+        "p99": 619183,
+        "max": 4403907
+      },
+      "server_cpu_ns_per_response": 117335,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 24603,
+      "client_cpu_cores": 0.167
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100018747,
+      "responses": 6336,
+      "rps": 5759.9,
+      "latency_ns": {
+        "p50": 131893,
+        "p95": 309350,
+        "p99": 797615,
+        "max": 24075842
+      },
+      "server_cpu_ns_per_response": 101010,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.151
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100790019,
+      "responses": 18494,
+      "rps": 16800.7,
+      "latency_ns": {
+        "p50": 435391,
+        "p95": 810680,
+        "p99": 1144626,
+        "max": 5318896
+      },
+      "server_cpu_ns_per_response": 123283,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 47583,
+      "client_cpu_cores": 0.323
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100256999,
+      "responses": 27138,
+      "rps": 24665.1,
+      "latency_ns": {
+        "p50": 253322,
+        "p95": 598391,
+        "p99": 1246244,
+        "max": 28233176
+      },
+      "server_cpu_ns_per_response": 85489,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.409
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100349655,
+      "responses": 17680,
+      "rps": 16067.6,
+      "latency_ns": {
+        "p50": 440901,
+        "p95": 836315,
+        "p99": 1571414,
+        "max": 6556425
+      },
+      "server_cpu_ns_per_response": 114253,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 37896,
+      "client_cpu_cores": 0.354
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100317815,
+      "responses": 33667,
+      "rps": 30597.5,
+      "latency_ns": {
+        "p50": 226359,
+        "p95": 477178,
+        "p99": 742997,
+        "max": 7140140
+      },
+      "server_cpu_ns_per_response": 77821,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.5
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100569624,
+      "responses": 12221,
+      "rps": 11104.2,
+      "latency_ns": {
+        "p50": 665661,
+        "p95": 1082849,
+        "p99": 1523504,
+        "max": 6652396
+      },
+      "server_cpu_ns_per_response": 114557,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 29457,
+      "client_cpu_cores": 0.236
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100185767,
+      "responses": 22428,
+      "rps": 20385.6,
+      "latency_ns": {
+        "p50": 253785,
+        "p95": 534997,
+        "p99": 844124,
+        "max": 273621058
+      },
+      "server_cpu_ns_per_response": 68218,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.315
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100501892,
+      "responses": 24826,
+      "rps": 22558.8,
+      "latency_ns": {
+        "p50": 660501,
+        "p95": 1139458,
+        "p99": 1619302,
+        "max": 5960292
+      },
+      "server_cpu_ns_per_response": 104729,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 42294,
+      "client_cpu_cores": 0.385
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100230637,
+      "responses": 34908,
+      "rps": 31727.9,
+      "latency_ns": {
+        "p50": 427275,
+        "p95": 954553,
+        "p99": 1775756,
+        "max": 14722113
+      },
+      "server_cpu_ns_per_response": 77060,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.508
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1103419517,
+      "responses": 17358,
+      "rps": 15731.1,
+      "latency_ns": {
+        "p50": 795213,
+        "p95": 1623987,
+        "p99": 3150196,
+        "max": 86211236
+      },
+      "server_cpu_ns_per_response": 104275,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 44360,
+      "client_cpu_cores": 0.369
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100379156,
+      "responses": 43411,
+      "rps": 39450.9,
+      "latency_ns": {
+        "p50": 348043,
+        "p95": 775797,
+        "p99": 1424593,
+        "max": 4654056
+      },
+      "server_cpu_ns_per_response": 66343,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.587
+    },
+    {
+      "round": 2,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1102097935,
+      "responses": 9401,
+      "rps": 8530.1,
+      "latency_ns": {
+        "p50": 1370986,
+        "p95": 3920030,
+        "p99": 7280322,
+        "max": 116588005
+      },
+      "server_cpu_ns_per_response": 120200,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 30848,
+      "client_cpu_cores": 0.264
+    },
+    {
+      "round": 2,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1100275271,
+      "responses": 42805,
+      "rps": 38903.9,
+      "latency_ns": {
+        "p50": 327165,
+        "p95": 734679,
+        "p99": 1974703,
+        "max": 25471224
+      },
+      "server_cpu_ns_per_response": 55367,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.59
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100114007,
+      "responses": 8348,
+      "rps": 7588.3,
+      "latency_ns": {
+        "p50": 108914,
+        "p95": 256130,
+        "p99": 494158,
+        "max": 3783397
+      },
+      "server_cpu_ns_per_response": 86248,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.136
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100120817,
+      "responses": 4070,
+      "rps": 3699.6,
+      "latency_ns": {
+        "p50": 197452,
+        "p95": 518519,
+        "p99": 1753474,
+        "max": 5403087
+      },
+      "server_cpu_ns_per_response": 147420,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 31941,
+      "client_cpu_cores": 0.107
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100630693,
+      "responses": 6561,
+      "rps": 5961.1,
+      "latency_ns": {
+        "p50": 131680,
+        "p95": 308492,
+        "p99": 628921,
+        "max": 14224459
+      },
+      "server_cpu_ns_per_response": 102119,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.162
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1103631651,
+      "responses": 4104,
+      "rps": 3718.6,
+      "latency_ns": {
+        "p50": 195275,
+        "p95": 574764,
+        "p99": 1667411,
+        "max": 9002152
+      },
+      "server_cpu_ns_per_response": 143762,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 36550,
+      "client_cpu_cores": 0.102
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100301471,
+      "responses": 6724,
+      "rps": 6111.1,
+      "latency_ns": {
+        "p50": 137617,
+        "p95": 312817,
+        "p99": 569482,
+        "max": 2515054
+      },
+      "server_cpu_ns_per_response": 104105,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.156
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100053395,
+      "responses": 3441,
+      "rps": 3128.0,
+      "latency_ns": {
+        "p50": 226063,
+        "p95": 510312,
+        "p99": 1257947,
+        "max": 48777794
+      },
+      "server_cpu_ns_per_response": 177274,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 43592,
+      "client_cpu_cores": 0.097
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100206835,
+      "responses": 41705,
+      "rps": 37906.5,
+      "latency_ns": {
+        "p50": 176478,
+        "p95": 372846,
+        "p99": 692892,
+        "max": 5810514
+      },
+      "server_cpu_ns_per_response": 62103,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.486
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1103836219,
+      "responses": 13083,
+      "rps": 11852.3,
+      "latency_ns": {
+        "p50": 592152,
+        "p95": 1212755,
+        "p99": 2590569,
+        "max": 12681100
+      },
+      "server_cpu_ns_per_response": 104716,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 23695,
+      "client_cpu_cores": 0.27
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100212726,
+      "responses": 37298,
+      "rps": 33900.7,
+      "latency_ns": {
+        "p50": 201997,
+        "p95": 440524,
+        "p99": 707193,
+        "max": 14325075
+      },
+      "server_cpu_ns_per_response": 70781,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.5
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100347898,
+      "responses": 14704,
+      "rps": 13363.0,
+      "latency_ns": {
+        "p50": 459905,
+        "p95": 1334567,
+        "p99": 2455425,
+        "max": 26774577
+      },
+      "server_cpu_ns_per_response": 125136,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 37405,
+      "client_cpu_cores": 0.438
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100131753,
+      "responses": 30436,
+      "rps": 27665.8,
+      "latency_ns": {
+        "p50": 227056,
+        "p95": 536228,
+        "p99": 1537654,
+        "max": 15323478
+      },
+      "server_cpu_ns_per_response": 83782,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.454
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100488564,
+      "responses": 18108,
+      "rps": 16454.5,
+      "latency_ns": {
+        "p50": 438784,
+        "p95": 851973,
+        "p99": 1341163,
+        "max": 4256872
+      },
+      "server_cpu_ns_per_response": 129225,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 43075,
+      "client_cpu_cores": 0.311
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1100236442,
+      "responses": 44634,
+      "rps": 40567.6,
+      "latency_ns": {
+        "p50": 316205,
+        "p95": 764292,
+        "p99": 1791892,
+        "max": 9203388
+      },
+      "server_cpu_ns_per_response": 57355,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.547
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1101359846,
+      "responses": 11595,
+      "rps": 10527.9,
+      "latency_ns": {
+        "p50": 1335702,
+        "p95": 2422796,
+        "p99": 4575639,
+        "max": 20013351
+      },
+      "server_cpu_ns_per_response": 106080,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 28461,
+      "client_cpu_cores": 0.31
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100181243,
+      "responses": 44685,
+      "rps": 40616.0,
+      "latency_ns": {
+        "p50": 331735,
+        "p95": 747054,
+        "p99": 1266144,
+        "max": 25653243
+      },
+      "server_cpu_ns_per_response": 61542,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.555
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100762671,
+      "responses": 20306,
+      "rps": 18447.2,
+      "latency_ns": {
+        "p50": 804235,
+        "p95": 1344962,
+        "p99": 2364159,
+        "max": 8278256
+      },
+      "server_cpu_ns_per_response": 94553,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 31025,
+      "client_cpu_cores": 0.44
+    },
+    {
+      "round": 3,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100253167,
+      "responses": 36085,
+      "rps": 32797.0,
+      "latency_ns": {
+        "p50": 405681,
+        "p95": 938509,
+        "p99": 2398310,
+        "max": 9827728
+      },
+      "server_cpu_ns_per_response": 75100,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.482
+    },
+    {
+      "round": 3,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1101102613,
+      "responses": 23563,
+      "rps": 21399.5,
+      "latency_ns": {
+        "p50": 683129,
+        "p95": 1254519,
+        "p99": 1893519,
+        "max": 55300191
+      },
+      "server_cpu_ns_per_response": 106099,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 41166,
+      "client_cpu_cores": 0.405
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100174383,
+      "responses": 3603,
+      "rps": 3274.9,
+      "latency_ns": {
+        "p50": 245694,
+        "p95": 594511,
+        "p99": 1501636,
+        "max": 5697628
+      },
+      "server_cpu_ns_per_response": 166528,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 44407,
+      "client_cpu_cores": 0.093
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 1,
+      "elapsed_ns": 1100082364,
+      "responses": 4448,
+      "rps": 4043.3,
+      "latency_ns": {
+        "p50": 145145,
+        "p95": 486134,
+        "p99": 1167517,
+        "max": 63852155
+      },
+      "server_cpu_ns_per_response": 132644,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.125
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100182308,
+      "responses": 4073,
+      "rps": 3702.1,
+      "latency_ns": {
+        "p50": 223815,
+        "p95": 464881,
+        "p99": 1053923,
+        "max": 5672214
+      },
+      "server_cpu_ns_per_response": 147312,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 39283,
+      "client_cpu_cores": 0.106
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 1,
+      "elapsed_ns": 1100015259,
+      "responses": 6270,
+      "rps": 5699.9,
+      "latency_ns": {
+        "p50": 131571,
+        "p95": 330812,
+        "p99": 822422,
+        "max": 5770691
+      },
+      "server_cpu_ns_per_response": 102073,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.161
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100095889,
+      "responses": 4605,
+      "rps": 4186.0,
+      "latency_ns": {
+        "p50": 206122,
+        "p95": 404297,
+        "p99": 670955,
+        "max": 5530045
+      },
+      "server_cpu_ns_per_response": 134636,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 32573,
+      "client_cpu_cores": 0.136
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 1,
+      "elapsed_ns": 1100167897,
+      "responses": 6743,
+      "rps": 6129.1,
+      "latency_ns": {
+        "p50": 114196,
+        "p95": 331003,
+        "p99": 846620,
+        "max": 28067030
+      },
+      "server_cpu_ns_per_response": 94913,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.154
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100387810,
+      "responses": 15032,
+      "rps": 13660.6,
+      "latency_ns": {
+        "p50": 466348,
+        "p95": 1188559,
+        "p99": 2803184,
+        "max": 12811659
+      },
+      "server_cpu_ns_per_response": 140367,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 47898,
+      "client_cpu_cores": 0.32
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 8,
+      "elapsed_ns": 1100156105,
+      "responses": 29953,
+      "rps": 27226.1,
+      "latency_ns": {
+        "p50": 235501,
+        "p95": 579638,
+        "p99": 1345791,
+        "max": 42672427
+      },
+      "server_cpu_ns_per_response": 83798,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.503
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100271752,
+      "responses": 14286,
+      "rps": 12984.1,
+      "latency_ns": {
+        "p50": 502337,
+        "p95": 1327269,
+        "p99": 2814426,
+        "max": 7776432
+      },
+      "server_cpu_ns_per_response": 125997,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 39899,
+      "client_cpu_cores": 0.317
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 8,
+      "elapsed_ns": 1100185394,
+      "responses": 31428,
+      "rps": 28566.1,
+      "latency_ns": {
+        "p50": 238554,
+        "p95": 508844,
+        "p99": 1019288,
+        "max": 13185815
+      },
+      "server_cpu_ns_per_response": 72547,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.481
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100416837,
+      "responses": 13137,
+      "rps": 11938.2,
+      "latency_ns": {
+        "p50": 588754,
+        "p95": 1121202,
+        "p99": 2007213,
+        "max": 5716336
+      },
+      "server_cpu_ns_per_response": 105808,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 31210,
+      "client_cpu_cores": 0.315
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 8,
+      "elapsed_ns": 1100105670,
+      "responses": 34161,
+      "rps": 31052.5,
+      "latency_ns": {
+        "p50": 217941,
+        "p95": 473619,
+        "p99": 896496,
+        "max": 6398724
+      },
+      "server_cpu_ns_per_response": 64108,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.462
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1100396991,
+      "responses": 23967,
+      "rps": 21780.3,
+      "latency_ns": {
+        "p50": 665785,
+        "p95": 1222199,
+        "p99": 1954816,
+        "max": 7314400
+      },
+      "server_cpu_ns_per_response": 103476,
+      "postgres_backends": 4,
+      "backend_cpu_ns_per_response": 40890,
+      "client_cpu_cores": 0.415
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 4,
+      "clients": 16,
+      "elapsed_ns": 1126298832,
+      "responses": 40004,
+      "rps": 35518.1,
+      "latency_ns": {
+        "p50": 400111,
+        "p95": 758850,
+        "p99": 1136560,
+        "max": 32437942
+      },
+      "server_cpu_ns_per_response": 72993,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.498
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100661924,
+      "responses": 19488,
+      "rps": 17705.7,
+      "latency_ns": {
+        "p50": 830410,
+        "p95": 1437308,
+        "p99": 2434690,
+        "max": 8082423
+      },
+      "server_cpu_ns_per_response": 93904,
+      "postgres_backends": 2,
+      "backend_cpu_ns_per_response": 34380,
+      "client_cpu_cores": 0.397
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 2,
+      "clients": 16,
+      "elapsed_ns": 1100334190,
+      "responses": 43631,
+      "rps": 39652.5,
+      "latency_ns": {
+        "p50": 343704,
+        "p95": 711202,
+        "p99": 1339273,
+        "max": 30348175
+      },
+      "server_cpu_ns_per_response": 66008,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.58
+    },
+    {
+      "round": 4,
+      "adapter": "postgres",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1101439782,
+      "responses": 11446,
+      "rps": 10391.9,
+      "latency_ns": {
+        "p50": 1394909,
+        "p95": 2364327,
+        "p99": 4560472,
+        "max": 12176702
+      },
+      "server_cpu_ns_per_response": 106587,
+      "postgres_backends": 1,
+      "backend_cpu_ns_per_response": 30578,
+      "client_cpu_cores": 0.31
+    },
+    {
+      "round": 4,
+      "adapter": "sqlite",
+      "readers": 0,
+      "clients": 16,
+      "elapsed_ns": 1100174104,
+      "responses": 44944,
+      "rps": 40851.7,
+      "latency_ns": {
+        "p50": 362128,
+        "p95": 621081,
+        "p99": 907272,
+        "max": 7974308
+      },
+      "server_cpu_ns_per_response": 59407,
+      "postgres_backends": 0,
+      "backend_cpu_ns_per_response": 0,
+      "client_cpu_cores": 0.547
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "description": "Medians across six rounds, total counts and whole requests per second by round. See https-25.json and https-25-shared.json for the original per-round reports and release binary digests.",
+  "revision": "bb443317c5db6556608221aace42a2ea1bc947a5",
+  "compiler": "blood 0.0.25 (store vintage #e480e909)",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "environment": {
+    "BLOOD_THREADS": "2",
+    "BLOOD_WORKERS": "4",
+    "BLOOD_MAX_IN_FLIGHT": "16"
+  },
+  "rounds": 6,
+  "duration_ms": 1200,
+  "parallel": 8,
+  "new_connections": 20,
+  "node": "v24.22.3",
+  "warmup_ms": 300,
+  "html_bytes": 5905,
+  "executable_bytes": {
+    "plain": 2009496,
+    "tls": 3045784
+  },
+  "lockdep": "strict",
+  "split": {
+    "affinity": [
+      4
+    ],
+    "client_cpu": 3,
+    "total": 344745,
+    "cgroup_delta": {
+      "nr_periods": 560,
+      "nr_throttled": 12,
+      "throttled_usec": 158502
+    },
+    "summary": [
+      {
+        "test": "new",
+        "protocol": "http",
+        "count": 120,
+        "requests_per_s": 2299.57,
+        "median_ms": 0.377,
+        "p95_ms": 0.658,
+        "opened": 120,
+        "round_requests_per_s": [
+          597,
+          2646,
+          2916,
+          2861,
+          1953,
+          1547
+        ]
+      },
+      {
+        "test": "new",
+        "protocol": "https",
+        "count": 120,
+        "requests_per_s": 431.95,
+        "median_ms": 1.98,
+        "p95_ms": 2.673,
+        "opened": 120,
+        "round_requests_per_s": [
+          346,
+          330,
+          565,
+          463,
+          401,
+          530
+        ]
+      },
+      {
+        "test": "new",
+        "protocol": "h2",
+        "count": 120,
+        "requests_per_s": 452.13,
+        "median_ms": 2.043,
+        "p95_ms": 2.859,
+        "opened": 120,
+        "round_requests_per_s": [
+          342,
+          146,
+          468,
+          509,
+          436,
+          518
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "http",
+        "count": 74269,
+        "requests_per_s": 11552.43,
+        "median_ms": 0.505,
+        "p95_ms": 1.344,
+        "opened": 0,
+        "round_requests_per_s": [
+          6629,
+          5981,
+          11104,
+          12001,
+          13063,
+          13101
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "https",
+        "count": 50676,
+        "requests_per_s": 6548.14,
+        "median_ms": 0.785,
+        "p95_ms": 2.007,
+        "opened": 40,
+        "round_requests_per_s": [
+          4609,
+          6330,
+          9832,
+          6709,
+          8349,
+          6388
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "h2",
+        "count": 82759,
+        "requests_per_s": 12436,
+        "median_ms": 0.402,
+        "p95_ms": 0.984,
+        "opened": 0,
+        "round_requests_per_s": [
+          5216,
+          10977,
+          13304,
+          11585,
+          14224,
+          13287
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "http",
+        "count": 46511,
+        "requests_per_s": 6147.07,
+        "median_ms": 0.758,
+        "p95_ms": 2.835,
+        "opened": 0,
+        "round_requests_per_s": [
+          5015,
+          5859,
+          6435,
+          4616,
+          8897,
+          7826
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "https",
+        "count": 36923,
+        "requests_per_s": 5097.58,
+        "median_ms": 1.121,
+        "p95_ms": 2.98,
+        "opened": 22,
+        "round_requests_per_s": [
+          4672,
+          6893,
+          4845,
+          5597,
+          3230,
+          5351
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "h2",
+        "count": 53247,
+        "requests_per_s": 6945.22,
+        "median_ms": 0.676,
+        "p95_ms": 2.081,
+        "opened": 0,
+        "round_requests_per_s": [
+          6767,
+          7124,
+          8903,
+          6668,
+          9754,
+          5144
+        ]
+      }
+    ]
+  },
+  "shared": {
+    "affinity": [
+      3,
+      4
+    ],
+    "client_cpu": null,
+    "total": 399860,
+    "cgroup_delta": {
+      "nr_periods": 558,
+      "nr_throttled": 11,
+      "throttled_usec": 984193
+    },
+    "summary": [
+      {
+        "test": "new",
+        "protocol": "http",
+        "count": 120,
+        "requests_per_s": 2336.71,
+        "median_ms": 0.325,
+        "p95_ms": 0.588,
+        "opened": 120,
+        "round_requests_per_s": [
+          1112,
+          2628,
+          2594,
+          2834,
+          2079,
+          1880
+        ]
+      },
+      {
+        "test": "new",
+        "protocol": "https",
+        "count": 120,
+        "requests_per_s": 468.73,
+        "median_ms": 1.939,
+        "p95_ms": 2.732,
+        "opened": 120,
+        "round_requests_per_s": [
+          456,
+          326,
+          481,
+          549,
+          279,
+          489
+        ]
+      },
+      {
+        "test": "new",
+        "protocol": "h2",
+        "count": 120,
+        "requests_per_s": 425.54,
+        "median_ms": 2.148,
+        "p95_ms": 2.772,
+        "opened": 120,
+        "round_requests_per_s": [
+          387,
+          343,
+          540,
+          464,
+          372,
+          521
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "http",
+        "count": 94535,
+        "requests_per_s": 13612.71,
+        "median_ms": 0.46,
+        "p95_ms": 1.123,
+        "opened": 0,
+        "round_requests_per_s": [
+          10475,
+          13445,
+          13780,
+          12383,
+          14400,
+          14281
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "https",
+        "count": 57716,
+        "requests_per_s": 7541.28,
+        "median_ms": 0.727,
+        "p95_ms": 2.061,
+        "opened": 249,
+        "round_requests_per_s": [
+          4802,
+          7101,
+          8612,
+          6982,
+          12602,
+          7981
+        ]
+      },
+      {
+        "test": "health",
+        "protocol": "h2",
+        "count": 108809,
+        "requests_per_s": 17269.24,
+        "median_ms": 0.313,
+        "p95_ms": 0.702,
+        "opened": 0,
+        "round_requests_per_s": [
+          8915,
+          16698,
+          10352,
+          18510,
+          18158,
+          17841
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "http",
+        "count": 51121,
+        "requests_per_s": 7460,
+        "median_ms": 0.8,
+        "p95_ms": 2.443,
+        "opened": 0,
+        "round_requests_per_s": [
+          5113,
+          6060,
+          7487,
+          7435,
+          8995,
+          7485
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "https",
+        "count": 40186,
+        "requests_per_s": 5733.44,
+        "median_ms": 1.069,
+        "p95_ms": 2.682,
+        "opened": 146,
+        "round_requests_per_s": [
+          4774,
+          5842,
+          5939,
+          5625,
+          5937,
+          5334
+        ]
+      },
+      {
+        "test": "html",
+        "protocol": "h2",
+        "count": 47133,
+        "requests_per_s": 6311.37,
+        "median_ms": 0.808,
+        "p95_ms": 2.056,
+        "opened": 0,
+        "round_requests_per_s": [
+          3556,
+          4972,
+          6114,
+          6508,
+          9934,
+          8130
+        ]
+      }
+    ]
+  }
+}

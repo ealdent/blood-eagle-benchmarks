@@ -1,0 +1,37 @@
+{
+  "traffic": "lighter.json",
+  "source": "/sys/fs/cgroup/cpu.stat",
+  "before": {
+    "usage_usec": 141755165096,
+    "user_usec": 126176182819,
+    "system_usec": 15578982276,
+    "nice_usec": 29638406852,
+    "nr_periods": 381983,
+    "nr_throttled": 262395,
+    "throttled_usec": 20319788937,
+    "nr_bursts": 0,
+    "burst_usec": 0
+  },
+  "after": {
+    "usage_usec": 142125647147,
+    "user_usec": 126478110502,
+    "system_usec": 15647536645,
+    "nice_usec": 29638406852,
+    "nr_periods": 383386,
+    "nr_throttled": 262413,
+    "throttled_usec": 20320005965,
+    "nr_bursts": 0,
+    "burst_usec": 0
+  },
+  "delta": {
+    "usage_usec": 370482051,
+    "user_usec": 301927683,
+    "system_usec": 68554369,
+    "nice_usec": 0,
+    "nr_periods": 1403,
+    "nr_throttled": 18,
+    "throttled_usec": 217028,
+    "nr_bursts": 0,
+    "burst_usec": 0
+  }
+}

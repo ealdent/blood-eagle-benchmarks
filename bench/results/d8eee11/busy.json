@@ -1,0 +1,1443 @@
+{
+  "node": "v24.22.3",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "ticks_per_second": 100,
+  "duration_ms": 1200,
+  "warmup_ms": 250,
+  "rounds": 4,
+  "workers": 2,
+  "admission": 2,
+  "connections": 1,
+  "threads": "default",
+  "sha256": "b1e89e439b35402148be1ad07685d35422d8801039b1b8a75206d4c550eaa0b9",
+  "rows": [
+    {
+      "round": 1,
+      "scenario": "health",
+      "adapter": "h2",
+      "elapsed_ms": 1203.662,
+      "application_requests": 9233,
+      "application_rps": 7670.758,
+      "server_cpu_ms": 140,
+      "by_path": {
+        "/health": {
+          "count": 9233,
+          "per_client": [
+            1155,
+            1154,
+            1154,
+            1154,
+            1154,
+            1154,
+            1154,
+            1154
+          ],
+          "p50_ms": 0.521,
+          "p95_ms": 3.414,
+          "p99_ms": 4.879,
+          "max_ms": 28.023
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "health",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.151,
+      "application_requests": 20560,
+      "application_rps": 17131.184,
+      "server_cpu_ms": 150,
+      "by_path": {
+        "/health": {
+          "count": 20560,
+          "per_client": [
+            2570,
+            2570,
+            2570,
+            2570,
+            2570,
+            2570,
+            2570,
+            2570
+          ],
+          "p50_ms": 0.264,
+          "p95_ms": 1.118,
+          "p99_ms": 3.281,
+          "max_ms": 26.772
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "health",
+      "adapter": "channels",
+      "elapsed_ms": 1200.228,
+      "application_requests": 16377,
+      "application_rps": 13644.912,
+      "server_cpu_ms": 440,
+      "by_path": {
+        "/health": {
+          "count": 16377,
+          "per_client": [
+            2048,
+            2047,
+            2047,
+            2047,
+            2047,
+            2047,
+            2047,
+            2047
+          ],
+          "p50_ms": 0.247,
+          "p95_ms": 2.577,
+          "p99_ms": 3.52,
+          "max_ms": 26.557
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "health",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.669,
+      "application_requests": 4056,
+      "application_rps": 3378.117,
+      "server_cpu_ms": 110,
+      "by_path": {
+        "/health": {
+          "count": 4056,
+          "per_client": [
+            507,
+            507,
+            507,
+            507,
+            507,
+            507,
+            507,
+            507
+          ],
+          "p50_ms": 2.366,
+          "p95_ms": 5.543,
+          "p99_ms": 7.911,
+          "max_ms": 21.415
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 503,
+        "per_client": [
+          503
+        ],
+        "p50_ms": 2.178,
+        "p95_ms": 5.09,
+        "p99_ms": 7.931,
+        "max_ms": 21.447
+      },
+      "heartbeat_pairs_per_second": 418.933
+    },
+    {
+      "round": 1,
+      "scenario": "lookup",
+      "adapter": "h2",
+      "elapsed_ms": 1200.182,
+      "application_requests": 7017,
+      "application_rps": 5846.614,
+      "server_cpu_ms": 340,
+      "by_path": {
+        "/api/books/7": {
+          "count": 7017,
+          "per_client": [
+            3510,
+            3507
+          ],
+          "p50_ms": 0.167,
+          "p95_ms": 0.899,
+          "p99_ms": 2.807,
+          "max_ms": 75.219
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "lookup",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.254,
+      "application_requests": 8406,
+      "application_rps": 7003.515,
+      "server_cpu_ms": 530,
+      "by_path": {
+        "/api/books/7": {
+          "count": 8406,
+          "per_client": [
+            4207,
+            4199
+          ],
+          "p50_ms": 0.13,
+          "p95_ms": 0.827,
+          "p99_ms": 3.33,
+          "max_ms": 12.431
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "lookup",
+      "adapter": "channels",
+      "elapsed_ms": 1200.138,
+      "application_requests": 13596,
+      "application_rps": 11328.698,
+      "server_cpu_ms": 540,
+      "by_path": {
+        "/api/books/7": {
+          "count": 13596,
+          "per_client": [
+            6797,
+            6799
+          ],
+          "p50_ms": 0.115,
+          "p95_ms": 0.353,
+          "p99_ms": 0.944,
+          "max_ms": 13.485
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "lookup",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.298,
+      "application_requests": 3260,
+      "application_rps": 2715.993,
+      "server_cpu_ms": 540,
+      "by_path": {
+        "/api/books/7": {
+          "count": 3260,
+          "per_client": [
+            1632,
+            1628
+          ],
+          "p50_ms": 0.38,
+          "p95_ms": 2.39,
+          "p99_ms": 4.11,
+          "max_ms": 16.064
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 1766,
+        "per_client": [
+          1766
+        ],
+        "p50_ms": 0.351,
+        "p95_ms": 2.179,
+        "p99_ms": 3.396,
+        "max_ms": 15.157
+      },
+      "heartbeat_pairs_per_second": 1471.302
+    },
+    {
+      "round": 1,
+      "scenario": "mixed",
+      "adapter": "h2",
+      "elapsed_ms": 1207.817,
+      "application_requests": 4091,
+      "application_rps": 3387.102,
+      "server_cpu_ms": 380,
+      "by_path": {
+        "/delay/20": {
+          "count": 57,
+          "per_client": [
+            57
+          ],
+          "p50_ms": 20.589,
+          "p95_ms": 22.353,
+          "p99_ms": 41.573,
+          "max_ms": 41.573
+        },
+        "/api/books/7": {
+          "count": 4034,
+          "per_client": [
+            4034
+          ],
+          "p50_ms": 0.163,
+          "p95_ms": 0.88,
+          "p99_ms": 2.183,
+          "max_ms": 25.171
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "mixed",
+      "adapter": "negotiate",
+      "elapsed_ms": 1220.477,
+      "application_requests": 4880,
+      "application_rps": 3998.437,
+      "server_cpu_ms": 410,
+      "by_path": {
+        "/delay/20": {
+          "count": 54,
+          "per_client": [
+            54
+          ],
+          "p50_ms": 20.445,
+          "p95_ms": 31.717,
+          "p99_ms": 65.023,
+          "max_ms": 65.023
+        },
+        "/api/books/7": {
+          "count": 4826,
+          "per_client": [
+            4826
+          ],
+          "p50_ms": 0.129,
+          "p95_ms": 0.544,
+          "p99_ms": 1.862,
+          "max_ms": 56.489
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "mixed",
+      "adapter": "channels",
+      "elapsed_ms": 1220.491,
+      "application_requests": 6045,
+      "application_rps": 4952.924,
+      "server_cpu_ms": 410,
+      "by_path": {
+        "/delay/20": {
+          "count": 59,
+          "per_client": [
+            59
+          ],
+          "p50_ms": 20.317,
+          "p95_ms": 21.937,
+          "p99_ms": 35.284,
+          "max_ms": 35.284
+        },
+        "/api/books/7": {
+          "count": 5986,
+          "per_client": [
+            5986
+          ],
+          "p50_ms": 0.113,
+          "p95_ms": 0.488,
+          "p99_ms": 1.666,
+          "max_ms": 19.989
+        }
+      }
+    },
+    {
+      "round": 1,
+      "scenario": "mixed",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1201.494,
+      "application_requests": 5216,
+      "application_rps": 4341.261,
+      "server_cpu_ms": 320,
+      "by_path": {
+        "/delay/20": {
+          "count": 54,
+          "per_client": [
+            54
+          ],
+          "p50_ms": 20.351,
+          "p95_ms": 32.475,
+          "p99_ms": 45.664,
+          "max_ms": 45.664
+        },
+        "/api/books/7": {
+          "count": 5162,
+          "per_client": [
+            5162
+          ],
+          "p50_ms": 0.14,
+          "p95_ms": 0.452,
+          "p99_ms": 1.276,
+          "max_ms": 29.309
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 5217,
+        "per_client": [
+          5217
+        ],
+        "p50_ms": 0.136,
+        "p95_ms": 0.439,
+        "p99_ms": 1.102,
+        "max_ms": 29.358
+      },
+      "heartbeat_pairs_per_second": 4342.093
+    },
+    {
+      "round": 2,
+      "scenario": "health",
+      "adapter": "negotiate",
+      "elapsed_ms": 1201.989,
+      "application_requests": 17457,
+      "application_rps": 14523.429,
+      "server_cpu_ms": 120,
+      "by_path": {
+        "/health": {
+          "count": 17457,
+          "per_client": [
+            2183,
+            2182,
+            2182,
+            2182,
+            2182,
+            2182,
+            2182,
+            2182
+          ],
+          "p50_ms": 0.287,
+          "p95_ms": 1.762,
+          "p99_ms": 3.222,
+          "max_ms": 49.011
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "health",
+      "adapter": "channels",
+      "elapsed_ms": 1200.089,
+      "application_requests": 26008,
+      "application_rps": 21671.726,
+      "server_cpu_ms": 220,
+      "by_path": {
+        "/health": {
+          "count": 26008,
+          "per_client": [
+            3251,
+            3251,
+            3251,
+            3251,
+            3251,
+            3251,
+            3251,
+            3251
+          ],
+          "p50_ms": 0.271,
+          "p95_ms": 0.624,
+          "p99_ms": 2.041,
+          "max_ms": 25.279
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "health",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.232,
+      "application_requests": 17040,
+      "application_rps": 14197.255,
+      "server_cpu_ms": 210,
+      "by_path": {
+        "/health": {
+          "count": 17040,
+          "per_client": [
+            2130,
+            2130,
+            2130,
+            2130,
+            2130,
+            2130,
+            2130,
+            2130
+          ],
+          "p50_ms": 0.335,
+          "p95_ms": 1.528,
+          "p99_ms": 4.71,
+          "max_ms": 26.142
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 2103,
+        "per_client": [
+          2103
+        ],
+        "p50_ms": 0.323,
+        "p95_ms": 1.587,
+        "p99_ms": 4.456,
+        "max_ms": 23.691
+      },
+      "heartbeat_pairs_per_second": 1752.161
+    },
+    {
+      "round": 2,
+      "scenario": "health",
+      "adapter": "h2",
+      "elapsed_ms": 1200.218,
+      "application_requests": 14094,
+      "application_rps": 11742.864,
+      "server_cpu_ms": 130,
+      "by_path": {
+        "/health": {
+          "count": 14094,
+          "per_client": [
+            1762,
+            1762,
+            1762,
+            1762,
+            1762,
+            1762,
+            1761,
+            1761
+          ],
+          "p50_ms": 0.249,
+          "p95_ms": 2.735,
+          "p99_ms": 5.149,
+          "max_ms": 52.726
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "lookup",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.111,
+      "application_requests": 9652,
+      "application_rps": 8042.587,
+      "server_cpu_ms": 540,
+      "by_path": {
+        "/api/books/7": {
+          "count": 9652,
+          "per_client": [
+            4826,
+            4826
+          ],
+          "p50_ms": 0.141,
+          "p95_ms": 0.665,
+          "p99_ms": 1.662,
+          "max_ms": 14.03
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "lookup",
+      "adapter": "channels",
+      "elapsed_ms": 1200.105,
+      "application_requests": 8878,
+      "application_rps": 7397.684,
+      "server_cpu_ms": 440,
+      "by_path": {
+        "/api/books/7": {
+          "count": 8878,
+          "per_client": [
+            4439,
+            4439
+          ],
+          "p50_ms": 0.151,
+          "p95_ms": 0.782,
+          "p99_ms": 2.033,
+          "max_ms": 15.188
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "lookup",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.549,
+      "application_requests": 7533,
+      "application_rps": 6274.627,
+      "server_cpu_ms": 350,
+      "by_path": {
+        "/api/books/7": {
+          "count": 7533,
+          "per_client": [
+            3767,
+            3766
+          ],
+          "p50_ms": 0.17,
+          "p95_ms": 0.907,
+          "p99_ms": 2.016,
+          "max_ms": 23.31
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 3856,
+        "per_client": [
+          3856
+        ],
+        "p50_ms": 0.162,
+        "p95_ms": 0.879,
+        "p99_ms": 1.945,
+        "max_ms": 21.986
+      },
+      "heartbeat_pairs_per_second": 3211.863
+    },
+    {
+      "round": 2,
+      "scenario": "lookup",
+      "adapter": "h2",
+      "elapsed_ms": 1201.299,
+      "application_requests": 6935,
+      "application_rps": 5772.919,
+      "server_cpu_ms": 450,
+      "by_path": {
+        "/api/books/7": {
+          "count": 6935,
+          "per_client": [
+            3468,
+            3467
+          ],
+          "p50_ms": 0.183,
+          "p95_ms": 1.165,
+          "p99_ms": 2.463,
+          "max_ms": 20.74
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "mixed",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.224,
+      "application_requests": 8268,
+      "application_rps": 6888.712,
+      "server_cpu_ms": 400,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.262,
+          "p95_ms": 24.592,
+          "p99_ms": 29.039,
+          "max_ms": 29.039
+        },
+        "/api/books/7": {
+          "count": 8210,
+          "per_client": [
+            8210
+          ],
+          "p50_ms": 0.099,
+          "p95_ms": 0.291,
+          "p99_ms": 0.681,
+          "max_ms": 15.398
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "mixed",
+      "adapter": "channels",
+      "elapsed_ms": 1214.015,
+      "application_requests": 6579,
+      "application_rps": 5419.21,
+      "server_cpu_ms": 460,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.46,
+          "p95_ms": 23.549,
+          "p99_ms": 26.977,
+          "max_ms": 26.977
+        },
+        "/api/books/7": {
+          "count": 6521,
+          "per_client": [
+            6521
+          ],
+          "p50_ms": 0.109,
+          "p95_ms": 0.395,
+          "p99_ms": 1.62,
+          "max_ms": 14.521
+        }
+      }
+    },
+    {
+      "round": 2,
+      "scenario": "mixed",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1204.854,
+      "application_requests": 4450,
+      "application_rps": 3693.395,
+      "server_cpu_ms": 480,
+      "by_path": {
+        "/delay/20": {
+          "count": 57,
+          "per_client": [
+            57
+          ],
+          "p50_ms": 20.53,
+          "p95_ms": 26.462,
+          "p99_ms": 34.268,
+          "max_ms": 34.268
+        },
+        "/api/books/7": {
+          "count": 4393,
+          "per_client": [
+            4393
+          ],
+          "p50_ms": 0.191,
+          "p95_ms": 0.557,
+          "p99_ms": 1.065,
+          "max_ms": 15.98
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 4504,
+        "per_client": [
+          4504
+        ],
+        "p50_ms": 0.182,
+        "p95_ms": 0.517,
+        "p99_ms": 0.946,
+        "max_ms": 16.129
+      },
+      "heartbeat_pairs_per_second": 3738.213
+    },
+    {
+      "round": 2,
+      "scenario": "mixed",
+      "adapter": "h2",
+      "elapsed_ms": 1209.304,
+      "application_requests": 9480,
+      "application_rps": 7839.218,
+      "server_cpu_ms": 340,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.327,
+          "p95_ms": 23.433,
+          "p99_ms": 34.298,
+          "max_ms": 34.298
+        },
+        "/api/books/7": {
+          "count": 9422,
+          "per_client": [
+            9422
+          ],
+          "p50_ms": 0.071,
+          "p95_ms": 0.264,
+          "p99_ms": 0.666,
+          "max_ms": 20.748
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "health",
+      "adapter": "channels",
+      "elapsed_ms": 1203.52,
+      "application_requests": 32616,
+      "application_rps": 27100.511,
+      "server_cpu_ms": 170,
+      "by_path": {
+        "/health": {
+          "count": 32616,
+          "per_client": [
+            4077,
+            4077,
+            4077,
+            4077,
+            4077,
+            4077,
+            4077,
+            4077
+          ],
+          "p50_ms": 0.202,
+          "p95_ms": 0.515,
+          "p99_ms": 1.5,
+          "max_ms": 15.042
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "health",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.189,
+      "application_requests": 12136,
+      "application_rps": 10111.74,
+      "server_cpu_ms": 260,
+      "by_path": {
+        "/health": {
+          "count": 12136,
+          "per_client": [
+            1517,
+            1517,
+            1517,
+            1517,
+            1517,
+            1517,
+            1517,
+            1517
+          ],
+          "p50_ms": 0.536,
+          "p95_ms": 2.037,
+          "p99_ms": 3.461,
+          "max_ms": 20.301
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 1517,
+        "per_client": [
+          1517
+        ],
+        "p50_ms": 0.513,
+        "p95_ms": 1.892,
+        "p99_ms": 3.491,
+        "max_ms": 20.466
+      },
+      "heartbeat_pairs_per_second": 1263.967
+    },
+    {
+      "round": 3,
+      "scenario": "health",
+      "adapter": "h2",
+      "elapsed_ms": 1200.155,
+      "application_requests": 28363,
+      "application_rps": 23632.772,
+      "server_cpu_ms": 180,
+      "by_path": {
+        "/health": {
+          "count": 28363,
+          "per_client": [
+            3546,
+            3546,
+            3546,
+            3545,
+            3545,
+            3545,
+            3545,
+            3545
+          ],
+          "p50_ms": 0.245,
+          "p95_ms": 0.555,
+          "p99_ms": 1.781,
+          "max_ms": 20.312
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "health",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.313,
+      "application_requests": 27611,
+      "application_rps": 23003.163,
+      "server_cpu_ms": 170,
+      "by_path": {
+        "/health": {
+          "count": 27611,
+          "per_client": [
+            3452,
+            3452,
+            3452,
+            3451,
+            3451,
+            3451,
+            3451,
+            3451
+          ],
+          "p50_ms": 0.217,
+          "p95_ms": 0.642,
+          "p99_ms": 2.472,
+          "max_ms": 39.988
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "lookup",
+      "adapter": "channels",
+      "elapsed_ms": 1200.202,
+      "application_requests": 9800,
+      "application_rps": 8165.291,
+      "server_cpu_ms": 440,
+      "by_path": {
+        "/api/books/7": {
+          "count": 9800,
+          "per_client": [
+            4895,
+            4905
+          ],
+          "p50_ms": 0.163,
+          "p95_ms": 0.504,
+          "p99_ms": 1.453,
+          "max_ms": 22.628
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "lookup",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.109,
+      "application_requests": 9702,
+      "application_rps": 8084.266,
+      "server_cpu_ms": 540,
+      "by_path": {
+        "/api/books/7": {
+          "count": 9702,
+          "per_client": [
+            4850,
+            4852
+          ],
+          "p50_ms": 0.162,
+          "p95_ms": 0.466,
+          "p99_ms": 0.993,
+          "max_ms": 26.132
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 4979,
+        "per_client": [
+          4979
+        ],
+        "p50_ms": 0.155,
+        "p95_ms": 0.443,
+        "p99_ms": 0.908,
+        "max_ms": 23.552
+      },
+      "heartbeat_pairs_per_second": 4148.79
+    },
+    {
+      "round": 3,
+      "scenario": "lookup",
+      "adapter": "h2",
+      "elapsed_ms": 1200.085,
+      "application_requests": 11096,
+      "application_rps": 9246.011,
+      "server_cpu_ms": 530,
+      "by_path": {
+        "/api/books/7": {
+          "count": 11096,
+          "per_client": [
+            5547,
+            5549
+          ],
+          "p50_ms": 0.145,
+          "p95_ms": 0.4,
+          "p99_ms": 1.328,
+          "max_ms": 12.645
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "lookup",
+      "adapter": "negotiate",
+      "elapsed_ms": 1200.039,
+      "application_requests": 12892,
+      "application_rps": 10742.983,
+      "server_cpu_ms": 600,
+      "by_path": {
+        "/api/books/7": {
+          "count": 12892,
+          "per_client": [
+            6450,
+            6442
+          ],
+          "p50_ms": 0.147,
+          "p95_ms": 0.314,
+          "p99_ms": 0.494,
+          "max_ms": 14.352
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "mixed",
+      "adapter": "channels",
+      "elapsed_ms": 1205.36,
+      "application_requests": 6884,
+      "application_rps": 5711.155,
+      "server_cpu_ms": 450,
+      "by_path": {
+        "/delay/20": {
+          "count": 59,
+          "per_client": [
+            59
+          ],
+          "p50_ms": 20.308,
+          "p95_ms": 21.033,
+          "p99_ms": 23.365,
+          "max_ms": 23.365
+        },
+        "/api/books/7": {
+          "count": 6825,
+          "per_client": [
+            6825
+          ],
+          "p50_ms": 0.134,
+          "p95_ms": 0.324,
+          "p99_ms": 0.575,
+          "max_ms": 11.686
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "mixed",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1212.562,
+      "application_requests": 5415,
+      "application_rps": 4465.752,
+      "server_cpu_ms": 480,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.438,
+          "p95_ms": 25.113,
+          "p99_ms": 30.713,
+          "max_ms": 30.713
+        },
+        "/api/books/7": {
+          "count": 5357,
+          "per_client": [
+            5357
+          ],
+          "p50_ms": 0.154,
+          "p95_ms": 0.442,
+          "p99_ms": 0.929,
+          "max_ms": 19.526
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 5754,
+        "per_client": [
+          5754
+        ],
+        "p50_ms": 0.147,
+        "p95_ms": 0.397,
+        "p99_ms": 0.835,
+        "max_ms": 17.606
+      },
+      "heartbeat_pairs_per_second": 4745.325
+    },
+    {
+      "round": 3,
+      "scenario": "mixed",
+      "adapter": "h2",
+      "elapsed_ms": 1207.358,
+      "application_requests": 9361,
+      "application_rps": 7753.293,
+      "server_cpu_ms": 470,
+      "by_path": {
+        "/delay/20": {
+          "count": 59,
+          "per_client": [
+            59
+          ],
+          "p50_ms": 20.249,
+          "p95_ms": 20.971,
+          "p99_ms": 26.49,
+          "max_ms": 26.49
+        },
+        "/api/books/7": {
+          "count": 9302,
+          "per_client": [
+            9302
+          ],
+          "p50_ms": 0.097,
+          "p95_ms": 0.237,
+          "p99_ms": 0.429,
+          "max_ms": 11.544
+        }
+      }
+    },
+    {
+      "round": 3,
+      "scenario": "mixed",
+      "adapter": "negotiate",
+      "elapsed_ms": 1206.458,
+      "application_requests": 5816,
+      "application_rps": 4820.724,
+      "server_cpu_ms": 400,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.362,
+          "p95_ms": 22.041,
+          "p99_ms": 31.71,
+          "max_ms": 31.71
+        },
+        "/api/books/7": {
+          "count": 5758,
+          "per_client": [
+            5758
+          ],
+          "p50_ms": 0.125,
+          "p95_ms": 0.462,
+          "p99_ms": 1.836,
+          "max_ms": 15.839
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "health",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1200.105,
+      "application_requests": 15040,
+      "application_rps": 12532.232,
+      "server_cpu_ms": 180,
+      "by_path": {
+        "/health": {
+          "count": 15040,
+          "per_client": [
+            1880,
+            1880,
+            1880,
+            1880,
+            1880,
+            1880,
+            1880,
+            1880
+          ],
+          "p50_ms": 0.324,
+          "p95_ms": 2.174,
+          "p99_ms": 4.308,
+          "max_ms": 28.838
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 1863,
+        "per_client": [
+          1863
+        ],
+        "p50_ms": 0.313,
+        "p95_ms": 2.138,
+        "p99_ms": 4.145,
+        "max_ms": 28.446
+      },
+      "heartbeat_pairs_per_second": 1552.364
+    },
+    {
+      "round": 4,
+      "scenario": "health",
+      "adapter": "h2",
+      "elapsed_ms": 1200.301,
+      "application_requests": 29678,
+      "application_rps": 24725.456,
+      "server_cpu_ms": 180,
+      "by_path": {
+        "/health": {
+          "count": 29678,
+          "per_client": [
+            3710,
+            3710,
+            3710,
+            3710,
+            3710,
+            3710,
+            3709,
+            3709
+          ],
+          "p50_ms": 0.217,
+          "p95_ms": 0.605,
+          "p99_ms": 1.259,
+          "max_ms": 21.502
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "health",
+      "adapter": "negotiate",
+      "elapsed_ms": 1202.695,
+      "application_requests": 15096,
+      "application_rps": 12551.81,
+      "server_cpu_ms": 100,
+      "by_path": {
+        "/health": {
+          "count": 15096,
+          "per_client": [
+            1887,
+            1887,
+            1887,
+            1887,
+            1887,
+            1887,
+            1887,
+            1887
+          ],
+          "p50_ms": 0.28,
+          "p95_ms": 2.152,
+          "p99_ms": 3.618,
+          "max_ms": 41.465
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "health",
+      "adapter": "channels",
+      "elapsed_ms": 1200.801,
+      "application_requests": 29751,
+      "application_rps": 24775.959,
+      "server_cpu_ms": 170,
+      "by_path": {
+        "/health": {
+          "count": 29751,
+          "per_client": [
+            3719,
+            3719,
+            3719,
+            3719,
+            3719,
+            3719,
+            3719,
+            3718
+          ],
+          "p50_ms": 0.218,
+          "p95_ms": 0.566,
+          "p99_ms": 1.678,
+          "max_ms": 20.458
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "lookup",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1210.339,
+      "application_requests": 5347,
+      "application_rps": 4417.771,
+      "server_cpu_ms": 400,
+      "by_path": {
+        "/api/books/7": {
+          "count": 5347,
+          "per_client": [
+            2673,
+            2674
+          ],
+          "p50_ms": 0.217,
+          "p95_ms": 1.409,
+          "p99_ms": 2.781,
+          "max_ms": 30.859
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 2925,
+        "per_client": [
+          2925
+        ],
+        "p50_ms": 0.201,
+        "p95_ms": 1.274,
+        "p99_ms": 2.532,
+        "max_ms": 27.484
+      },
+      "heartbeat_pairs_per_second": 2416.678
+    },
+    {
+      "round": 4,
+      "scenario": "lookup",
+      "adapter": "h2",
+      "elapsed_ms": 1200.368,
+      "application_requests": 7571,
+      "application_rps": 6307.234,
+      "server_cpu_ms": 350,
+      "by_path": {
+        "/api/books/7": {
+          "count": 7571,
+          "per_client": [
+            3784,
+            3787
+          ],
+          "p50_ms": 0.164,
+          "p95_ms": 1.049,
+          "p99_ms": 2.215,
+          "max_ms": 21.85
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "lookup",
+      "adapter": "negotiate",
+      "elapsed_ms": 1230.704,
+      "application_requests": 7303,
+      "application_rps": 5934.002,
+      "server_cpu_ms": 360,
+      "by_path": {
+        "/api/books/7": {
+          "count": 7303,
+          "per_client": [
+            3655,
+            3648
+          ],
+          "p50_ms": 0.179,
+          "p95_ms": 1.036,
+          "p99_ms": 2.369,
+          "max_ms": 31.576
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "lookup",
+      "adapter": "channels",
+      "elapsed_ms": 1200.274,
+      "application_requests": 9085,
+      "application_rps": 7569.105,
+      "server_cpu_ms": 520,
+      "by_path": {
+        "/api/books/7": {
+          "count": 9085,
+          "per_client": [
+            4546,
+            4539
+          ],
+          "p50_ms": 0.168,
+          "p95_ms": 0.645,
+          "p99_ms": 1.782,
+          "max_ms": 13.456
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "mixed",
+      "adapter": "heartbeat",
+      "elapsed_ms": 1208.889,
+      "application_requests": 4626,
+      "application_rps": 3826.653,
+      "server_cpu_ms": 440,
+      "by_path": {
+        "/delay/20": {
+          "count": 56,
+          "per_client": [
+            56
+          ],
+          "p50_ms": 20.679,
+          "p95_ms": 25.848,
+          "p99_ms": 34.791,
+          "max_ms": 34.791
+        },
+        "/api/books/7": {
+          "count": 4570,
+          "per_client": [
+            4570
+          ],
+          "p50_ms": 0.127,
+          "p95_ms": 0.734,
+          "p99_ms": 2.231,
+          "max_ms": 21.97
+        }
+      },
+      "heartbeat_pairs": {
+        "count": 4746,
+        "per_client": [
+          4746
+        ],
+        "p50_ms": 0.124,
+        "p95_ms": 0.668,
+        "p99_ms": 2.097,
+        "max_ms": 21.917
+      },
+      "heartbeat_pairs_per_second": 3925.917
+    },
+    {
+      "round": 4,
+      "scenario": "mixed",
+      "adapter": "h2",
+      "elapsed_ms": 1207.1,
+      "application_requests": 5364,
+      "application_rps": 4443.707,
+      "server_cpu_ms": 370,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.468,
+          "p95_ms": 22.593,
+          "p99_ms": 24.968,
+          "max_ms": 24.968
+        },
+        "/api/books/7": {
+          "count": 5306,
+          "per_client": [
+            5306
+          ],
+          "p50_ms": 0.118,
+          "p95_ms": 0.626,
+          "p99_ms": 1.764,
+          "max_ms": 20.653
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "mixed",
+      "adapter": "negotiate",
+      "elapsed_ms": 1202.85,
+      "application_requests": 8713,
+      "application_rps": 7243.627,
+      "server_cpu_ms": 350,
+      "by_path": {
+        "/delay/20": {
+          "count": 58,
+          "per_client": [
+            58
+          ],
+          "p50_ms": 20.291,
+          "p95_ms": 21.906,
+          "p99_ms": 34.352,
+          "max_ms": 34.352
+        },
+        "/api/books/7": {
+          "count": 8655,
+          "per_client": [
+            8655
+          ],
+          "p50_ms": 0.075,
+          "p95_ms": 0.345,
+          "p99_ms": 0.934,
+          "max_ms": 22.091
+        }
+      }
+    },
+    {
+      "round": 4,
+      "scenario": "mixed",
+      "adapter": "channels",
+      "elapsed_ms": 1214.809,
+      "application_requests": 5267,
+      "application_rps": 4335.662,
+      "server_cpu_ms": 390,
+      "by_path": {
+        "/delay/20": {
+          "count": 55,
+          "per_client": [
+            55
+          ],
+          "p50_ms": 20.436,
+          "p95_ms": 27.022,
+          "p99_ms": 70.053,
+          "max_ms": 70.053
+        },
+        "/api/books/7": {
+          "count": 5212,
+          "per_client": [
+            5212
+          ],
+          "p50_ms": 0.119,
+          "p95_ms": 0.5,
+          "p99_ms": 1.802,
+          "max_ms": 52.483
+        }
+      }
+    }
+  ]
+}

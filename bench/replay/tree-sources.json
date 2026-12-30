@@ -1,0 +1,5423 @@
+{
+  "inputs": {
+    "workspace.blood": "Workspace { toolchain: \"0.0.25\", members: [\"bench/replay\", \"examples/pulse/phoenix\", \"pkg/channels\", \"pkg/channels/publisher\", \"pkg/channels/secure\", \"pkg/channels/socket\", \"pkg/contentcoding\", \"pkg/controller\", \"pkg/presence\", \"pkg/pubsub\", \"pkg/pulse\", \"pkg/pulse/phoenix\", \"pkg/views\"], grants: [Grant { via: [\"http\", \"schedule\"], caps: [.Clock] }] }\n",
+    "package.lock": "Lock {\n  deps: [\n    LockedDep {\n      name: \"html\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      ref: \"refs/tags/v0.0.25\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:e81883eccacc6e33d32738ae484c0ca77c5849687976d7fe8bc678f8ce5fa0f7\"\n      path: \"pkg/html\"\n    }\n    LockedDep {\n      name: \"http\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      ref: \"refs/tags/v0.0.25\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:3b9ff866b1360c009a7e267d965ff1ec76434ab76fa3a07d026cbb3b4ef9ee95\"\n      path: \"pkg/http\"\n      deps: [\"html\", \"schedule\", \"tls\", \"tls.io\"]\n      caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler]\n    }\n    LockedDep {\n      name: \"schedule\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:71475867d16c16313a0f1c44bb218c9dc122c06cdbe75127ba80346b8b6c7c6b\"\n      path: \"pkg/schedule\"\n      caps: [.Clock]\n    }\n    LockedDep {\n      name: \"semver\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      ref: \"refs/tags/v0.0.25\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:0c785693461e40537d9a29dd73f4e84fe4e354cc1fd4ba2a5ddb90d656047ec9\"\n      path: \"pkg/semver\"\n    }\n    LockedDep {\n      name: \"tls\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      ref: \"refs/tags/v0.0.25\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:d93e44a6d2fa149207fed7d2b40b3f12e86bec681b75b3934ff607aa8d1a4136\"\n      path: \"pkg/tls\"\n      caps: [.Fs]\n    }\n    LockedDep {\n      name: \"tls.io\"\n      url: \"https://github.com/anomalyco/blood.git\"\n      version: \"0.1.0\"\n      ref: \"refs/tags/v0.0.25\"\n      commit: \"427981f4d5a53da52eaa1f70b75170bd23c2de46\"\n      hash: \"blake3:3fcfe5968dffca7ee721e4322cd84e04cbe50f74a805190272bb7936d453d69c\"\n      path: \"pkg/tls/io\"\n      deps: [\"tls\"]\n      caps: [.Fs, .Net]\n    }\n  ]\n}\n",
+    "source_directories": [
+      "bench/replay",
+      "examples/pulse/phoenix",
+      "pkg/channels",
+      "pkg/channels/publisher",
+      "pkg/channels/secure",
+      "pkg/channels/socket",
+      "pkg/contentcoding",
+      "pkg/controller",
+      "pkg/presence",
+      "pkg/pubsub",
+      "pkg/pulse",
+      "pkg/pulse/phoenix",
+      "pkg/views"
+    ],
+    "base": "a323a2f1aabdadfe2afa203f228caba13e6d115a",
+    "feature": "7e64d10b24cbd29b89b6a8f77226ac2bee9c1b63",
+    "feature_directories": [
+      "pkg/pulse",
+      "pkg/pulse/phoenix",
+      "examples/pulse/phoenix",
+      "bench/replay"
+    ],
+    "omit": [
+      "bench/replay/completion.blood",
+      "bench/replay/file_form.blood",
+      "bench/replay/query.blood",
+      "pkg/pulse/phoenix/completion.blood",
+      "pkg/pulse/phoenix/completion_tests.blood",
+      "pkg/pulse/phoenix/form_files.blood",
+      "pkg/pulse/phoenix/form_files_tests.blood",
+      "pkg/pulse/phoenix/page_files.blood",
+      "pkg/pulse/phoenix/page_files_tests.blood",
+      "pkg/pulse/phoenix/pages.blood",
+      "pkg/pulse/phoenix/pages_query_tests.blood",
+      "pkg/pulse/phoenix/pages_tests.blood",
+      "pkg/pulse/phoenix/query.blood"
+    ],
+    "overrides": {
+      "bench/replay/package.blood": "cf9df870c7c7487443432ccaaf4d1f94a7e164ce",
+      "pkg/pulse/uploads.blood": "712635e524cd2d89ab8d5c02fbd85a7fdcb7d2ee",
+      "pkg/pulse/uploads_tests.blood": "cec861cd5c81920cee8e60887dbbfc9d28822860"
+    },
+    "source_sha256": "229fa8d5af43e50580e26678b1bd9eb6db7885208e1d05b70015119f6652a51a",
+    "source_count": 680,
+    "after": {
+      "overrides": {
+        "examples/pulse/phoenix/outline_tests.blood": "4f499398559dcd66e0097b3cf98e8ef346a6b3c4",
+        "pkg/pulse/phoenix/repeated_tree_tests.blood": "248a3771e2d03f15f2988206fd92cd247a7cba4a",
+        "pkg/pulse/phoenix/shared.blood": "d887a10f3e77bea3e1bb4e2012ec61e63c663742",
+        "pkg/pulse/phoenix/shared_repeated_tests.blood": "0d7b73c1f77a283dbed9c086e79907ccd7aa812c",
+        "pkg/pulse/phoenix/tree_delta.blood": "3a003ee316c6de8b03893c598b9487f5b9266b17",
+        "pkg/pulse/phoenix/tree_join.blood": "931d9b0a24852e3bfe98998495a048a6b8ed04c1",
+        "pkg/pulse/phoenix/tree_json.blood": "bed2058caaed3281f50bfade4f3c7af4ebdfd02e",
+        "pkg/pulse/phoenix/tree_projection_tests.blood": "be2490cba59a4a996375aa23160a510e0e249a89",
+        "pkg/pulse/phoenix/tree_reply.blood": "3594608a6b3ecefeb5f5d3e428bdd518e05f458a",
+        "pkg/pulse/phoenix/tree_sources.blood": "2b065fe777f7fc38777a73e526036b035cac45da",
+        "pkg/pulse/phoenix/tree_sources_tests.blood": "c8e022ed801bb08304f6b28edb957e2fb78cbe82"
+      },
+      "source_count": 683,
+      "source_sha256": "0b1e94dc29a1e6436177746833ce81e4bc7728045c4f4e771e4020e37cc44b56"
+    }
+  },
+  "blood": {
+    "name": "Blood 0.0.25 #e480e909",
+    "sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de"
+  },
+  "client": {
+    "phoenix": "1.8.19",
+    "phoenix_live_view": "1.2.0",
+    "transport": "WebSocket",
+    "chromium": "156.0.8078.79"
+  },
+  "build": "blood build phxboard.main --dev --all-errors --frozen",
+  "headers": "Document size excludes headers. Join and reply sizes are WebSocket payload bytes before transport framing. All runs use the same client and fixtures on CPU 0. Elapsed times on this shared host are descriptive only.",
+  "runs": {
+    "before": {
+      "executable": "phxboard-field-before",
+      "sha256": "b16ed3f0580520b3a142eb385142b601be6c9374c316d5dba1c4cef9df3213c7",
+      "raw": {
+        "index": {
+          "scenario": "Toggle one detail under the same recursively loaded group",
+          "checkout": {
+            "revision": "ebe8bd83e2c03abf2273b6943dd9adab497496fa",
+            "modified": false
+          },
+          "binary": "phxboard-field-before",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 40.099999994039536,
+              "p95_ms": 79,
+              "mean_reply_bytes": 250.5,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 6790
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 6790,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 40.099999994039536,
+                  "bytes": 268
+                },
+                {
+                  "ms": 79,
+                  "bytes": 233
+                },
+                {
+                  "ms": 62.400000005960464,
+                  "bytes": 268
+                },
+                {
+                  "ms": 37.599999994039536,
+                  "bytes": 233
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 55.80000000447035,
+              "p95_ms": 87.70000000298023,
+              "mean_reply_bytes": 252,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 17559
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 17559,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 26.599999994039536,
+                  "bytes": 270
+                },
+                {
+                  "ms": 87.70000000298023,
+                  "bytes": 234
+                },
+                {
+                  "ms": 58.899999998509884,
+                  "bytes": 270
+                },
+                {
+                  "ms": 55.80000000447035,
+                  "bytes": 234
+                }
+              ]
+            }
+          ]
+        },
+        "regroup": {
+          "scenario": "Regroup the same sightings by species and star",
+          "checkout": {
+            "revision": "ebe8bd83e2c03abf2273b6943dd9adab497496fa",
+            "modified": false
+          },
+          "binary": "phxboard-field-before",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 135.39999999850988,
+              "p95_ms": 154.29999999701977,
+              "mean_reply_bytes": 2636.5,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 6790
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 6790,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 108.29999999701977,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 139.20000000298023,
+                  "bytes": 3175,
+                  "components": 3
+                },
+                {
+                  "ms": 154.29999999701977,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 135.39999999850988,
+                  "bytes": 3175,
+                  "components": 3
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 277.29999999701977,
+              "p95_ms": 295.30000000447035,
+              "mean_reply_bytes": 9571.5,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 17559
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 17559,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 229.20000000298023,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 288.69999999552965,
+                  "bytes": 3690,
+                  "components": 3
+                },
+                {
+                  "ms": 277.29999999701977,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 295.30000000447035,
+                  "bytes": 3690,
+                  "components": 3
+                }
+              ]
+            }
+          ]
+        },
+        "reorder": {
+          "scenario": "Reverse and restore one group of sightings",
+          "checkout": {
+            "revision": "ebe8bd83e2c03abf2273b6943dd9adab497496fa",
+            "modified": false
+          },
+          "binary": "phxboard-field-before",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 72.60000000149012,
+              "p95_ms": 85.5,
+              "mean_reply_bytes": 268.5,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 6790
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 6790,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 72.60000000149012,
+                  "bytes": 272,
+                  "components": 1
+                },
+                {
+                  "ms": 53,
+                  "bytes": 265,
+                  "components": 1
+                },
+                {
+                  "ms": 80.5,
+                  "bytes": 272,
+                  "components": 1
+                },
+                {
+                  "ms": 85.5,
+                  "bytes": 265,
+                  "components": 1
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 140.89999999850988,
+              "p95_ms": 575.8999999985099,
+              "mean_reply_bytes": 776.5,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 17559
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 17559,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 575.8999999985099,
+                  "bytes": 780,
+                  "components": 1
+                },
+                {
+                  "ms": 140.89999999850988,
+                  "bytes": 773,
+                  "components": 1
+                },
+                {
+                  "ms": 116.69999999552965,
+                  "bytes": 780,
+                  "components": 1
+                },
+                {
+                  "ms": 153.20000000298023,
+                  "bytes": 773,
+                  "components": 1
+                }
+              ]
+            }
+          ]
+        },
+        "collapse": {
+          "scenario": "Collapse and remount one group of sightings",
+          "checkout": {
+            "revision": "ebe8bd83e2c03abf2273b6943dd9adab497496fa",
+            "modified": false
+          },
+          "binary": "phxboard-field-before",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 71.5,
+              "p95_ms": 86.10000000149012,
+              "mean_reply_bytes": 1248,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 6790
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 6790,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 86.10000000149012,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 84.29999999701977,
+                  "bytes": 2243,
+                  "components": 3
+                },
+                {
+                  "ms": 56.100000001490116,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 71.5,
+                  "bytes": 2243,
+                  "components": 3
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 161.79999999701977,
+              "p95_ms": 251.10000000149012,
+              "mean_reply_bytes": 6709,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 17559
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 17559,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 105.70000000298023,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 212.90000000596046,
+                  "bytes": 13165,
+                  "components": 40
+                },
+                {
+                  "ms": 251.10000000149012,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 161.79999999701977,
+                  "bytes": 13165,
+                  "components": 40
+                }
+              ]
+            }
+          ]
+        },
+        "species": {
+          "scenario": "Open one group per species, then regroup by star and species",
+          "checkout": {
+            "revision": "ebe8bd83e2c03abf2273b6943dd9adab497496fa",
+            "modified": false
+          },
+          "binary": "phxboard-field-before",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 113.80000000447035,
+              "p95_ms": 171.89999999850988,
+              "mean_reply_bytes": 2636.5,
+              "projected_html_bytes": 5177,
+              "projected_offset_pairs": 107,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 8185
+              },
+              "first_document_bytes": 6693,
+              "join_bytes": 8185,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 171.89999999850988,
+                  "bytes": 3175,
+                  "components": 3
+                },
+                {
+                  "ms": 130.69999999552965,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 113.80000000447035,
+                  "bytes": 3175,
+                  "components": 3
+                },
+                {
+                  "ms": 103.59999999403954,
+                  "bytes": 2098,
+                  "components": 4
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 199.89999999850988,
+              "p95_ms": 565.5,
+              "mean_reply_bytes": 9571.5,
+              "projected_html_bytes": 59089,
+              "projected_offset_pairs": 1254,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 92109
+              },
+              "first_document_bytes": 67091,
+              "join_bytes": 92109,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 168.70000000298023,
+                  "bytes": 3690,
+                  "components": 3
+                },
+                {
+                  "ms": 199.89999999850988,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 215.79999999701977,
+                  "bytes": 3690,
+                  "components": 3
+                },
+                {
+                  "ms": 565.5,
+                  "bytes": 15453,
+                  "components": 41
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "integrated_changed_files": "7f1297d7a5b506a303b34c9237cedf20430b8c25"
+    },
+    "after": {
+      "executable": "phxboard-field-after",
+      "sha256": "bf6819231c3868d527bdc0e01b7fca32ace83472bea82f6e0649ff4e48b790cd",
+      "raw": {
+        "index": {
+          "scenario": "Toggle one detail under the same recursively loaded group",
+          "checkout": {
+            "revision": "b4af6929b7fc27a800e1c148d3c2b8b1e1e434b4",
+            "modified": false
+          },
+          "binary": "phxboard-field-after",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 73.29999999701977,
+              "p95_ms": 122.90000000596046,
+              "mean_reply_bytes": 250.5,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 5174
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 5174,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 57.79999999701977,
+                  "bytes": 268
+                },
+                {
+                  "ms": 122.90000000596046,
+                  "bytes": 233
+                },
+                {
+                  "ms": 116.39999999850988,
+                  "bytes": 268
+                },
+                {
+                  "ms": 73.29999999701977,
+                  "bytes": 233
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 60.100000001490116,
+              "p95_ms": 66.79999999701977,
+              "mean_reply_bytes": 252,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 15941
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 15941,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 44,
+                  "bytes": 270
+                },
+                {
+                  "ms": 64.60000000149012,
+                  "bytes": 234
+                },
+                {
+                  "ms": 60.100000001490116,
+                  "bytes": 270
+                },
+                {
+                  "ms": 66.79999999701977,
+                  "bytes": 234
+                }
+              ]
+            }
+          ]
+        },
+        "regroup": {
+          "scenario": "Regroup the same sightings by species and star",
+          "checkout": {
+            "revision": "b4af6929b7fc27a800e1c148d3c2b8b1e1e434b4",
+            "modified": false
+          },
+          "binary": "phxboard-field-after",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 113.10000000149012,
+              "p95_ms": 136.90000000596046,
+              "mean_reply_bytes": 2223,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 5174
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 5174,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 126.39999999850988,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 103.60000000149012,
+                  "bytes": 2348,
+                  "components": 3
+                },
+                {
+                  "ms": 136.90000000596046,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 113.10000000149012,
+                  "bytes": 2348,
+                  "components": 3
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 214.20000000298023,
+              "p95_ms": 401.29999999701977,
+              "mean_reply_bytes": 9158,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 15941
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 15941,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 215.60000000149012,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 401.29999999701977,
+                  "bytes": 2863,
+                  "components": 3
+                },
+                {
+                  "ms": 214.20000000298023,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 210.69999999552965,
+                  "bytes": 2863,
+                  "components": 3
+                }
+              ]
+            }
+          ]
+        },
+        "reorder": {
+          "scenario": "Reverse and restore one group of sightings",
+          "checkout": {
+            "revision": "b4af6929b7fc27a800e1c148d3c2b8b1e1e434b4",
+            "modified": false
+          },
+          "binary": "phxboard-field-after",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 45.600000001490116,
+              "p95_ms": 60.30000000447035,
+              "mean_reply_bytes": 268.5,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 5174
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 5174,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 45.600000001490116,
+                  "bytes": 272,
+                  "components": 1
+                },
+                {
+                  "ms": 60.30000000447035,
+                  "bytes": 265,
+                  "components": 1
+                },
+                {
+                  "ms": 51,
+                  "bytes": 272,
+                  "components": 1
+                },
+                {
+                  "ms": 44.399999998509884,
+                  "bytes": 265,
+                  "components": 1
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 132.5,
+              "p95_ms": 805.6000000014901,
+              "mean_reply_bytes": 776.5,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 15941
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 15941,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 132.5,
+                  "bytes": 780,
+                  "components": 1
+                },
+                {
+                  "ms": 106.09999999403954,
+                  "bytes": 773,
+                  "components": 1
+                },
+                {
+                  "ms": 163.10000000149012,
+                  "bytes": 780,
+                  "components": 1
+                },
+                {
+                  "ms": 805.6000000014901,
+                  "bytes": 773,
+                  "components": 1
+                }
+              ]
+            }
+          ]
+        },
+        "collapse": {
+          "scenario": "Collapse and remount one group of sightings",
+          "checkout": {
+            "revision": "b4af6929b7fc27a800e1c148d3c2b8b1e1e434b4",
+            "modified": false
+          },
+          "binary": "phxboard-field-after",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 79.10000000149012,
+              "p95_ms": 102.79999999701977,
+              "mean_reply_bytes": 1248,
+              "projected_html_bytes": 5070,
+              "projected_offset_pairs": 119,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 5174
+              },
+              "first_document_bytes": 6489,
+              "join_bytes": 5174,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 102.79999999701977,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 79.10000000149012,
+                  "bytes": 2243,
+                  "components": 3
+                },
+                {
+                  "ms": 87.69999999552965,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 48.399999998509884,
+                  "bytes": 2243,
+                  "components": 3
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 92.5,
+              "p95_ms": 116.10000000149012,
+              "mean_reply_bytes": 6709,
+              "projected_html_bytes": 30850,
+              "projected_offset_pairs": 674,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 15941
+              },
+              "first_document_bytes": 35402,
+              "join_bytes": 15941,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 105.19999999552965,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 92.5,
+                  "bytes": 13165,
+                  "components": 40
+                },
+                {
+                  "ms": 116.10000000149012,
+                  "bytes": 253,
+                  "components": 1
+                },
+                {
+                  "ms": 84.59999999403954,
+                  "bytes": 13165,
+                  "components": 40
+                }
+              ]
+            }
+          ]
+        },
+        "species": {
+          "scenario": "Open one group per species, then regroup by star and species",
+          "checkout": {
+            "revision": "b4af6929b7fc27a800e1c148d3c2b8b1e1e434b4",
+            "modified": false
+          },
+          "binary": "phxboard-field-after",
+          "browser": "156.0.8078.79",
+          "warmup": 10,
+          "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+          "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+          "results": [
+            {
+              "rows": 3,
+              "samples": 4,
+              "median_ms": 104.80000000447035,
+              "p95_ms": 135.5,
+              "mean_reply_bytes": 2223,
+              "projected_html_bytes": 5177,
+              "projected_offset_pairs": 107,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 4921
+              },
+              "first_document_bytes": 6693,
+              "join_bytes": 4921,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 104.80000000447035,
+                  "bytes": 2348,
+                  "components": 3
+                },
+                {
+                  "ms": 102.19999999552965,
+                  "bytes": 2098,
+                  "components": 4
+                },
+                {
+                  "ms": 135.5,
+                  "bytes": 2348,
+                  "components": 3
+                },
+                {
+                  "ms": 125.69999999552965,
+                  "bytes": 2098,
+                  "components": 4
+                }
+              ]
+            },
+            {
+              "rows": 40,
+              "samples": 4,
+              "median_ms": 235.60000000149012,
+              "p95_ms": 414.3999999985099,
+              "mean_reply_bytes": 9158,
+              "projected_html_bytes": 59089,
+              "projected_offset_pairs": 1254,
+              "mount": {
+                "requests": 1,
+                "request_bytes": 372,
+                "replies": 1,
+                "reply_bytes": 28422
+              },
+              "first_document_bytes": 67091,
+              "join_bytes": 28422,
+              "scripts": [
+                {
+                  "path": "/log.js",
+                  "bytes": 7251
+                },
+                {
+                  "path": "/phoenix.mjs",
+                  "bytes": 59290
+                },
+                {
+                  "path": "/phoenix_live_view.esm.js",
+                  "bytes": 238928
+                }
+              ],
+              "raw": [
+                {
+                  "ms": 235.60000000149012,
+                  "bytes": 2863,
+                  "components": 3
+                },
+                {
+                  "ms": 208.10000000149012,
+                  "bytes": 15453,
+                  "components": 41
+                },
+                {
+                  "ms": 276.69999999552965,
+                  "bytes": 2863,
+                  "components": 3
+                },
+                {
+                  "ms": 414.3999999985099,
+                  "bytes": 15453,
+                  "components": 41
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "integrated_changed_files": "e2e07d84e1a307e8a45c0c2e04bdf383359f878c"
+    }
+  },
+  "driver_blobs": {
+    "examples/pulse/phoenix/external.js": "03c708a8123373fddff6b8fa6ea0c923880f8b04",
+    "examples/pulse/phoenix/log.css": "28822cbfdb1262a29e25587ad82b22ed8e34d8d0",
+    "examples/pulse/phoenix/log.js": "191aaec85272980229499236755367ec8e3e8913",
+    "examples/pulse/phoenix/observer.html": "153731a55dfdb4e46fa8a283162a06fa7082cefc",
+    "examples/pulse/phoenix/package-lock.json": "7f05ca736008064cc7c1b3bdc416f403780c116d",
+    "examples/pulse/phoenix/package.json": "5959a03a767f6070b55651e0b9140440b116112a",
+    "tests/pulse/fixture.mjs": "74e2c56d33a407c324da7c6b12de884a990dee44",
+    "tests/pulse/phoenix-bench.mjs": "e3adc44414d7bcbb026513ec79522af193363563",
+    "tests/pulse/phoenix-fixture.mjs": "046d03fe2b28075467cfc24e35ad6bab48089c86"
+  },
+  "native": {
+    "driver": "bench/replay/sharing.blood.in",
+    "driver_sha256": "6a81636a5636264a86bca6e9aed34ff16243bff3734ecd35e78928dacd509015",
+    "build": "blood build phxboard.main --release --frozen --all-errors",
+    "trial_order": [
+      "before/after",
+      "after/before",
+      "before/after",
+      "after/before",
+      "before/after",
+      "after/before"
+    ],
+    "description": "Payload size excludes channel, WebSocket framing and reply wrapper. Six rounds of nine samples after three warmup batches. Both builds run unchanged Field log inputs with the pinned driver on CPU 0.",
+    "runs": {
+      "before": {
+        "name": "rejoin-before-release",
+        "sha256": "7b5b0b024b9b1db5502269e29b1028e38b5361aeeee75efca2c859fac2821cde",
+        "rounds": [
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 392078044,
+                "min_ns_per_iter": 56952.69140625,
+                "median_ns_per_iter": 72257.1171875,
+                "mean_ns_per_iter": 85086.38107638889,
+                "p95_ns_per_iter": 134370.79296875,
+                "max_ns_per_iter": 134370.79296875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 92.7105904684346,
+              "hw": null,
+              "rss_bytes": 1921024,
+              "peak_rss_bytes": 1925120,
+              "checksum": 41158656,
+              "batch_ns": [
+                34851005,
+                56799770,
+                29159778,
+                34816840,
+                68797846,
+                36995644,
+                49822515,
+                31481994,
+                49352652
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 442321562,
+                "min_ns_per_iter": 64508.501953125,
+                "median_ns_per_iter": 87642.234375,
+                "mean_ns_per_iter": 95989.92230902778,
+                "p95_ns_per_iter": 148308.1953125,
+                "max_ns_per_iter": 148308.1953125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 92.35273447465664,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 49729536,
+              "batch_ns": [
+                35656682,
+                54212569,
+                39237304,
+                72290379,
+                33126779,
+                53962876,
+                33028353,
+                75933796,
+                44872824
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 236064033,
+                "min_ns_per_iter": 36064.666015625,
+                "median_ns_per_iter": 40944.84375,
+                "mean_ns_per_iter": 51229.173828125,
+                "p95_ns_per_iter": 100680.7421875,
+                "max_ns_per_iter": 100680.7421875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 165.8572698790675,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                19169737,
+                34396713,
+                18828114,
+                22813051,
+                20746847,
+                51548540,
+                29132162,
+                18465109,
+                20963760
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 40394566,
+                "min_ns_per_iter": 82479.375,
+                "median_ns_per_iter": 189816.70833333334,
+                "mean_ns_per_iter": 187011.87962962964,
+                "p95_ns_per_iter": 288771.4583333333,
+                "max_ns_per_iter": 288771.4583333333,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                2731318,
+                6930515,
+                2835318,
+                4303499,
+                4555601,
+                6838692,
+                1979505,
+                4966056,
+                5254062
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 33141654,
+                "min_ns_per_iter": 30354.666666666668,
+                "median_ns_per_iter": 32400.0,
+                "mean_ns_per_iter": 153433.58333333334,
+                "p95_ns_per_iter": 925971.25,
+                "max_ns_per_iter": 925971.25,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                755587,
+                777600,
+                22223310,
+                751624,
+                893883,
+                2862004,
+                752503,
+                728512,
+                3396631
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 175446691,
+                "min_ns_per_iter": 196485.21875,
+                "median_ns_per_iter": 268364.21875,
+                "mean_ns_per_iter": 304594.94965277775,
+                "p95_ns_per_iter": 688065.8125,
+                "max_ns_per_iter": 688065.8125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 65.09064465211982,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 13415424,
+              "batch_ns": [
+                18161923,
+                17175310,
+                16072579,
+                12944032,
+                18452404,
+                44036212,
+                12575054,
+                21014910,
+                15014267
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 661483882,
+                "min_ns_per_iter": 886964.078125,
+                "median_ns_per_iter": 1194417.78125,
+                "mean_ns_per_iter": 1148409.517361111,
+                "p95_ns_per_iter": 1377879.140625,
+                "max_ns_per_iter": 1377879.140625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 77.04004532124425,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 70669824,
+              "batch_ns": [
+                81959835,
+                76442738,
+                88184265,
+                66933804,
+                59179271,
+                72286852,
+                56765701,
+                82869000,
+                76862416
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 310497760,
+                "min_ns_per_iter": 326621.15625,
+                "median_ns_per_iter": 452139.75,
+                "mean_ns_per_iter": 539058.6111111111,
+                "p95_ns_per_iter": 821245.453125,
+                "max_ns_per_iter": 821245.453125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 169.78378919349603,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 58956288,
+              "batch_ns": [
+                25306045,
+                49770956,
+                30901116,
+                28503857,
+                46826253,
+                28936944,
+                52559709,
+                20903754,
+                26789126
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 852118589,
+                "min_ns_per_iter": 2911195.7916666665,
+                "median_ns_per_iter": 3299397.7083333335,
+                "mean_ns_per_iter": 3944993.467592593,
+                "p95_ns_per_iter": 7722115.125,
+                "max_ns_per_iter": 7722115.125,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 16966044,
+              "batch_ns": [
+                77930581,
+                91836927,
+                76987308,
+                93717904,
+                69868699,
+                79185545,
+                70023146,
+                107237716,
+                185330763
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 34361823,
+                "min_ns_per_iter": 34956.458333333336,
+                "median_ns_per_iter": 111919.0,
+                "mean_ns_per_iter": 159082.51388888888,
+                "p95_ns_per_iter": 658871.9583333334,
+                "max_ns_per_iter": 658871.9583333334,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 112896,
+              "batch_ns": [
+                838955,
+                4389809,
+                1924981,
+                15812927,
+                2776220,
+                2686056,
+                934903,
+                3976782,
+                1021190
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 390051908,
+                "min_ns_per_iter": 63383.328125,
+                "median_ns_per_iter": 73082.119140625,
+                "mean_ns_per_iter": 84646.68142361111,
+                "p95_ns_per_iter": 125340.0234375,
+                "max_ns_per_iter": 125340.0234375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 91.66400863540572,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 41158656,
+              "batch_ns": [
+                34868380,
+                45246566,
+                33001670,
+                64174092,
+                37418045,
+                58019594,
+                33893026,
+                32452264,
+                50978271
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 603636137,
+                "min_ns_per_iter": 60064.234375,
+                "median_ns_per_iter": 123464.5859375,
+                "mean_ns_per_iter": 130997.42556423611,
+                "p95_ns_per_iter": 253951.6328125,
+                "max_ns_per_iter": 253951.6328125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 65.55726031509415,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 49729536,
+              "batch_ns": [
+                81581569,
+                63213868,
+                65548427,
+                71369894,
+                61731162,
+                54619900,
+                44795193,
+                30752888,
+                130023236
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 419767755,
+                "min_ns_per_iter": 42024.033203125,
+                "median_ns_per_iter": 70405.94921875,
+                "mean_ns_per_iter": 91095.43294270833,
+                "p95_ns_per_iter": 228216.330078125,
+                "max_ns_per_iter": 228216.330078125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 96.45491716758887,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                69511773,
+                116846761,
+                36047846,
+                44927862,
+                29061326,
+                42202508,
+                31803132,
+                27850242,
+                21516305
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 60686851,
+                "min_ns_per_iter": 73019.875,
+                "median_ns_per_iter": 200962.66666666666,
+                "mean_ns_per_iter": 280957.64351851854,
+                "p95_ns_per_iter": 974813.125,
+                "max_ns_per_iter": 974813.125,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                2527280,
+                4823104,
+                1752477,
+                4800039,
+                23395515,
+                8105755,
+                1822542,
+                5525555,
+                7934584
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 13887828,
+                "min_ns_per_iter": 31176.958333333332,
+                "median_ns_per_iter": 34272.041666666664,
+                "mean_ns_per_iter": 64295.5,
+                "p95_ns_per_iter": 150006.29166666666,
+                "max_ns_per_iter": 150006.29166666666,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                809742,
+                3600151,
+                748247,
+                792679,
+                797149,
+                3156199,
+                918410,
+                822529,
+                2242722
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 160149663,
+                "min_ns_per_iter": 143670.671875,
+                "median_ns_per_iter": 215383.609375,
+                "mean_ns_per_iter": 278037.609375,
+                "p95_ns_per_iter": 532862.640625,
+                "max_ns_per_iter": 532862.640625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 81.10180737841951,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 13415424,
+              "batch_ns": [
+                28434154,
+                14126674,
+                10227614,
+                13784551,
+                25486119,
+                34103209,
+                13068939,
+                11723480,
+                9194923
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 542358365,
+                "min_ns_per_iter": 701984.71875,
+                "median_ns_per_iter": 980021.921875,
+                "mean_ns_per_iter": 941594.3836805555,
+                "p95_ns_per_iter": 1302826.65625,
+                "max_ns_per_iter": 1302826.65625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 93.89381803209983,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 70669824,
+              "batch_ns": [
+                52666208,
+                64477960,
+                62721403,
+                49735249,
+                83380906,
+                71791650,
+                44927022,
+                67352049,
+                45305918
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 339636025,
+                "min_ns_per_iter": 365019.296875,
+                "median_ns_per_iter": 481804.484375,
+                "mean_ns_per_iter": 589645.8767361111,
+                "p95_ns_per_iter": 1363477.984375,
+                "max_ns_per_iter": 1363477.984375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 159.33018992046405,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 58956288,
+              "batch_ns": [
+                26232704,
+                23361235,
+                24162246,
+                41812489,
+                87262591,
+                32625120,
+                24427334,
+                48916819,
+                30835487
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 1076768499,
+                "min_ns_per_iter": 3359312.0,
+                "median_ns_per_iter": 4161236.0,
+                "mean_ns_per_iter": 4985039.347222222,
+                "p95_ns_per_iter": 9328543.875,
+                "max_ns_per_iter": 9328543.875,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 16966044,
+              "batch_ns": [
+                80623488,
+                86065274,
+                90166845,
+                99869664,
+                111880996,
+                120180088,
+                223885053,
+                86399742,
+                177697349
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 20669696,
+                "min_ns_per_iter": 61222.833333333336,
+                "median_ns_per_iter": 101194.54166666667,
+                "mean_ns_per_iter": 95693.03703703704,
+                "p95_ns_per_iter": 120765.0,
+                "max_ns_per_iter": 120765.0,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 112896,
+              "batch_ns": [
+                1469348,
+                2428669,
+                2659502,
+                2898360,
+                2462920,
+                2711459,
+                1737033,
+                2133680,
+                2168725
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 359855042,
+                "min_ns_per_iter": 52380.11328125,
+                "median_ns_per_iter": 68705.30078125,
+                "mean_ns_per_iter": 78093.54210069444,
+                "p95_ns_per_iter": 119064.337890625,
+                "max_ns_per_iter": 119064.337890625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 97.50339382588349,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 41158656,
+              "batch_ns": [
+                35177114,
+                32371557,
+                50668324,
+                32024148,
+                53689868,
+                26818618,
+                60960941,
+                32593182,
+                35551290
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 404500342,
+                "min_ns_per_iter": 58516.59765625,
+                "median_ns_per_iter": 80621.232421875,
+                "mean_ns_per_iter": 87782.19227430556,
+                "p95_ns_per_iter": 115016.447265625,
+                "max_ns_per_iter": 115016.447265625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 100.39538911593034,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 49729536,
+              "batch_ns": [
+                41278071,
+                58888421,
+                29960498,
+                36697801,
+                52201912,
+                34844512,
+                58042546,
+                34731961,
+                57854620
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 207582359,
+                "min_ns_per_iter": 29214.763671875,
+                "median_ns_per_iter": 37795.884765625,
+                "mean_ns_per_iter": 45048.254991319445,
+                "p95_ns_per_iter": 83463.208984375,
+                "max_ns_per_iter": 83463.208984375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 179.67564569824148,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                42733163,
+                17012660,
+                21102288,
+                19351493,
+                37825367,
+                14957959,
+                16145651,
+                19816507,
+                18637271
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 43535158,
+                "min_ns_per_iter": 145212.54166666666,
+                "median_ns_per_iter": 211440.29166666666,
+                "mean_ns_per_iter": 201551.65740740742,
+                "p95_ns_per_iter": 278736.7083333333,
+                "max_ns_per_iter": 278736.7083333333,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                5466239,
+                3732064,
+                3719473,
+                3485101,
+                6689681,
+                4177526,
+                5202599,
+                5074567,
+                5987908
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 19240404,
+                "min_ns_per_iter": 37743.375,
+                "median_ns_per_iter": 82893.875,
+                "mean_ns_per_iter": 89075.94444444444,
+                "p95_ns_per_iter": 161679.70833333334,
+                "max_ns_per_iter": 161679.70833333334,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                3870159,
+                964415,
+                1039546,
+                2763039,
+                2340643,
+                3880313,
+                1486995,
+                1989453,
+                905841
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 156933642,
+                "min_ns_per_iter": 181723.859375,
+                "median_ns_per_iter": 240037.0625,
+                "mean_ns_per_iter": 272454.2395833333,
+                "p95_ns_per_iter": 512339.921875,
+                "max_ns_per_iter": 512339.921875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 72.77209535090024,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 13415424,
+              "batch_ns": [
+                11630327,
+                22137503,
+                12651546,
+                12668139,
+                20573495,
+                15660845,
+                13459660,
+                32789755,
+                15362372
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 634653707,
+                "min_ns_per_iter": 501884.375,
+                "median_ns_per_iter": 1155746.40625,
+                "mean_ns_per_iter": 1101829.3524305555,
+                "p95_ns_per_iter": 1843783.953125,
+                "max_ns_per_iter": 1843783.953125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 79.61781191997541,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 70669824,
+              "batch_ns": [
+                89464542,
+                52105461,
+                61836727,
+                118002173,
+                75017413,
+                32120600,
+                78377929,
+                53761092,
+                73967770
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 272671749,
+                "min_ns_per_iter": 367922.984375,
+                "median_ns_per_iter": 408869.6875,
+                "mean_ns_per_iter": 473388.453125,
+                "p95_ns_per_iter": 639467.296875,
+                "max_ns_per_iter": 639467.296875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 187.7517515895575,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 58956288,
+              "batch_ns": [
+                39549790,
+                23547071,
+                26167660,
+                40925907,
+                24838992,
+                25192237,
+                27882603,
+                39926768,
+                24640721
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 746246377,
+                "min_ns_per_iter": 2693335.5833333335,
+                "median_ns_per_iter": 3595867.3333333335,
+                "mean_ns_per_iter": 3454844.337962963,
+                "p95_ns_per_iter": 3978545.4166666665,
+                "max_ns_per_iter": 3978545.4166666665,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 16966044,
+              "batch_ns": [
+                65970710,
+                86300816,
+                77069995,
+                91341001,
+                86243721,
+                95485090,
+                87137524,
+                64640054,
+                92057466
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 41270249,
+                "min_ns_per_iter": 37738.958333333336,
+                "median_ns_per_iter": 100979.16666666667,
+                "mean_ns_per_iter": 191065.96759259258,
+                "p95_ns_per_iter": 973029.75,
+                "max_ns_per_iter": 973029.75,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 112896,
+              "batch_ns": [
+                2475158,
+                3205906,
+                23352714,
+                968485,
+                2120355,
+                4909050,
+                905735,
+                909346,
+                2423500
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 356110899,
+                "min_ns_per_iter": 55396.73046875,
+                "median_ns_per_iter": 74322.693359375,
+                "mean_ns_per_iter": 77281.01106770833,
+                "p95_ns_per_iter": 111478.509765625,
+                "max_ns_per_iter": 111478.509765625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 90.13397789028045,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 41158656,
+              "batch_ns": [
+                28363126,
+                31883537,
+                46070057,
+                33245372,
+                57076997,
+                32291887,
+                38053219,
+                46545901,
+                42580803
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 394293538,
+                "min_ns_per_iter": 65799.47265625,
+                "median_ns_per_iter": 71632.634765625,
+                "mean_ns_per_iter": 85567.17404513889,
+                "p95_ns_per_iter": 111084.45703125,
+                "max_ns_per_iter": 111084.45703125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 112.99319125260126,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 49729536,
+              "batch_ns": [
+                33689330,
+                33867523,
+                51775051,
+                36675909,
+                56588736,
+                34179214,
+                56495394,
+                34147139,
+                56875242
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 208991369,
+                "min_ns_per_iter": 31364.029296875,
+                "median_ns_per_iter": 36701.408203125,
+                "mean_ns_per_iter": 45354.02973090278,
+                "p95_ns_per_iter": 80264.6640625,
+                "max_ns_per_iter": 80264.6640625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 185.03377206713745,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                38580583,
+                16901192,
+                18791121,
+                16058383,
+                23381300,
+                41095508,
+                16350808,
+                18761533,
+                19070941
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 44666862,
+                "min_ns_per_iter": 99414.04166666667,
+                "median_ns_per_iter": 187671.95833333334,
+                "mean_ns_per_iter": 206791.02777777778,
+                "p95_ns_per_iter": 398073.25,
+                "max_ns_per_iter": 398073.25,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                2739297,
+                6543800,
+                5721392,
+                5278117,
+                2385937,
+                4366405,
+                9553758,
+                3574029,
+                4504127
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 18115565,
+                "min_ns_per_iter": 37244.25,
+                "median_ns_per_iter": 39988.541666666664,
+                "mean_ns_per_iter": 83868.35648148147,
+                "p95_ns_per_iter": 182947.875,
+                "max_ns_per_iter": 182947.875,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                893862,
+                959725,
+                4390749,
+                2956334,
+                904811,
+                2066013,
+                905546,
+                916610,
+                4121915
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 195940291,
+                "min_ns_per_iter": 176916.15625,
+                "median_ns_per_iter": 256667.078125,
+                "mean_ns_per_iter": 340174.11631944444,
+                "p95_ns_per_iter": 945384.984375,
+                "max_ns_per_iter": 945384.984375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 68.05703375597267,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 13415424,
+              "batch_ns": [
+                16426693,
+                12908742,
+                33424120,
+                11322634,
+                17072386,
+                18519452,
+                60504639,
+                11498235,
+                14263390
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 722380109,
+                "min_ns_per_iter": 766619.0625,
+                "median_ns_per_iter": 1089909.421875,
+                "mean_ns_per_iter": 1254132.1336805555,
+                "p95_ns_per_iter": 3188921.484375,
+                "max_ns_per_iter": 3188921.484375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 84.42719931872779,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 70669824,
+              "batch_ns": [
+                204090975,
+                75464771,
+                49063620,
+                68636844,
+                69754203,
+                53926523,
+                70297882,
+                72327993,
+                58817298
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 304503269,
+                "min_ns_per_iter": 344041.6875,
+                "median_ns_per_iter": 433971.59375,
+                "mean_ns_per_iter": 528651.5086805555,
+                "p95_ns_per_iter": 822371.125,
+                "max_ns_per_iter": 822371.125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 176.89176228484425,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 58956288,
+              "batch_ns": [
+                29603598,
+                22018668,
+                52631752,
+                27774182,
+                23589025,
+                50873226,
+                25201600,
+                23924154,
+                48887064
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 895210069,
+                "min_ns_per_iter": 2921205.375,
+                "median_ns_per_iter": 3594594.75,
+                "mean_ns_per_iter": 4144491.060185185,
+                "p95_ns_per_iter": 9554001.291666666,
+                "max_ns_per_iter": 9554001.291666666,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 16966044,
+              "batch_ns": [
+                80078538,
+                80693847,
+                86270274,
+                70108929,
+                83079268,
+                86871747,
+                90318269,
+                88493166,
+                229296031
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 134533421,
+                "min_ns_per_iter": 82204.83333333333,
+                "median_ns_per_iter": 177533.04166666666,
+                "mean_ns_per_iter": 622839.9120370371,
+                "p95_ns_per_iter": 3681268.1666666665,
+                "max_ns_per_iter": 3681268.1666666665,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 112896,
+              "batch_ns": [
+                88350436,
+                6767229,
+                4823296,
+                4260793,
+                1972916,
+                19615570,
+                2234806,
+                3194389,
+                3313986
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 377654250,
+                "min_ns_per_iter": 57758.5625,
+                "median_ns_per_iter": 84692.7578125,
+                "mean_ns_per_iter": 81956.21744791667,
+                "p95_ns_per_iter": 107237.12890625,
+                "max_ns_per_iter": 107237.12890625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 79.09767225706375,
+              "hw": null,
+              "rss_bytes": 1855488,
+              "peak_rss_bytes": 1859584,
+              "checksum": 41158656,
+              "batch_ns": [
+                52472731,
+                29572384,
+                43362692,
+                46485537,
+                34678050,
+                54905410,
+                31056593,
+                32005215,
+                53115638
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 403952030,
+                "min_ns_per_iter": 68666.60546875,
+                "median_ns_per_iter": 74130.240234375,
+                "mean_ns_per_iter": 87663.20095486111,
+                "p95_ns_per_iter": 121967.619140625,
+                "max_ns_per_iter": 121967.619140625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 109.1862103024283,
+              "hw": null,
+              "rss_bytes": 1892352,
+              "peak_rss_bytes": 1892352,
+              "checksum": 49729536,
+              "batch_ns": [
+                51222515,
+                35193444,
+                62447421,
+                37954683,
+                35746641,
+                51342559,
+                35913305,
+                58974160,
+                35157302
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 216856714,
+                "min_ns_per_iter": 36165.287109375,
+                "median_ns_per_iter": 40968.90625,
+                "mean_ns_per_iter": 47060.918836805555,
+                "p95_ns_per_iter": 78503.134765625,
+                "max_ns_per_iter": 78503.134765625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 165.7598559883448,
+              "hw": null,
+              "rss_bytes": 1892352,
+              "peak_rss_bytes": 1892352,
+              "checksum": 41723904,
+              "batch_ns": [
+                18516627,
+                24043062,
+                32325540,
+                18736318,
+                20976080,
+                22632771,
+                40193605,
+                20779526,
+                18653185
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 65354849,
+                "min_ns_per_iter": 117117.04166666667,
+                "median_ns_per_iter": 226016.375,
+                "mean_ns_per_iter": 302568.7453703704,
+                "p95_ns_per_iter": 988594.1666666666,
+                "max_ns_per_iter": 988594.1666666666,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1892352,
+              "peak_rss_bytes": 1892352,
+              "checksum": 1279112,
+              "batch_ns": [
+                7351957,
+                23726260,
+                4303763,
+                2970943,
+                6114001,
+                5032479,
+                5424393,
+                2810809,
+                7620244
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 19732100,
+                "min_ns_per_iter": 37613.791666666664,
+                "median_ns_per_iter": 93265.16666666667,
+                "mean_ns_per_iter": 91352.31481481482,
+                "p95_ns_per_iter": 162876.125,
+                "max_ns_per_iter": 162876.125,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1892352,
+              "peak_rss_bytes": 1892352,
+              "checksum": 112896,
+              "batch_ns": [
+                1558673,
+                1786973,
+                2678237,
+                3909027,
+                2796707,
+                902731,
+                2238364,
+                2931161,
+                930227
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 273334354,
+                "min_ns_per_iter": 202911.046875,
+                "median_ns_per_iter": 441133.1875,
+                "mean_ns_per_iter": 474538.80902777775,
+                "p95_ns_per_iter": 916109.65625,
+                "max_ns_per_iter": 916109.65625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 39.598018228905076,
+              "hw": null,
+              "rss_bytes": 2228224,
+              "peak_rss_bytes": 2228224,
+              "checksum": 13415424,
+              "batch_ns": [
+                12986307,
+                13881928,
+                35054703,
+                35101199,
+                16727527,
+                21163753,
+                51555395,
+                28232524,
+                58631018
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 734153362,
+                "min_ns_per_iter": 770960.5,
+                "median_ns_per_iter": 1083873.203125,
+                "mean_ns_per_iter": 1274571.8090277778,
+                "p95_ns_per_iter": 1983827.8125,
+                "max_ns_per_iter": 1983827.8125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 84.8973844308501,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 70669824,
+              "batch_ns": [
+                103725264,
+                94741569,
+                105842699,
+                126964980,
+                66572636,
+                69367885,
+                49633737,
+                67963120,
+                49341472
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 329122563,
+                "min_ns_per_iter": 329460.71875,
+                "median_ns_per_iter": 364726.125,
+                "mean_ns_per_iter": 571393.3385416666,
+                "p95_ns_per_iter": 1221520.046875,
+                "max_ns_per_iter": 1221520.046875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 210.475737102737,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 58956288,
+              "batch_ns": [
+                22959860,
+                23342472,
+                51491981,
+                21085486,
+                22898785,
+                23819531,
+                62483297,
+                78177283,
+                22863868
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 956634328,
+                "min_ns_per_iter": 2948163.4583333335,
+                "median_ns_per_iter": 3586526.5833333335,
+                "mean_ns_per_iter": 4428862.62962963,
+                "p95_ns_per_iter": 8049620.166666667,
+                "max_ns_per_iter": 8049620.166666667,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2592768,
+              "peak_rss_bytes": 2592768,
+              "checksum": 16966044,
+              "batch_ns": [
+                93029523,
+                70755923,
+                82699453,
+                90274786,
+                80523095,
+                85246150,
+                86076638,
+                174837876,
+                193190884
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 20952427,
+                "min_ns_per_iter": 30388.458333333332,
+                "median_ns_per_iter": 48123.25,
+                "mean_ns_per_iter": 97001.97685185185,
+                "p95_ns_per_iter": 278181.25,
+                "max_ns_per_iter": 278181.25,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2592768,
+              "peak_rss_bytes": 2592768,
+              "checksum": 112896,
+              "batch_ns": [
+                760547,
+                6676350,
+                1939451,
+                2014876,
+                1045438,
+                763734,
+                729323,
+                5867750,
+                1154958
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 559822322,
+                "min_ns_per_iter": 50503.0859375,
+                "median_ns_per_iter": 137514.927734375,
+                "mean_ns_per_iter": 121489.21918402778,
+                "p95_ns_per_iter": 233924.90234375,
+                "max_ns_per_iter": 233924.90234375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6707.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6699,
+              "mb_per_sec": 48.7147112707636,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 41158656,
+              "batch_ns": [
+                40015195,
+                36262671,
+                70407643,
+                34377429,
+                70547078,
+                119769550,
+                77298913,
+                85286263,
+                25857580
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 378700256,
+                "min_ns_per_iter": 54252.537109375,
+                "median_ns_per_iter": 76370.904296875,
+                "mean_ns_per_iter": 82183.21527777778,
+                "p95_ns_per_iter": 105590.572265625,
+                "max_ns_per_iter": 105590.572265625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 8102.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 8094,
+              "mb_per_sec": 105.98277019918955,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 49729536,
+              "batch_ns": [
+                54062373,
+                27777299,
+                36031805,
+                50513162,
+                35827008,
+                51526396,
+                39101903,
+                33574450,
+                50285860
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 210329750,
+                "min_ns_per_iter": 25508.376953125,
+                "median_ns_per_iter": 38604.30078125,
+                "mean_ns_per_iter": 45644.47699652778,
+                "p95_ns_per_iter": 89835.541015625,
+                "max_ns_per_iter": 89835.541015625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 175.91304239600086,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                15335440,
+                17935493,
+                19952224,
+                45995797,
+                20125150,
+                19757362,
+                19765402,
+                38402593,
+                13060289
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 43689305,
+                "min_ns_per_iter": 116077.79166666667,
+                "median_ns_per_iter": 163555.83333333334,
+                "mean_ns_per_iter": 202265.30092592593,
+                "p95_ns_per_iter": 316519.75,
+                "max_ns_per_iter": 316519.75,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                2966682,
+                6834470,
+                2785867,
+                6271279,
+                3440760,
+                6552127,
+                3316306,
+                3925340,
+                7596474
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 34102242,
+                "min_ns_per_iter": 28872.375,
+                "median_ns_per_iter": 29976.083333333332,
+                "mean_ns_per_iter": 157880.75,
+                "p95_ns_per_iter": 997374.9166666666,
+                "max_ns_per_iter": 997374.9166666666,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                719426,
+                709621,
+                23936998,
+                874950,
+                718019,
+                692937,
+                4769466,
+                973484,
+                707341
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 149379304,
+                "min_ns_per_iter": 135631.921875,
+                "median_ns_per_iter": 190931.09375,
+                "mean_ns_per_iter": 259339.06944444444,
+                "p95_ns_per_iter": 603440.859375,
+                "max_ns_per_iter": 603440.859375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 17476.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 17468,
+              "mb_per_sec": 91.48850329675545,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 13415424,
+              "batch_ns": [
+                11602537,
+                14543857,
+                26772241,
+                11913127,
+                12219590,
+                8680443,
+                11882867,
+                13144427,
+                38620215
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 573208012,
+                "min_ns_per_iter": 705179.96875,
+                "median_ns_per_iter": 980133.34375,
+                "mean_ns_per_iter": 995152.7986111111,
+                "p95_ns_per_iter": 1517795.546875,
+                "max_ns_per_iter": 1517795.546875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 92026.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 92018,
+              "mb_per_sec": 93.88314415254787,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 70669824,
+              "batch_ns": [
+                62728534,
+                97138915,
+                84700305,
+                48921897,
+                64666806,
+                45698201,
+                58363667,
+                45131518,
+                65858169
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 477296497,
+                "min_ns_per_iter": 328095.609375,
+                "median_ns_per_iter": 812811.09375,
+                "mean_ns_per_iter": 828639.7517361111,
+                "p95_ns_per_iter": 1480559.359375,
+                "max_ns_per_iter": 1480559.359375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 94.44506920523315,
+              "hw": null,
+              "rss_bytes": 2629632,
+              "peak_rss_bytes": 2629632,
+              "checksum": 58956288,
+              "batch_ns": [
+                27045847,
+                56478333,
+                79552861,
+                44424131,
+                52019910,
+                39660694,
+                62360803,
+                94755799,
+                20998119
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 688433962,
+                "min_ns_per_iter": 2341412.4166666665,
+                "median_ns_per_iter": 3157547.125,
+                "mean_ns_per_iter": 3187194.2685185187,
+                "p95_ns_per_iter": 3940190.3333333335,
+                "max_ns_per_iter": 3940190.3333333335,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 16966044,
+              "batch_ns": [
+                76428879,
+                94147686,
+                84264007,
+                94564568,
+                60653599,
+                73325964,
+                75781131,
+                56193898,
+                73074230
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 41120766,
+                "min_ns_per_iter": 34648.458333333336,
+                "median_ns_per_iter": 61900.25,
+                "mean_ns_per_iter": 190373.91666666666,
+                "p95_ns_per_iter": 1126400.1666666667,
+                "max_ns_per_iter": 1126400.1666666667,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2654208,
+              "peak_rss_bytes": 2654208,
+              "checksum": 112896,
+              "batch_ns": [
+                1485606,
+                3859896,
+                857650,
+                3197523,
+                1195572,
+                1787717,
+                27033604,
+                831563,
+                871635
+              ]
+            }
+          ]
+        ]
+      },
+      "after": {
+        "name": "rejoin-after-release",
+        "sha256": "2f0ca897f86be963f747aa827d41ae6e3fd163f88ac5444af574e2c5b8533152",
+        "rounds": [
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 439349410,
+                "min_ns_per_iter": 49137.94921875,
+                "median_ns_per_iter": 76148.39453125,
+                "mean_ns_per_iter": 95344.92404513889,
+                "p95_ns_per_iter": 180970.3515625,
+                "max_ns_per_iter": 180970.3515625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 66.75124316526494,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 31229952,
+              "batch_ns": [
+                30010281,
+                25158630,
+                25676502,
+                38987978,
+                46332568,
+                60985156,
+                81368014,
+                38173461,
+                92656820
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 358516295,
+                "min_ns_per_iter": 53254.552734375,
+                "median_ns_per_iter": 73866.607421875,
+                "mean_ns_per_iter": 77803.01540798611,
+                "p95_ns_per_iter": 124621.791015625,
+                "max_ns_per_iter": 124621.791015625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 65.38813908718427,
+              "hw": null,
+              "rss_bytes": 1949696,
+              "peak_rss_bytes": 1949696,
+              "checksum": 29675520,
+              "batch_ns": [
+                50026561,
+                30351760,
+                27266331,
+                44769773,
+                37819703,
+                47464801,
+                28676128,
+                28334881,
+                63806357
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 210811439,
+                "min_ns_per_iter": 33650.751953125,
+                "median_ns_per_iter": 41794.916015625,
+                "mean_ns_per_iter": 45749.01019965278,
+                "p95_ns_per_iter": 63904.931640625,
+                "max_ns_per_iter": 63904.931640625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 162.48387716489702,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                23759126,
+                26814097,
+                29766867,
+                19986436,
+                21398997,
+                19440241,
+                32719325,
+                17229185,
+                19697165
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 72752206,
+                "min_ns_per_iter": 124391.29166666667,
+                "median_ns_per_iter": 264181.7083333333,
+                "mean_ns_per_iter": 336815.76851851854,
+                "p95_ns_per_iter": 859443.7083333334,
+                "max_ns_per_iter": 859443.7083333334,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                4376003,
+                10373322,
+                10454804,
+                20626649,
+                5845113,
+                4708381,
+                6340361,
+                2985391,
+                7042182
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 30651443,
+                "min_ns_per_iter": 34217.916666666664,
+                "median_ns_per_iter": 40674.583333333336,
+                "mean_ns_per_iter": 141904.8287037037,
+                "p95_ns_per_iter": 384269.5833333333,
+                "max_ns_per_iter": 384269.5833333333,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                2516395,
+                9222470,
+                910698,
+                897175,
+                7210172,
+                821230,
+                976190,
+                7160432,
+                936681
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 178312919,
+                "min_ns_per_iter": 179562.421875,
+                "median_ns_per_iter": 234100.375,
+                "mean_ns_per_iter": 309571.03993055556,
+                "p95_ns_per_iter": 533303.28125,
+                "max_ns_per_iter": 533303.28125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 67.70600004378464,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 12172800,
+              "batch_ns": [
+                13882641,
+                14982424,
+                29766169,
+                12411935,
+                34131410,
+                11927563,
+                11491995,
+                32467923,
+                17250859
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 277310038,
+                "min_ns_per_iter": 300413.78125,
+                "median_ns_per_iter": 425771.0,
+                "mean_ns_per_iter": 481441.03819444444,
+                "p95_ns_per_iter": 731308.890625,
+                "max_ns_per_iter": 731308.890625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 66.54046424016666,
+              "hw": null,
+              "rss_bytes": 2539520,
+              "peak_rss_bytes": 2539520,
+              "checksum": 21758208,
+              "batch_ns": [
+                46760316,
+                24122272,
+                27300351,
+                46803769,
+                19226482,
+                27249344,
+                43339859,
+                20227390,
+                22280255
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 281676713,
+                "min_ns_per_iter": 345425.578125,
+                "median_ns_per_iter": 429897.734375,
+                "mean_ns_per_iter": 489022.07118055556,
+                "p95_ns_per_iter": 773420.484375,
+                "max_ns_per_iter": 773420.484375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 178.56804970513517,
+              "hw": null,
+              "rss_bytes": 2539520,
+              "peak_rss_bytes": 2539520,
+              "checksum": 58956288,
+              "batch_ns": [
+                49498911,
+                24513554,
+                24771100,
+                48408904,
+                26558958,
+                22107237,
+                27513455,
+                29453008,
+                28851586
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 936930198,
+                "min_ns_per_iter": 2900654.6666666665,
+                "median_ns_per_iter": 3936630.5833333335,
+                "mean_ns_per_iter": 4337639.805555556,
+                "p95_ns_per_iter": 6322990.625,
+                "max_ns_per_iter": 6322990.625,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2641920,
+              "peak_rss_bytes": 2641920,
+              "checksum": 16966044,
+              "batch_ns": [
+                151751775,
+                69615712,
+                106876767,
+                142394762,
+                94479134,
+                70448665,
+                116568609,
+                93075266,
+                91719508
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 22133462,
+                "min_ns_per_iter": 37866.416666666664,
+                "median_ns_per_iter": 113808.625,
+                "mean_ns_per_iter": 102469.73148148147,
+                "p95_ns_per_iter": 191764.54166666666,
+                "max_ns_per_iter": 191764.54166666666,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2641920,
+              "peak_rss_bytes": 2641920,
+              "checksum": 112896,
+              "batch_ns": [
+                3232155,
+                3743717,
+                2835210,
+                908794,
+                2731407,
+                1481428,
+                1030843,
+                1567559,
+                4602349
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 313684326,
+                "min_ns_per_iter": 45604.1015625,
+                "median_ns_per_iter": 76368.73046875,
+                "mean_ns_per_iter": 68073.85546875,
+                "p95_ns_per_iter": 95103.93359375,
+                "max_ns_per_iter": 95103.93359375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 66.55865520875665,
+              "hw": null,
+              "rss_bytes": 1843200,
+              "peak_rss_bytes": 1847296,
+              "checksum": 31229952,
+              "batch_ns": [
+                44436765,
+                25196091,
+                40712907,
+                39100790,
+                48693214,
+                23445208,
+                23349300,
+                27858327,
+                40891724
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 409564375,
+                "min_ns_per_iter": 21798.591796875,
+                "median_ns_per_iter": 74050.291015625,
+                "mean_ns_per_iter": 88881.15776909722,
+                "p95_ns_per_iter": 214478.845703125,
+                "max_ns_per_iter": 214478.845703125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 65.2259421773352,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 29675520,
+              "batch_ns": [
+                109813169,
+                23659695,
+                37913749,
+                11160879,
+                26276873,
+                30233224,
+                38548973,
+                38390235,
+                93567578
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 547075976,
+                "min_ns_per_iter": 35477.953125,
+                "median_ns_per_iter": 79940.123046875,
+                "mean_ns_per_iter": 118723.08506944444,
+                "p95_ns_per_iter": 292553.59765625,
+                "max_ns_per_iter": 292553.59765625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 84.95108264992184,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 41723904,
+              "batch_ns": [
+                148290190,
+                149787442,
+                56516597,
+                29276055,
+                40929343,
+                28997634,
+                18164712,
+                52355788,
+                22758215
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 66356175,
+                "min_ns_per_iter": 82050.875,
+                "median_ns_per_iter": 278621.0,
+                "mean_ns_per_iter": 307204.5138888889,
+                "p95_ns_per_iter": 1016280.5416666666,
+                "max_ns_per_iter": 1016280.5416666666,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 1279112,
+              "batch_ns": [
+                3869013,
+                1969221,
+                6998810,
+                6686904,
+                7375314,
+                2010018,
+                9090085,
+                24390733,
+                3966077
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 25385288,
+                "min_ns_per_iter": 34997.916666666664,
+                "median_ns_per_iter": 107146.41666666667,
+                "mean_ns_per_iter": 117524.48148148147,
+                "p95_ns_per_iter": 329987.0416666667,
+                "max_ns_per_iter": 329987.0416666667,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 112896,
+              "batch_ns": [
+                3871205,
+                2571514,
+                839950,
+                3142880,
+                926601,
+                2369528,
+                2848376,
+                895545,
+                7919689
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 153240955,
+                "min_ns_per_iter": 158691.109375,
+                "median_ns_per_iter": 206347.84375,
+                "mean_ns_per_iter": 266043.32465277775,
+                "p95_ns_per_iter": 750680.640625,
+                "max_ns_per_iter": 750680.640625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 76.81204567954202,
+              "hw": null,
+              "rss_bytes": 2215936,
+              "peak_rss_bytes": 2215936,
+              "checksum": 12172800,
+              "batch_ns": [
+                11479917,
+                12878638,
+                15687302,
+                48043561,
+                13206262,
+                10156231,
+                14921238,
+                14019339,
+                12848467
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 287756566,
+                "min_ns_per_iter": 339698.828125,
+                "median_ns_per_iter": 410952.78125,
+                "mean_ns_per_iter": 499577.37152777775,
+                "p95_ns_per_iter": 715788.28125,
+                "max_ns_per_iter": 715788.28125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 68.93979379778197,
+              "hw": null,
+              "rss_bytes": 2465792,
+              "peak_rss_bytes": 2465792,
+              "checksum": 21758208,
+              "batch_ns": [
+                21740725,
+                23680330,
+                45810450,
+                25848586,
+                37318969,
+                42813610,
+                26300978,
+                24380974,
+                39861944
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 310393052,
+                "min_ns_per_iter": 348433.203125,
+                "median_ns_per_iter": 454793.015625,
+                "mean_ns_per_iter": 538876.8263888889,
+                "p95_ns_per_iter": 870772.375,
+                "max_ns_per_iter": 870772.375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 168.79326938322527,
+              "hw": null,
+              "rss_bytes": 2465792,
+              "peak_rss_bytes": 2465792,
+              "checksum": 58956288,
+              "batch_ns": [
+                28165528,
+                48550482,
+                23854264,
+                31731954,
+                45008446,
+                25946468,
+                29106753,
+                55729432,
+                22299725
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 755636345,
+                "min_ns_per_iter": 2331965.7083333335,
+                "median_ns_per_iter": 3648115.5,
+                "mean_ns_per_iter": 3498316.412037037,
+                "p95_ns_per_iter": 4465370.708333333,
+                "max_ns_per_iter": 4465370.708333333,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 16966044,
+              "batch_ns": [
+                107168897,
+                55967177,
+                77316859,
+                90832742,
+                87554772,
+                86374293,
+                68357119,
+                91323439,
+                90741047
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 34896439,
+                "min_ns_per_iter": 35002.0,
+                "median_ns_per_iter": 38941.708333333336,
+                "mean_ns_per_iter": 161557.58796296295,
+                "p95_ns_per_iter": 928699.125,
+                "max_ns_per_iter": 928699.125,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 112896,
+              "batch_ns": [
+                840048,
+                3442334,
+                930859,
+                934601,
+                22288779,
+                900424,
+                874482,
+                3680198,
+                1004714
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 386125999,
+                "min_ns_per_iter": 57303.40234375,
+                "median_ns_per_iter": 81929.736328125,
+                "mean_ns_per_iter": 83794.70464409722,
+                "p95_ns_per_iter": 148634.75390625,
+                "max_ns_per_iter": 148634.75390625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 62.04096617182811,
+              "hw": null,
+              "rss_bytes": 1916928,
+              "peak_rss_bytes": 1921024,
+              "checksum": 31229952,
+              "batch_ns": [
+                39660164,
+                44461260,
+                30579824,
+                43069043,
+                34943371,
+                76100994,
+                29339342,
+                41948025,
+                46023976
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 341979687,
+                "min_ns_per_iter": 43773.068359375,
+                "median_ns_per_iter": 62161.23046875,
+                "mean_ns_per_iter": 74214.341796875,
+                "p95_ns_per_iter": 144769.279296875,
+                "max_ns_per_iter": 144769.279296875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 77.70116459371185,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 29675520,
+              "batch_ns": [
+                37375501,
+                22411811,
+                23692435,
+                58230117,
+                31826550,
+                25986754,
+                74121871,
+                26869970,
+                41464678
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 256463143,
+                "min_ns_per_iter": 33640.326171875,
+                "median_ns_per_iter": 44397.02734375,
+                "mean_ns_per_iter": 55656.06401909722,
+                "p95_ns_per_iter": 91717.59375,
+                "max_ns_per_iter": 91717.59375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 152.96069143142765,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 41723904,
+              "batch_ns": [
+                36072781,
+                18953432,
+                20411145,
+                46959408,
+                22731278,
+                20931630,
+                17223847,
+                42841070,
+                30338552
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 76738516,
+                "min_ns_per_iter": 149197.41666666666,
+                "median_ns_per_iter": 271050.5833333333,
+                "mean_ns_per_iter": 355270.9074074074,
+                "p95_ns_per_iter": 1002336.2083333334,
+                "max_ns_per_iter": 1002336.2083333334,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 1279112,
+              "batch_ns": [
+                7466781,
+                9302817,
+                6088171,
+                3778383,
+                24056069,
+                6505214,
+                5779055,
+                3580738,
+                10181288
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 17805021,
+                "min_ns_per_iter": 32767.625,
+                "median_ns_per_iter": 47154.666666666664,
+                "mean_ns_per_iter": 82430.65277777778,
+                "p95_ns_per_iter": 168530.5,
+                "max_ns_per_iter": 168530.5,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1953792,
+              "peak_rss_bytes": 1953792,
+              "checksum": 112896,
+              "batch_ns": [
+                786423,
+                2080713,
+                2832827,
+                904351,
+                973608,
+                3930096,
+                1131712,
+                4044732,
+                1120559
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 176256569,
+                "min_ns_per_iter": 176263.515625,
+                "median_ns_per_iter": 275131.125,
+                "mean_ns_per_iter": 306000.98784722225,
+                "p95_ns_per_iter": 585712.09375,
+                "max_ns_per_iter": 585712.09375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 57.60889466795151,
+              "hw": null,
+              "rss_bytes": 2289664,
+              "peak_rss_bytes": 2289664,
+              "checksum": 12172800,
+              "batch_ns": [
+                11280865,
+                14140318,
+                15582976,
+                37485574,
+                11694540,
+                17608392,
+                25207757,
+                17892662,
+                25363485
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 246672307,
+                "min_ns_per_iter": 345457.265625,
+                "median_ns_per_iter": 407326.265625,
+                "mean_ns_per_iter": 428250.5329861111,
+                "p95_ns_per_iter": 569615.5,
+                "max_ns_per_iter": 569615.5,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 69.55357999447693,
+              "hw": null,
+              "rss_bytes": 2539520,
+              "peak_rss_bytes": 2539520,
+              "checksum": 21758208,
+              "batch_ns": [
+                28937932,
+                25267617,
+                22109265,
+                36455392,
+                24818345,
+                26321824,
+                31233850,
+                26068881,
+                25459201
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 293269602,
+                "min_ns_per_iter": 278897.875,
+                "median_ns_per_iter": 388214.859375,
+                "mean_ns_per_iter": 509148.6145833333,
+                "p95_ns_per_iter": 898952.21875,
+                "max_ns_per_iter": 898952.21875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 197.74101414765045,
+              "hw": null,
+              "rss_bytes": 2539520,
+              "peak_rss_bytes": 2539520,
+              "checksum": 58956288,
+              "batch_ns": [
+                50756622,
+                23747792,
+                23798977,
+                57532942,
+                25938348,
+                20897411,
+                47902295,
+                17849464,
+                24845751
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 1123735377,
+                "min_ns_per_iter": 2512646.4166666665,
+                "median_ns_per_iter": 4153614.875,
+                "mean_ns_per_iter": 5202478.597222222,
+                "p95_ns_per_iter": 10749989.375,
+                "max_ns_per_iter": 10749989.375,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2641920,
+              "peak_rss_bytes": 2641920,
+              "checksum": 16966044,
+              "batch_ns": [
+                95415522,
+                83793021,
+                117199650,
+                257999745,
+                60303514,
+                80894820,
+                187135734,
+                99686757,
+                141306614
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 31750054,
+                "min_ns_per_iter": 36877.416666666664,
+                "median_ns_per_iter": 42123.5,
+                "mean_ns_per_iter": 146990.99074074073,
+                "p95_ns_per_iter": 848176.0416666666,
+                "max_ns_per_iter": 848176.0416666666,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2641920,
+              "peak_rss_bytes": 2641920,
+              "checksum": 112896,
+              "batch_ns": [
+                20356225,
+                1092326,
+                1001744,
+                1010964,
+                885058,
+                2911967,
+                2679253,
+                916253,
+                896264
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 328301346,
+                "min_ns_per_iter": 48221.90234375,
+                "median_ns_per_iter": 52998.470703125,
+                "mean_ns_per_iter": 71245.95182291667,
+                "p95_ns_per_iter": 115618.994140625,
+                "max_ns_per_iter": 115618.994140625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 95.90842778224328,
+              "hw": null,
+              "rss_bytes": 1912832,
+              "peak_rss_bytes": 1916928,
+              "checksum": 31229952,
+              "batch_ns": [
+                26235710,
+                48835353,
+                25849780,
+                26235251,
+                49490890,
+                24689614,
+                27135217,
+                59196925,
+                40632606
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 374895384,
+                "min_ns_per_iter": 48342.13671875,
+                "median_ns_per_iter": 79713.908203125,
+                "mean_ns_per_iter": 81357.50520833333,
+                "p95_ns_per_iter": 110545.669921875,
+                "max_ns_per_iter": 110545.669921875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 60.59168479975055,
+              "hw": null,
+              "rss_bytes": 1949696,
+              "peak_rss_bytes": 1949696,
+              "checksum": 29675520,
+              "batch_ns": [
+                56599383,
+                40813521,
+                55652633,
+                31580995,
+                55150033,
+                28103916,
+                30935753,
+                51307976,
+                24751174
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 334326350,
+                "min_ns_per_iter": 33170.8515625,
+                "median_ns_per_iter": 63932.466796875,
+                "mean_ns_per_iter": 72553.46137152778,
+                "p95_ns_per_iter": 185948.6328125,
+                "max_ns_per_iter": 185948.6328125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 106.22146055424757,
+              "hw": null,
+              "rss_bytes": 1949696,
+              "peak_rss_bytes": 1949696,
+              "checksum": 41723904,
+              "batch_ns": [
+                16983476,
+                19613462,
+                40073221,
+                18236479,
+                19596908,
+                37323626,
+                32733423,
+                95205700,
+                54560055
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 167870913,
+                "min_ns_per_iter": 298406.3333333333,
+                "median_ns_per_iter": 502787.125,
+                "mean_ns_per_iter": 777180.1527777778,
+                "p95_ns_per_iter": 3135640.625,
+                "max_ns_per_iter": 3135640.625,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1949696,
+              "peak_rss_bytes": 1949696,
+              "checksum": 1279112,
+              "batch_ns": [
+                9820385,
+                15970646,
+                15555967,
+                15091690,
+                75255375,
+                12066891,
+                9763970,
+                7184237,
+                7161752
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 54168568,
+                "min_ns_per_iter": 31941.333333333332,
+                "median_ns_per_iter": 170368.875,
+                "mean_ns_per_iter": 250780.40740740742,
+                "p95_ns_per_iter": 623160.8333333334,
+                "max_ns_per_iter": 623160.8333333334,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1949696,
+              "peak_rss_bytes": 1949696,
+              "checksum": 112896,
+              "batch_ns": [
+                12113352,
+                2421242,
+                4088853,
+                3910964,
+                6677968,
+                766592,
+                8418516,
+                815221,
+                14955860
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 318466770,
+                "min_ns_per_iter": 241686.75,
+                "median_ns_per_iter": 440803.796875,
+                "mean_ns_per_iter": 552893.6979166666,
+                "p95_ns_per_iter": 1304739.8125,
+                "max_ns_per_iter": 1304739.8125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 35.957040552658015,
+              "hw": null,
+              "rss_bytes": 2285568,
+              "peak_rss_bytes": 2285568,
+              "checksum": 12172800,
+              "batch_ns": [
+                15467952,
+                28211443,
+                48294206,
+                49897515,
+                83503348,
+                19968411,
+                34587645,
+                21436613,
+                17099637
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 282680587,
+                "min_ns_per_iter": 327055.234375,
+                "median_ns_per_iter": 427877.296875,
+                "mean_ns_per_iter": 490764.9079861111,
+                "p95_ns_per_iter": 731203.375,
+                "max_ns_per_iter": 731203.375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 66.2129077820098,
+              "hw": null,
+              "rss_bytes": 2535424,
+              "peak_rss_bytes": 2535424,
+              "checksum": 21758208,
+              "batch_ns": [
+                46400858,
+                24223056,
+                27384147,
+                29651339,
+                38654593,
+                20931535,
+                24211554,
+                46797016,
+                24426489
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 287612222,
+                "min_ns_per_iter": 368144.203125,
+                "median_ns_per_iter": 460408.359375,
+                "mean_ns_per_iter": 499326.77430555556,
+                "p95_ns_per_iter": 696951.71875,
+                "max_ns_per_iter": 696951.71875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 166.73459210038914,
+              "hw": null,
+              "rss_bytes": 2535424,
+              "peak_rss_bytes": 2535424,
+              "checksum": 58956288,
+              "batch_ns": [
+                26146730,
+                43903129,
+                31206575,
+                27781469,
+                44604910,
+                23561229,
+                29466135,
+                34021585,
+                26920460
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 1028070555,
+                "min_ns_per_iter": 2729125.875,
+                "median_ns_per_iter": 3604451.375,
+                "mean_ns_per_iter": 4759585.902777778,
+                "p95_ns_per_iter": 12748059.083333334,
+                "max_ns_per_iter": 12748059.083333334,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2637824,
+              "peak_rss_bytes": 2637824,
+              "checksum": 16966044,
+              "batch_ns": [
+                65499021,
+                78115346,
+                86506833,
+                88574000,
+                115074676,
+                74677799,
+                85404157,
+                128265305,
+                305953418
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 93193730,
+                "min_ns_per_iter": 31923.541666666668,
+                "median_ns_per_iter": 33623.333333333336,
+                "mean_ns_per_iter": 431452.4537037037,
+                "p95_ns_per_iter": 3069167.4166666665,
+                "max_ns_per_iter": 3069167.4166666665,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2637824,
+              "peak_rss_bytes": 2637824,
+              "checksum": 112896,
+              "batch_ns": [
+                73660018,
+                769819,
+                798254,
+                5613577,
+                797340,
+                766165,
+                2383647,
+                806960,
+                7597950
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 307342662,
+                "min_ns_per_iter": 46090.30859375,
+                "median_ns_per_iter": 62524.0625,
+                "mean_ns_per_iter": 66697.62630208333,
+                "p95_ns_per_iter": 87987.8515625,
+                "max_ns_per_iter": 87987.8515625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 81.29670077020347,
+              "hw": null,
+              "rss_bytes": 1843200,
+              "peak_rss_bytes": 1847296,
+              "checksum": 31229952,
+              "batch_ns": [
+                41434717,
+                43919851,
+                25187486,
+                32012320,
+                45049780,
+                24736197,
+                27983412,
+                43420661,
+                23598238
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 341057133,
+                "min_ns_per_iter": 47289.498046875,
+                "median_ns_per_iter": 66820.712890625,
+                "mean_ns_per_iter": 74014.134765625,
+                "p95_ns_per_iter": 124164.984375,
+                "max_ns_per_iter": 124164.984375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 72.28297620688289,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 29675520,
+              "batch_ns": [
+                41914697,
+                24212223,
+                27579890,
+                63572472,
+                34212205,
+                54254301,
+                27964066,
+                29001055,
+                38346224
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 224217629,
+                "min_ns_per_iter": 31244.421875,
+                "median_ns_per_iter": 39850.125,
+                "mean_ns_per_iter": 48658.33962673611,
+                "p95_ns_per_iter": 78536.345703125,
+                "max_ns_per_iter": 78536.345703125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 170.41351815082135,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 41723904,
+              "batch_ns": [
+                28406890,
+                26892997,
+                17073281,
+                40210609,
+                15997144,
+                20403264,
+                19412542,
+                39420271,
+                16400631
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 65330998,
+                "min_ns_per_iter": 85583.875,
+                "median_ns_per_iter": 212898.70833333334,
+                "mean_ns_per_iter": 302458.3240740741,
+                "p95_ns_per_iter": 1061216.625,
+                "max_ns_per_iter": 1061216.625,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 1279112,
+              "batch_ns": [
+                6259795,
+                4618243,
+                3287071,
+                7524504,
+                4336763,
+                6671841,
+                5109569,
+                2054013,
+                25469199
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 16294877,
+                "min_ns_per_iter": 34801.208333333336,
+                "median_ns_per_iter": 42676.416666666664,
+                "mean_ns_per_iter": 75439.24537037036,
+                "p95_ns_per_iter": 168103.0,
+                "max_ns_per_iter": 168103.0,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1880064,
+              "peak_rss_bytes": 1880064,
+              "checksum": 112896,
+              "batch_ns": [
+                2644579,
+                931398,
+                835229,
+                2312379,
+                901730,
+                4034472,
+                2692119,
+                1024234,
+                918737
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 155066615,
+                "min_ns_per_iter": 137750.046875,
+                "median_ns_per_iter": 231564.03125,
+                "mean_ns_per_iter": 269212.8732638889,
+                "p95_ns_per_iter": 561107.515625,
+                "max_ns_per_iter": 561107.515625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 68.44759056249156,
+              "hw": null,
+              "rss_bytes": 2215936,
+              "peak_rss_bytes": 2215936,
+              "checksum": 12172800,
+              "batch_ns": [
+                27422256,
+                15328892,
+                14820098,
+                12367605,
+                13725160,
+                14979863,
+                35910881,
+                11695857,
+                8816003
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 280299559,
+                "min_ns_per_iter": 349064.1875,
+                "median_ns_per_iter": 402321.984375,
+                "mean_ns_per_iter": 486631.17881944444,
+                "p95_ns_per_iter": 733408.65625,
+                "max_ns_per_iter": 733408.65625,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 70.4187220691201,
+              "hw": null,
+              "rss_bytes": 2465792,
+              "peak_rss_bytes": 2465792,
+              "checksum": 21758208,
+              "batch_ns": [
+                25748607,
+                40568738,
+                22340108,
+                24403546,
+                45199335,
+                23857368,
+                25221311,
+                26022392,
+                46938154
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 352536375,
+                "min_ns_per_iter": 374226.0,
+                "median_ns_per_iter": 587792.359375,
+                "mean_ns_per_iter": 612042.3177083334,
+                "p95_ns_per_iter": 894997.0,
+                "max_ns_per_iter": 894997.0,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 130.600540778763,
+              "hw": null,
+              "rss_bytes": 2465792,
+              "peak_rss_bytes": 2465792,
+              "checksum": 58956288,
+              "batch_ns": [
+                23950464,
+                37618711,
+                29084448,
+                40974200,
+                55636393,
+                32360937,
+                57279808,
+                29062593,
+                46568821
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 756111270,
+                "min_ns_per_iter": 2490061.9166666665,
+                "median_ns_per_iter": 3359764.5833333335,
+                "mean_ns_per_iter": 3500515.138888889,
+                "p95_ns_per_iter": 5838096.0,
+                "max_ns_per_iter": 5838096.0,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 16966044,
+              "batch_ns": [
+                65416145,
+                140114304,
+                88071186,
+                59761486,
+                80634350,
+                79050064,
+                83487291,
+                74499031,
+                85077413
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 17969171,
+                "min_ns_per_iter": 36890.208333333336,
+                "median_ns_per_iter": 38306.333333333336,
+                "mean_ns_per_iter": 83190.60648148147,
+                "p95_ns_per_iter": 198260.20833333334,
+                "max_ns_per_iter": 198260.20833333334,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2568192,
+              "peak_rss_bytes": 2568192,
+              "checksum": 112896,
+              "batch_ns": [
+                885365,
+                917227,
+                3973677,
+                919352,
+                925793,
+                4758245,
+                899675,
+                3771027,
+                918810
+              ]
+            }
+          ],
+          [
+            {
+              "name": "phxboard.sharing.star.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 312989621,
+                "min_ns_per_iter": 43020.40234375,
+                "median_ns_per_iter": 61793.599609375,
+                "mean_ns_per_iter": 67923.09483506944,
+                "p95_ns_per_iter": 100001.849609375,
+                "max_ns_per_iter": 100001.849609375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 5091.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 5083,
+              "mb_per_sec": 82.25771005625046,
+              "hw": null,
+              "rss_bytes": 1847296,
+              "peak_rss_bytes": 1851392,
+              "checksum": 31229952,
+              "batch_ns": [
+                31848586,
+                45588825,
+                30314679,
+                31638323,
+                45279364,
+                22026446,
+                29435862,
+                51200947,
+                25656589
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 285884592,
+                "min_ns_per_iter": 37407.689453125,
+                "median_ns_per_iter": 58483.650390625,
+                "mean_ns_per_iter": 62040.927083333336,
+                "p95_ns_per_iter": 87468.75,
+                "max_ns_per_iter": 87468.75,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 4838.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 4830,
+              "mb_per_sec": 82.587184071777,
+              "hw": null,
+              "rss_bytes": 1884160,
+              "peak_rss_bytes": 1884160,
+              "checksum": 29675520,
+              "batch_ns": [
+                24000735,
+                44761551,
+                19152737,
+                29943629,
+                44784000,
+                22964236,
+                38103679,
+                38656831,
+                23517194
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 512,
+                "total_iters": 4608,
+                "total_ns": 204424328,
+                "min_ns_per_iter": 25809.87890625,
+                "median_ns_per_iter": 34158.8671875,
+                "mean_ns_per_iter": 44362.91840277778,
+                "p95_ns_per_iter": 89532.40234375,
+                "max_ns_per_iter": 89532.40234375,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 6799.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 6791,
+              "mb_per_sec": 198.80635861616275,
+              "hw": null,
+              "rss_bytes": 1884160,
+              "peak_rss_bytes": 1884160,
+              "checksum": 41723904,
+              "batch_ns": [
+                13214658,
+                16778142,
+                17489340,
+                40887277,
+                15997363,
+                17919506,
+                21086932,
+                15210520,
+                45840590
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 86643623,
+                "min_ns_per_iter": 83323.45833333333,
+                "median_ns_per_iter": 182168.79166666666,
+                "mean_ns_per_iter": 401127.88425925927,
+                "p95_ns_per_iter": 913909.0,
+                "max_ns_per_iter": 913909.0,
+                "allocs_per_iter": 240.0,
+                "heap_bytes_per_iter": 74002.0,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1884160,
+              "peak_rss_bytes": 1884160,
+              "checksum": 1279112,
+              "batch_ns": [
+                4054452,
+                7946671,
+                20876498,
+                3104251,
+                4372051,
+                3210335,
+                21933816,
+                1999763,
+                19145786
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.3",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 40642178,
+                "min_ns_per_iter": 33628.666666666664,
+                "median_ns_per_iter": 206252.25,
+                "mean_ns_per_iter": 188158.2314814815,
+                "p95_ns_per_iter": 317374.2083333333,
+                "max_ns_per_iter": 317374.2083333333,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 1884160,
+              "peak_rss_bytes": 1884160,
+              "checksum": 112896,
+              "batch_ns": [
+                7616981,
+                4950054,
+                5666011,
+                807088,
+                5704957,
+                2309510,
+                7344655,
+                1344370,
+                4898552
+              ]
+            },
+            {
+              "name": "phxboard.sharing.star.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 260335465,
+                "min_ns_per_iter": 221877.09375,
+                "median_ns_per_iter": 448880.375,
+                "mean_ns_per_iter": 451971.29340277775,
+                "p95_ns_per_iter": 933765.96875,
+                "max_ns_per_iter": 933765.96875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 15858.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 15850,
+              "mb_per_sec": 35.31007565211556,
+              "hw": null,
+              "rss_bytes": 2220032,
+              "peak_rss_bytes": 2220032,
+              "checksum": 12172800,
+              "batch_ns": [
+                16939610,
+                33042034,
+                46021595,
+                28728344,
+                59761022,
+                17477416,
+                14200134,
+                14904094,
+                29261216
+              ]
+            },
+            {
+              "name": "phxboard.sharing.species.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 298158744,
+                "min_ns_per_iter": 363327.546875,
+                "median_ns_per_iter": 444916.140625,
+                "mean_ns_per_iter": 517636.7083333333,
+                "p95_ns_per_iter": 714197.046875,
+                "max_ns_per_iter": 714197.046875,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 28339.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 28331,
+              "mb_per_sec": 63.67716837649848,
+              "hw": null,
+              "rss_bytes": 2469888,
+              "peak_rss_bytes": 2469888,
+              "checksum": 21758208,
+              "batch_ns": [
+                28474633,
+                25563948,
+                43350864,
+                27488299,
+                35414812,
+                45133086,
+                23252963,
+                23771528,
+                45708611
+              ]
+            },
+            {
+              "name": "phxboard.sharing.plain.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 64,
+                "total_iters": 576,
+                "total_ns": 275581262,
+                "min_ns_per_iter": 369660.421875,
+                "median_ns_per_iter": 431956.6875,
+                "mean_ns_per_iter": 478439.69097222225,
+                "p95_ns_per_iter": 692356.3125,
+                "max_ns_per_iter": 692356.3125,
+                "allocs_per_iter": 1.0,
+                "heap_bytes_per_iter": 76774.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": 76766,
+              "mb_per_sec": 177.71689204371907,
+              "hw": null,
+              "rss_bytes": 2469888,
+              "peak_rss_bytes": 2469888,
+              "checksum": 58956288,
+              "batch_ns": [
+                23658267,
+                25182002,
+                34699118,
+                24751586,
+                27919128,
+                39952002,
+                27463127,
+                27645228,
+                44310804
+              ]
+            },
+            {
+              "name": "phxboard.sharing.filter.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 771205797,
+                "min_ns_per_iter": 2792175.9583333335,
+                "median_ns_per_iter": 3574531.0833333335,
+                "mean_ns_per_iter": 3570397.2083333335,
+                "p95_ns_per_iter": 4126217.7916666665,
+                "max_ns_per_iter": 4126217.7916666665,
+                "allocs_per_iter": 1919.0,
+                "heap_bytes_per_iter": 807124.8333333334,
+                "buffer_copies_per_iter": 4.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2572288,
+              "peak_rss_bytes": 2572288,
+              "checksum": 16966044,
+              "batch_ns": [
+                86515501,
+                95492880,
+                85043792,
+                67012223,
+                91689512,
+                78997283,
+                99029227,
+                81636633,
+                85788746
+              ]
+            },
+            {
+              "name": "phxboard.sharing.mark.40",
+              "stats": {
+                "samples": 9,
+                "iters_per_sample": 24,
+                "total_iters": 216,
+                "total_ns": 17053360,
+                "min_ns_per_iter": 36163.416666666664,
+                "median_ns_per_iter": 64537.625,
+                "mean_ns_per_iter": 78950.74074074074,
+                "p95_ns_per_iter": 174086.20833333334,
+                "max_ns_per_iter": 174086.20833333334,
+                "allocs_per_iter": 18.0,
+                "heap_bytes_per_iter": 7648.0,
+                "buffer_copies_per_iter": 0.0
+              },
+              "bytes_per_iter": null,
+              "mb_per_sec": null,
+              "hw": null,
+              "rss_bytes": 2572288,
+              "peak_rss_bytes": 2572288,
+              "checksum": 112896,
+              "batch_ns": [
+                951738,
+                3233485,
+                939246,
+                867922,
+                1548903,
+                2502374,
+                1923484,
+                4178069,
+                908139
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  }
+}

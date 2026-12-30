@@ -1,0 +1,395 @@
+{
+  "started": "2026-12-27T07:27:08.544970+00:00",
+  "revision": "97b0a86a5bd428cf675d05b4b5e4bb7099b5b0e7",
+  "dirty": false,
+  "catalog_sha256": "a4c4615d81a1d977e7a20a48d9a9e0bee52c180d830743017d73eb2b53e3e6d6",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "blood": "blood 0.0.25 (store vintage #e480e909)",
+  "duration_ms": 1150,
+  "warmup_ms": 200,
+  "workers": 8,
+  "max_in_flight": 32,
+  "server_cpu_ticks_per_second": 100,
+  "worker_counts": [
+    8
+  ],
+  "samples": [
+    {
+      "round": 1,
+      "mode": "serve",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 0,
+      "per_book_max_in_flight": 0,
+      "runtime_threads": "default",
+      "os_threads_at_end": 24,
+      "elapsed_ns": 1169903670,
+      "responses": 2494,
+      "rps": 2131.8,
+      "latency_ns": {
+        "p50": 12106982,
+        "p95": 20832520,
+        "p99": 21937018,
+        "max": 25570939
+      },
+      "server_cpu_ns_per_response": 84202,
+      "client_cpu_cores": 0.055,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 910,
+          "rps": 777.8,
+          "latency_ns": {
+            "p50": 20412055,
+            "p95": 21362478,
+            "p99": 22445830,
+            "max": 25570939
+          }
+        },
+        "/api/books/7": {
+          "responses": 1584,
+          "rps": 1354.0,
+          "latency_ns": {
+            "p50": 10643525,
+            "p95": 17574235,
+            "p99": 20682046,
+            "max": 20893040
+          }
+        }
+      }
+    },
+    {
+      "round": 1,
+      "mode": "keyed",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 7,
+      "per_book_max_in_flight": 32,
+      "runtime_threads": "default",
+      "os_threads_at_end": 23,
+      "elapsed_ns": 1174792356,
+      "responses": 74117,
+      "rps": 63089.4,
+      "latency_ns": {
+        "p50": 199356,
+        "p95": 573534,
+        "p99": 20807771,
+        "max": 55949023
+      },
+      "server_cpu_ns_per_response": 17675,
+      "client_cpu_cores": 0.564,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 775,
+          "rps": 659.7,
+          "latency_ns": {
+            "p50": 23846630,
+            "p95": 29127429,
+            "p99": 39691637,
+            "max": 55949023
+          }
+        },
+        "/api/books/7": {
+          "responses": 73342,
+          "rps": 62429.8,
+          "latency_ns": {
+            "p50": 198339,
+            "p95": 528454,
+            "p99": 1081183,
+            "max": 5570732
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "mode": "keyed",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 7,
+      "per_book_max_in_flight": 32,
+      "runtime_threads": "default",
+      "os_threads_at_end": 23,
+      "elapsed_ns": 1173025971,
+      "responses": 78389,
+      "rps": 66826.3,
+      "latency_ns": {
+        "p50": 187497,
+        "p95": 553215,
+        "p99": 10668409,
+        "max": 31974462
+      },
+      "server_cpu_ns_per_response": 16839,
+      "client_cpu_cores": 0.58,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 790,
+          "rps": 673.5,
+          "latency_ns": {
+            "p50": 22019144,
+            "p95": 29154562,
+            "p99": 30903836,
+            "max": 31974462
+          }
+        },
+        "/api/books/7": {
+          "responses": 77599,
+          "rps": 66152.8,
+          "latency_ns": {
+            "p50": 186219,
+            "p95": 513651,
+            "p99": 963349,
+            "max": 5332902
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "mode": "serve",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 0,
+      "per_book_max_in_flight": 0,
+      "runtime_threads": "default",
+      "os_threads_at_end": 23,
+      "elapsed_ns": 1169297262,
+      "responses": 2491,
+      "rps": 2130.3,
+      "latency_ns": {
+        "p50": 11818917,
+        "p95": 20793540,
+        "p99": 21867513,
+        "max": 23843562
+      },
+      "server_cpu_ns_per_response": 68246,
+      "client_cpu_cores": 0.043,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 907,
+          "rps": 775.7,
+          "latency_ns": {
+            "p50": 20407329,
+            "p95": 21221941,
+            "p99": 22883871,
+            "max": 23843562
+          }
+        },
+        "/api/books/7": {
+          "responses": 1584,
+          "rps": 1354.7,
+          "latency_ns": {
+            "p50": 10549016,
+            "p95": 18917866,
+            "p99": 21492107,
+            "max": 21736222
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "mode": "serve",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 0,
+      "per_book_max_in_flight": 0,
+      "runtime_threads": "default",
+      "os_threads_at_end": 25,
+      "elapsed_ns": 1170042892,
+      "responses": 2436,
+      "rps": 2082.0,
+      "latency_ns": {
+        "p50": 12526519,
+        "p95": 21584338,
+        "p99": 27978012,
+        "max": 37773832
+      },
+      "server_cpu_ns_per_response": 90312,
+      "client_cpu_cores": 0.067,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 893,
+          "rps": 763.2,
+          "latency_ns": {
+            "p50": 20427971,
+            "p95": 23835073,
+            "p99": 29134337,
+            "max": 37773832
+          }
+        },
+        "/api/books/7": {
+          "responses": 1543,
+          "rps": 1318.8,
+          "latency_ns": {
+            "p50": 10646014,
+            "p95": 18971252,
+            "p99": 20089349,
+            "max": 28012945
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "mode": "keyed",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 7,
+      "per_book_max_in_flight": 32,
+      "runtime_threads": "default",
+      "os_threads_at_end": 22,
+      "elapsed_ns": 1176391021,
+      "responses": 69157,
+      "rps": 58787.4,
+      "latency_ns": {
+        "p50": 190081,
+        "p95": 774185,
+        "p99": 20880412,
+        "max": 38930300
+      },
+      "server_cpu_ns_per_response": 17207,
+      "client_cpu_cores": 0.624,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 778,
+          "rps": 661.3,
+          "latency_ns": {
+            "p50": 23420615,
+            "p95": 29454377,
+            "p99": 31165083,
+            "max": 38930300
+          }
+        },
+        "/api/books/7": {
+          "responses": 68379,
+          "rps": 58126.1,
+          "latency_ns": {
+            "p50": 188719,
+            "p95": 658629,
+            "p99": 1505085,
+            "max": 13638182
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "mode": "keyed",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 7,
+      "per_book_max_in_flight": 32,
+      "runtime_threads": "default",
+      "os_threads_at_end": 23,
+      "elapsed_ns": 1173943257,
+      "responses": 82862,
+      "rps": 70584.3,
+      "latency_ns": {
+        "p50": 169429,
+        "p95": 501210,
+        "p99": 4384083,
+        "max": 34077242
+      },
+      "server_cpu_ns_per_response": 15930,
+      "client_cpu_cores": 0.777,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 791,
+          "rps": 673.8,
+          "latency_ns": {
+            "p50": 22411073,
+            "p95": 29789124,
+            "p99": 30872135,
+            "max": 34077242
+          }
+        },
+        "/api/books/7": {
+          "responses": 82071,
+          "rps": 69910.5,
+          "latency_ns": {
+            "p50": 168364,
+            "p95": 472384,
+            "p99": 815240,
+            "max": 6899817
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "mode": "serve",
+      "listeners": 1,
+      "scenario": "isolation",
+      "clients": 32,
+      "delay_ms": 10,
+      "workers": 8,
+      "html_workers": 0,
+      "per_book_workers": 0,
+      "per_book_max_in_flight": 0,
+      "runtime_threads": "default",
+      "os_threads_at_end": 23,
+      "elapsed_ns": 1170604816,
+      "responses": 2352,
+      "rps": 2009.2,
+      "latency_ns": {
+        "p50": 14315361,
+        "p95": 23750803,
+        "p99": 38483246,
+        "max": 51992263
+      },
+      "server_cpu_ns_per_response": 114796,
+      "client_cpu_cores": 0.098,
+      "by_path": {
+        "/api/books/42": {
+          "responses": 864,
+          "rps": 738.1,
+          "latency_ns": {
+            "p50": 20501142,
+            "p95": 28812494,
+            "p99": 38938608,
+            "max": 51992263
+          }
+        },
+        "/api/books/7": {
+          "responses": 1488,
+          "rps": 1271.1,
+          "latency_ns": {
+            "p50": 10827497,
+            "p95": 20539301,
+            "p99": 38482741,
+            "max": 38517721
+          }
+        }
+      }
+    }
+  ]
+}

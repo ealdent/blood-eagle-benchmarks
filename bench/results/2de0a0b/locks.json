@@ -1,0 +1,113 @@
+{
+  "sha256": "35713ae75158aed2cd9b5570bb059eff633ab11ff67ac8dee79b3e87a8f44b8b",
+  "samples": [
+    {
+      "round": 1,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 463.872477,
+      "update_ms": 540.190638
+    },
+    {
+      "round": 1,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.826169,
+      "update_ms": 533.091608
+    },
+    {
+      "round": 1,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.800144,
+      "update_ms": 544.667674
+    },
+    {
+      "round": 1,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 4.707143,
+      "update_ms": 532.011713
+    },
+    {
+      "round": 2,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.49456,
+      "update_ms": 536.402528
+    },
+    {
+      "round": 2,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.841852,
+      "update_ms": 536.748003
+    },
+    {
+      "round": 2,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.594896,
+      "update_ms": 545.534621
+    },
+    {
+      "round": 2,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 460.441516,
+      "update_ms": 536.017959
+    },
+    {
+      "round": 3,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 455.533991,
+      "update_ms": 531.161807
+    },
+    {
+      "round": 3,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.64552,
+      "update_ms": 541.81057
+    },
+    {
+      "round": 3,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.552505,
+      "update_ms": 567.807741
+    },
+    {
+      "round": 3,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 5.337326,
+      "update_ms": 539.316986
+    }
+  ]
+}

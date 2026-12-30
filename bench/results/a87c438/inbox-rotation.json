@@ -1,0 +1,133 @@
+{
+  "sha256": "330a7097c11dfd06dd6ed18e521f9504e531891daa3c41cb36acdbb797397fb7",
+  "runs": [
+    {
+      "order": "membership",
+      "batch": 0,
+      "counts": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool": {
+        "pending": 0,
+        "joining": 0,
+        "connecting": 0,
+        "active": 0,
+        "peak": 1,
+        "submitted": 8,
+        "rejected": 56,
+        "peer_rejected": 0,
+        "topic_rejected": 0,
+        "input_rejected": 56,
+        "input_bytes": 0,
+        "peak_input_bytes": 49201,
+        "completed": 8,
+        "cancelled": 0,
+        "timed_out": 0,
+        "too_large": 0
+      }
+    },
+    {
+      "order": "membership",
+      "batch": 2,
+      "counts": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool": {
+        "pending": 0,
+        "joining": 0,
+        "connecting": 0,
+        "active": 0,
+        "peak": 1,
+        "submitted": 8,
+        "rejected": 56,
+        "peer_rejected": 0,
+        "topic_rejected": 0,
+        "input_rejected": 56,
+        "input_bytes": 0,
+        "peak_input_bytes": 49201,
+        "completed": 8,
+        "cancelled": 0,
+        "timed_out": 0,
+        "too_large": 0
+      }
+    },
+    {
+      "order": "rotating",
+      "batch": 0,
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pool": {
+        "pending": 0,
+        "joining": 0,
+        "connecting": 0,
+        "active": 0,
+        "peak": 1,
+        "submitted": 8,
+        "rejected": 56,
+        "peer_rejected": 0,
+        "topic_rejected": 0,
+        "input_rejected": 56,
+        "input_bytes": 0,
+        "peak_input_bytes": 49201,
+        "completed": 8,
+        "cancelled": 0,
+        "timed_out": 0,
+        "too_large": 0
+      }
+    },
+    {
+      "order": "rotating",
+      "batch": 2,
+      "counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pool": {
+        "pending": 0,
+        "joining": 0,
+        "connecting": 0,
+        "active": 0,
+        "peak": 1,
+        "submitted": 8,
+        "rejected": 56,
+        "peer_rejected": 0,
+        "topic_rejected": 0,
+        "input_rejected": 56,
+        "input_bytes": 0,
+        "peak_input_bytes": 49201,
+        "completed": 8,
+        "cancelled": 0,
+        "timed_out": 0,
+        "too_large": 0
+      }
+    }
+  ]
+}

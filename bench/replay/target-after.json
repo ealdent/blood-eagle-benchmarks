@@ -1,0 +1,240 @@
+{
+  "scenario": "Saved star in review and updated summary total",
+  "checkout": {
+    "revision": "8ec907e49b77d93764e10a017a06ce4bb41bd392",
+    "modified": false
+  },
+  "binary": "phxboard-cids",
+  "browser": "156.0.8078.79",
+  "warmup": 10,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "driver": "Synthetic click to patched DOM in Chromium using the released LiveSocket client. Response text excludes transport framing. Mount includes all LiveView requests and replies through hook readiness. The document, scripts and join-only response size are listed separately.",
+  "results": [
+    {
+      "rows": 3,
+      "samples": 20,
+      "median_ms": 18.299999997019768,
+      "p95_ms": 39.899999998509884,
+      "mean_reply_bytes": 1331,
+      "projected_html_bytes": 919,
+      "projected_offset_pairs": 7,
+      "mount": {
+        "requests": 1,
+        "request_bytes": 374,
+        "replies": 1,
+        "reply_bytes": 5504
+      },
+      "first_document_bytes": 6745,
+      "join_bytes": 5504,
+      "scripts": [
+        {
+          "path": "/log.js",
+          "bytes": 7251
+        },
+        {
+          "path": "/phoenix.mjs",
+          "bytes": 59290
+        },
+        {
+          "path": "/phoenix_live_view.esm.js",
+          "bytes": 238928
+        }
+      ],
+      "raw": [
+        {
+          "ms": 9.100000001490116,
+          "bytes": 1334
+        },
+        {
+          "ms": 31.899999998509884,
+          "bytes": 1328
+        },
+        {
+          "ms": 33.900000002235174,
+          "bytes": 1334
+        },
+        {
+          "ms": 18.5,
+          "bytes": 1328
+        },
+        {
+          "ms": 39.899999998509884,
+          "bytes": 1334
+        },
+        {
+          "ms": 20.600000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 15.399999998509884,
+          "bytes": 1334
+        },
+        {
+          "ms": 17.100000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 43,
+          "bytes": 1334
+        },
+        {
+          "ms": 23.300000000745058,
+          "bytes": 1328
+        },
+        {
+          "ms": 9.899999998509884,
+          "bytes": 1334
+        },
+        {
+          "ms": 20.399999998509884,
+          "bytes": 1328
+        },
+        {
+          "ms": 12,
+          "bytes": 1334
+        },
+        {
+          "ms": 36.600000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 14.699999999254942,
+          "bytes": 1334
+        },
+        {
+          "ms": 15.400000002235174,
+          "bytes": 1328
+        },
+        {
+          "ms": 18.299999997019768,
+          "bytes": 1334
+        },
+        {
+          "ms": 17.100000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 9.199999999254942,
+          "bytes": 1334
+        },
+        {
+          "ms": 23.699999999254942,
+          "bytes": 1328
+        }
+      ]
+    },
+    {
+      "rows": 40,
+      "samples": 20,
+      "median_ms": 14.5,
+      "p95_ms": 59,
+      "mean_reply_bytes": 1331,
+      "projected_html_bytes": 920,
+      "projected_offset_pairs": 7,
+      "mount": {
+        "requests": 1,
+        "request_bytes": 374,
+        "replies": 1,
+        "reply_bytes": 16121
+      },
+      "first_document_bytes": 42243,
+      "join_bytes": 16121,
+      "scripts": [
+        {
+          "path": "/log.js",
+          "bytes": 7251
+        },
+        {
+          "path": "/phoenix.mjs",
+          "bytes": 59290
+        },
+        {
+          "path": "/phoenix_live_view.esm.js",
+          "bytes": 238928
+        }
+      ],
+      "raw": [
+        {
+          "ms": 59,
+          "bytes": 1334
+        },
+        {
+          "ms": 26.099999997764826,
+          "bytes": 1328
+        },
+        {
+          "ms": 26.700000002980232,
+          "bytes": 1334
+        },
+        {
+          "ms": 79.19999999925494,
+          "bytes": 1328
+        },
+        {
+          "ms": 31.099999997764826,
+          "bytes": 1334
+        },
+        {
+          "ms": 45.100000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 30.199999999254942,
+          "bytes": 1334
+        },
+        {
+          "ms": 14.5,
+          "bytes": 1328
+        },
+        {
+          "ms": 15.600000001490116,
+          "bytes": 1334
+        },
+        {
+          "ms": 37,
+          "bytes": 1328
+        },
+        {
+          "ms": 13.099999997764826,
+          "bytes": 1334
+        },
+        {
+          "ms": 10.5,
+          "bytes": 1328
+        },
+        {
+          "ms": 8.5,
+          "bytes": 1334
+        },
+        {
+          "ms": 10.900000002235174,
+          "bytes": 1328
+        },
+        {
+          "ms": 9.5,
+          "bytes": 1334
+        },
+        {
+          "ms": 12.599999997764826,
+          "bytes": 1328
+        },
+        {
+          "ms": 27.5,
+          "bytes": 1334
+        },
+        {
+          "ms": 10.600000001490116,
+          "bytes": 1328
+        },
+        {
+          "ms": 8.699999999254942,
+          "bytes": 1334
+        },
+        {
+          "ms": 7.199999999254942,
+          "bytes": 1328
+        }
+      ]
+    }
+  ]
+}

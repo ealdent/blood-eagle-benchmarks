@@ -1,0 +1,104 @@
+Blood Eagle quiet-room comparison
+Parent a1c899e147adad49f59491878af20c8df5d8a5d4
+Change 63ece187679efd02fae7fc4d6f7c6fb236a02783
+Fixture SHA-256 9cc21c8d11c600bddb0719319b86b842ad060954298514a7225907aaffb06703
+Driver SHA-256 f3efc6c3c9381b6e480786ca7976e6fac31c47b4d0a47be713dc8c7f9f0af3b0
+Full builds from git archive. Added only the fixture and its call site to the parent.
+All 15 paths changed in the recovered checkout matched the published change.
+Both smaller builds matched 20 pubsub and 15 presence files, including tests and package manifests.
+The smaller builds used this entry point.
+namespace cluster_chat
+pub fn main() -> u8 fails { std.sys.IoError } { provide { std.sys.Host } { profile_rooms()? } }
+
+Replay and full build host
+blood 0.0.25 (store vintage #e480e909)
+Linux 6.18.64 x86_64
+Python 3.12.14
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+cpu.max 400000 100000
+cpuset.cpus.effective 0-4
+memory.max 17179869184
+Replayed the existing binaries first, then built cluster_chat.main --release for both revisions.
+Builds pinned to CPU 1 with BLOOD_THREADS=1. Replays and full samples pinned to CPU 1.
+Each profile driver child used BLOOD_ROOM_PROFILE=1 BLOOD_THREADS=2 BLOOD_RT_LOCKDEP=strict.
+
+Executable SHA-256
+a5f811eafc36e6e3865c7d710edbcb8187466ac677fe236476b0d44891cb10bd recovered/replay before 403784 bytes
+2a5e1df5307f360280f611e4bd2e57e08088e9b5226f79338603a774d6df7115 recovered/replay after 411976 bytes
+2f005f6fb82685de4b879184e6a6b64711a9194187a0d9b2eaa96e746d906649 full before 3144088 bytes
+e9a8b21ae5b44fa933846fa3264bb299f4d1f961752eefa8151cdec0f1b2f1ca full after 3152280 bytes
+
+Shared cgroup CPU counters around each run. The original machine's CPU affinity is unknown.
+The full run also includes the CPU 1 row from /proc/stat and monotonic time.
+
+recovered 325 throttled periods in 328
+before
+usage_usec 335580032227
+user_usec 286484912932
+system_usec 49095119295
+nice_usec 257101567
+nr_periods 897496
+nr_throttled 783494
+throttled_usec 70679340532
+nr_bursts 0
+burst_usec 0
+after
+usage_usec 335711192246
+user_usec 286591724095
+system_usec 49119468150
+nice_usec 257101567
+nr_periods 897824
+nr_throttled 783819
+throttled_usec 70710257538
+nr_bursts 0
+burst_usec 0
+
+replay 0 throttled periods in 34
+before
+usage_usec 1842107350
+user_usec 1688920849
+system_usec 153186500
+nice_usec 0
+nr_periods 6069
+nr_throttled 809
+throttled_usec 20500133
+nr_bursts 0
+burst_usec 0
+after
+usage_usec 1851876503
+user_usec 1696420195
+system_usec 155456308
+nice_usec 0
+nr_periods 6103
+nr_throttled 809
+throttled_usec 20500133
+nr_bursts 0
+burst_usec 0
+
+full 0 throttled periods in 91
+before
+utc 2026-12-27T21:25:51+00:00
+monotonic_ns 896634198860
+usage_usec 2592596607
+user_usec 2313731586
+system_usec 278865020
+nice_usec 0
+nr_periods 8573
+nr_throttled 989
+throttled_usec 25855693
+nr_bursts 0
+burst_usec 0
+cpu1 47227 0 3628 27127 512 0 203 11346 0 0
+after
+utc 2026-12-27T21:26:00+00:00
+monotonic_ns 905742469954
+usage_usec 2616628142
+user_usec 2333434946
+system_usec 283193195
+nice_usec 0
+nr_periods 8664
+nr_throttled 989
+throttled_usec 25855693
+nr_bursts 0
+burst_usec 0
+cpu1 47851 0 3720 27129 512 0 203 11538 0 0

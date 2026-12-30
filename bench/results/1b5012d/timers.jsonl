@@ -1,0 +1,2 @@
+{"delay_ms": 5, "parked": 0, "samples": 175, "request_to_ack": {"median_us": 339.87, "p95_us": 1510.62, "p99_us": 4312.91}, "roundtrip_minus_delay": {"median_us": 444.13, "p95_us": 2168.37, "p99_us": 3923.89}}
+{"delay_ms": 5, "parked": 128, "samples": 175, "request_to_ack": {"median_us": 293.17, "p95_us": 1086.81, "p99_us": 2390.43}, "roundtrip_minus_delay": {"median_us": 359.12, "p95_us": 1221.02, "p99_us": 4060.44}}

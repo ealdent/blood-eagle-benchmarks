@@ -1,0 +1,26 @@
+2026-12-28T01:08:00Z
+400000 100000
+usage_usec 40712389628
+user_usec 36585156266
+system_usec 4127233361
+nice_usec 9328424225
+nr_periods 116926
+nr_throttled 64835
+throttled_usec 4516109073
+nr_bursts 0
+burst_usec 0
+cpu1 596698 0 71263 340655 578 0 1950 165838 0 0
+      1   0 blood
+2026-12-28T01:08:16Z
+400000 100000
+usage_usec 40743553795
+user_usec 36610454301
+system_usec 4133099493
+nice_usec 9340625268
+nr_periods 117088
+nr_throttled 64835
+throttled_usec 4516109073
+nr_bursts 0
+burst_usec 0
+cpu1 597549 0 71522 340816 579 0 2043 166097 0 0
+      1   0 blood

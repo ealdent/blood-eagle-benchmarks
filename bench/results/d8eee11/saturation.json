@@ -1,0 +1,106 @@
+{
+  "sha256": "df7c35a5df1b866cc40782d29e7d49a377caab81df438f481222e1b0c0ebdec8",
+  "writes": 12,
+  "samples": [
+    {
+      "round": 1,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 462.884771,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 1,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 1.09328,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 2,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 1.286086,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 2,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 458.40457,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 3,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 462.660023,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 3,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 1.351625,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 4,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 1.170233,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 4,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 472.372169,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 5,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 459.163409,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 5,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 1.177019,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "sha256": "7c8cede6238b1da900ca35bf307f68ff73622ddfa85780c157b2ca456e20568f",
+  "writes": 12,
+  "samples": [
+    {
+      "round": 1,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 513.064045,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 1,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 49.465791,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 2,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 3.363667,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    },
+    {
+      "round": 2,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 459.137974,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 3,
+      "split": false,
+      "held_ms": 450,
+      "read_before_release": false,
+      "read_ms": 473.21633,
+      "overloaded_before_release": 0,
+      "stale": 11,
+      "committed": 1
+    },
+    {
+      "round": 3,
+      "split": true,
+      "held_ms": 450,
+      "read_before_release": true,
+      "read_ms": 2.296613,
+      "overloaded_before_release": 4,
+      "stale": 7,
+      "committed": 1
+    }
+  ]
+}

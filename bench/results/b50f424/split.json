@@ -1,0 +1,528 @@
+{
+  "sha256": "ac8b18a7df1de35c1a348ae0a898dc25c3556f71a0f2d993c3d4f8a820afc845",
+  "clients": 8,
+  "requests_per_client": 180,
+  "books": 16,
+  "samples": [
+    {
+      "round": 1,
+      "readers": 0,
+      "elapsed_ns": 763060362,
+      "requests_per_second": 1887.14,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 3330.55,
+          "p95_us": 10519.146,
+          "p99_us": 14916.158
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3275.412,
+          "p95_us": 8560.772,
+          "p99_us": 12904.848
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3258.223,
+          "p95_us": 8292.436,
+          "p99_us": 16072.594
+        }
+      }
+    },
+    {
+      "round": 1,
+      "readers": 1,
+      "elapsed_ns": 820835367,
+      "requests_per_second": 1754.31,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 3791.28,
+          "p95_us": 10399.387,
+          "p99_us": 15249.428
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3303.723,
+          "p95_us": 9246.836,
+          "p99_us": 14459.492
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3409.575,
+          "p95_us": 9577.851,
+          "p99_us": 13211.59
+        }
+      }
+    },
+    {
+      "round": 1,
+      "readers": 2,
+      "elapsed_ns": 1110698501,
+      "requests_per_second": 1296.48,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4324.541,
+          "p95_us": 18400.676,
+          "p99_us": 30602.067
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4435.86,
+          "p95_us": 12370.338,
+          "p99_us": 18743.484
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 5043.189,
+          "p95_us": 11135.254,
+          "p99_us": 18803.46
+        }
+      }
+    },
+    {
+      "round": 1,
+      "readers": 4,
+      "elapsed_ns": 1149414915,
+      "requests_per_second": 1252.81,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 5427.81,
+          "p95_us": 15286.834,
+          "p99_us": 25508.146
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4675.21,
+          "p95_us": 13249.635,
+          "p99_us": 17425.417
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4850.445,
+          "p95_us": 11739.346,
+          "p99_us": 20262.534
+        }
+      }
+    },
+    {
+      "round": 2,
+      "readers": 4,
+      "elapsed_ns": 1069495372,
+      "requests_per_second": 1346.43,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 3135.014,
+          "p95_us": 11711.984,
+          "p99_us": 83957.824
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3389.254,
+          "p95_us": 9015.019,
+          "p99_us": 15325.405
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3728.033,
+          "p95_us": 8341.041,
+          "p99_us": 12896.224
+        }
+      }
+    },
+    {
+      "round": 2,
+      "readers": 2,
+      "elapsed_ns": 909626198,
+      "requests_per_second": 1583.07,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 3863.367,
+          "p95_us": 12502.129,
+          "p99_us": 19903.555
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3566.53,
+          "p95_us": 9784.482,
+          "p99_us": 14871.011
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3649.86,
+          "p95_us": 9758.595,
+          "p99_us": 15841.955
+        }
+      }
+    },
+    {
+      "round": 2,
+      "readers": 1,
+      "elapsed_ns": 1045377124,
+      "requests_per_second": 1377.49,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4389.719,
+          "p95_us": 12971.91,
+          "p99_us": 19610.4
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4216.843,
+          "p95_us": 10439.208,
+          "p99_us": 14594.976
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3945.187,
+          "p95_us": 10505.137,
+          "p99_us": 13246.77
+        }
+      }
+    },
+    {
+      "round": 2,
+      "readers": 0,
+      "elapsed_ns": 959265951,
+      "requests_per_second": 1501.15,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4319.204,
+          "p95_us": 12000.569,
+          "p99_us": 20818.414
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3852.951,
+          "p95_us": 10758.54,
+          "p99_us": 16714.93
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3944.618,
+          "p95_us": 9215.966,
+          "p99_us": 13973.37
+        }
+      }
+    },
+    {
+      "round": 3,
+      "readers": 0,
+      "elapsed_ns": 1131943340,
+      "requests_per_second": 1272.15,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4629.477,
+          "p95_us": 13407.043,
+          "p99_us": 53844.22
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3855.998,
+          "p95_us": 10086.751,
+          "p99_us": 14701.202
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3846.509,
+          "p95_us": 10534.102,
+          "p99_us": 16733.992
+        }
+      }
+    },
+    {
+      "round": 3,
+      "readers": 1,
+      "elapsed_ns": 1150644180,
+      "requests_per_second": 1251.47,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4467.572,
+          "p95_us": 15924.476,
+          "p99_us": 38540.568
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4278.902,
+          "p95_us": 11310.041,
+          "p99_us": 22763.858
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4716.955,
+          "p95_us": 12963.374,
+          "p99_us": 20505.515
+        }
+      }
+    },
+    {
+      "round": 3,
+      "readers": 2,
+      "elapsed_ns": 958005001,
+      "requests_per_second": 1503.12,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4082.159,
+          "p95_us": 12724.98,
+          "p99_us": 19214.607
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3858.245,
+          "p95_us": 11080.852,
+          "p99_us": 16948.309
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3967.136,
+          "p95_us": 9848.104,
+          "p99_us": 17273.743
+        }
+      }
+    },
+    {
+      "round": 3,
+      "readers": 4,
+      "elapsed_ns": 1146997935,
+      "requests_per_second": 1255.45,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4893.236,
+          "p95_us": 17180.976,
+          "p99_us": 23477.977
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4468.747,
+          "p95_us": 13105.861,
+          "p99_us": 18707.796
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4873.387,
+          "p95_us": 11942.589,
+          "p99_us": 16086.22
+        }
+      }
+    },
+    {
+      "round": 4,
+      "readers": 4,
+      "elapsed_ns": 1050289277,
+      "requests_per_second": 1371.05,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4774.75,
+          "p95_us": 14896.641,
+          "p99_us": 22089.699
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4472.212,
+          "p95_us": 11946.972,
+          "p99_us": 17279.729
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4097.15,
+          "p95_us": 10964.365,
+          "p99_us": 12963.518
+        }
+      }
+    },
+    {
+      "round": 4,
+      "readers": 2,
+      "elapsed_ns": 1327592946,
+      "requests_per_second": 1084.67,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4741.979,
+          "p95_us": 19934.62,
+          "p99_us": 77457.742
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4483.542,
+          "p95_us": 19484.643,
+          "p99_us": 43478.223
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4451.354,
+          "p95_us": 21067.265,
+          "p99_us": 37662.199
+        }
+      }
+    },
+    {
+      "round": 4,
+      "readers": 1,
+      "elapsed_ns": 1221128844,
+      "requests_per_second": 1179.24,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4881.054,
+          "p95_us": 13457.244,
+          "p99_us": 34461.138
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4476.172,
+          "p95_us": 12665.516,
+          "p99_us": 25030.978
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4588.632,
+          "p95_us": 14341.814,
+          "p99_us": 23061.723
+        }
+      }
+    },
+    {
+      "round": 4,
+      "readers": 0,
+      "elapsed_ns": 874047635,
+      "requests_per_second": 1647.51,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 3876.005,
+          "p95_us": 12225.36,
+          "p99_us": 21528.225
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3537.074,
+          "p95_us": 9867.684,
+          "p99_us": 14070.339
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3265.741,
+          "p95_us": 11643.051,
+          "p99_us": 16630.033
+        }
+      }
+    },
+    {
+      "round": 5,
+      "readers": 0,
+      "elapsed_ns": 1069957297,
+      "requests_per_second": 1345.85,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4058.379,
+          "p95_us": 16792.18,
+          "p99_us": 30529.371
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4117.141,
+          "p95_us": 12088.671,
+          "p99_us": 16373.376
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3908.936,
+          "p95_us": 10777.639,
+          "p99_us": 14410.554
+        }
+      }
+    },
+    {
+      "round": 5,
+      "readers": 1,
+      "elapsed_ns": 1114390538,
+      "requests_per_second": 1292.19,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4158.474,
+          "p95_us": 14460.35,
+          "p99_us": 29483.215
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4147.806,
+          "p95_us": 11407.1,
+          "p99_us": 27139.489
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 3524.668,
+          "p95_us": 11428.335,
+          "p99_us": 15763.619
+        }
+      }
+    },
+    {
+      "round": 5,
+      "readers": 2,
+      "elapsed_ns": 1000382534,
+      "requests_per_second": 1439.45,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4464.874,
+          "p95_us": 12437.757,
+          "p99_us": 19039.93
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 4070.988,
+          "p95_us": 10996.253,
+          "p99_us": 16473.482
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4144.762,
+          "p95_us": 10768.209,
+          "p99_us": 17033.136
+        }
+      }
+    },
+    {
+      "round": 5,
+      "readers": 4,
+      "elapsed_ns": 905005182,
+      "requests_per_second": 1591.15,
+      "by_operation": {
+        "update": {
+          "count": 180,
+          "p50_us": 4321.668,
+          "p95_us": 11437.21,
+          "p99_us": 14769.406
+        },
+        "detail": {
+          "count": 1080,
+          "p50_us": 3787.107,
+          "p95_us": 10424.42,
+          "p99_us": 14469.79
+        },
+        "page": {
+          "count": 180,
+          "p50_us": 4038.968,
+          "p95_us": 10066.404,
+          "p99_us": 17801.959
+        }
+      }
+    }
+  ]
+}

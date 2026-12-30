@@ -1,0 +1,1054 @@
+{
+  "workload": "tests/pulse/phoenix-bench.mjs, four recorded actions after ten warmups per row count",
+  "build": "Blood 0.0.25, blood build phxboard.main --dev --frozen",
+  "client": "phoenix 1.8.19 and phoenix_live_view 1.2.0, WebSocket",
+  "timing": "Raw synthetic click-to-DOM-update milliseconds for each frame on a shared host. Not used to compare implementations.",
+  "units": "HTTP response body and WebSocket message bytes. projected_html_bytes counts tracked strings in the initial join. projected_offset_pairs counts substitutions and the keyed row ranges.",
+  "source_files": "Field log example, tree and form encoding match the listed integrated revisions. All fold and reopen measurements use the newer benchmark driver. Executables are local builds. The before executable predates the final test assertion edit.",
+  "cases": {
+    "before": {
+      "binary": "phxboard-preview",
+      "sha256": "2baec9146bfe7bee3ab4a5a83c0518e0399a840f1bc853d859a6ec7400d09b19",
+      "wire": {
+        "index": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 4896,
+            "projected_offset_pairs": 85,
+            "first_document_bytes": 6315,
+            "join_bytes": 6670,
+            "mean_reply_bytes": 250.5,
+            "frames": [
+              268,
+              233,
+              268,
+              233
+            ],
+            "elapsed_ms": [
+              47.399999998509884,
+              40.900000002235174,
+              61.399999998509884,
+              74.40000000223517
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30639,
+            "projected_offset_pairs": 603,
+            "first_document_bytes": 35191,
+            "join_bytes": 17402,
+            "mean_reply_bytes": 252,
+            "frames": [
+              270,
+              234,
+              270,
+              234
+            ],
+            "elapsed_ms": [
+              84.89999999850988,
+              89.60000000149012,
+              68.19999999925494,
+              90.19999999925494
+            ]
+          }
+        ],
+        "regroup": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 4896,
+            "projected_offset_pairs": 85,
+            "first_document_bytes": 6315,
+            "join_bytes": 6670,
+            "mean_reply_bytes": 2180,
+            "frames": [
+              2084,
+              2276,
+              2084,
+              2276
+            ],
+            "elapsed_ms": [
+              194.69999999925494,
+              109.59999999776483,
+              136.20000000298023,
+              87
+            ],
+            "target_count": [
+              4,
+              3,
+              4,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30639,
+            "projected_offset_pairs": 603,
+            "first_document_bytes": 35191,
+            "join_bytes": 17402,
+            "mean_reply_bytes": 9096.5,
+            "frames": [
+              15402,
+              2791,
+              15402,
+              2791
+            ],
+            "elapsed_ms": [
+              229,
+              231.89999999850988,
+              221.79999999701977,
+              287.30000000074506
+            ],
+            "target_count": [
+              41,
+              3,
+              41,
+              3
+            ]
+          }
+        ],
+        "reorder": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 4896,
+            "projected_offset_pairs": 85,
+            "first_document_bytes": 6315,
+            "join_bytes": 6670,
+            "mean_reply_bytes": 746,
+            "frames": [
+              748,
+              744,
+              748,
+              744
+            ],
+            "elapsed_ms": [
+              50.5,
+              79.30000000074506,
+              46.29999999701977,
+              97.5
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30639,
+            "projected_offset_pairs": 603,
+            "first_document_bytes": 35191,
+            "join_bytes": 17402,
+            "mean_reply_bytes": 1254,
+            "frames": [
+              1256,
+              1252,
+              1256,
+              1252
+            ],
+            "elapsed_ms": [
+              270.8999999985099,
+              146.89999999850988,
+              159.29999999701977,
+              165.30000000074506
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "collapse": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 4896,
+            "projected_offset_pairs": 85,
+            "first_document_bytes": 6315,
+            "join_bytes": 6670,
+            "mean_reply_bytes": 1206,
+            "frames": [
+              241,
+              2171,
+              241,
+              2171
+            ],
+            "elapsed_ms": [
+              58.099999994039536,
+              16.399999998509884,
+              37.80000000447035,
+              27.69999999552965
+            ],
+            "target_count": [
+              1,
+              3,
+              1,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30639,
+            "projected_offset_pairs": 603,
+            "first_document_bytes": 35191,
+            "join_bytes": 17402,
+            "mean_reply_bytes": 6648.5,
+            "frames": [
+              241,
+              13056,
+              241,
+              13056
+            ],
+            "elapsed_ms": [
+              86.39999999850988,
+              92.70000000298023,
+              118.10000000149012,
+              220
+            ],
+            "target_count": [
+              1,
+              40,
+              1,
+              40
+            ]
+          }
+        ]
+      },
+      "driver_checkout": "5f881b1d3768f217a16b0a8d354eefbb73dc9b1a",
+      "browser": "156.0.8078.79",
+      "warmup": 10,
+      "collapse_driver_checkout": "ad5cc342b6468617cb844dbfdf0eb49075b66c5d",
+      "build_source_equivalent": "e3ab4038b134a46c8f3d6c7d5388f52d533fa839",
+      "integration": "687470a85000a5a00d23f90b40520f52e6259237",
+      "blobs": {
+        "examples/pulse/phoenix/outline.blood": "0add2b903ae22c83854a72ba9073d693f57f74e0",
+        "examples/pulse/phoenix/outline_tests.blood": "5c56b0608eb3496c95ffebbec3b029fef2c36585",
+        "tests/pulse/phoenix-outline.mjs": "1f3dad326fd85e2346199b641936ec775b7e7b0a",
+        "tests/pulse/phoenix-bench.mjs": "82d7b773d7c70786d27cfbbd2fae51c29a2b3148"
+      },
+      "pulse_source_differences": [
+        "pkg/pulse/ASYNC.md",
+        "pkg/pulse/phoenix/FILE_INPUT.md",
+        "pkg/pulse/phoenix/FORM_FILES.md",
+        "pkg/pulse/phoenix/PAGES.md",
+        "pkg/pulse/phoenix/README.md",
+        "pkg/pulse/phoenix/completion.blood",
+        "pkg/pulse/phoenix/completion_tests.blood",
+        "pkg/pulse/phoenix/form_files.blood",
+        "pkg/pulse/phoenix/form_files_tests.blood",
+        "pkg/pulse/phoenix/page_files.blood",
+        "pkg/pulse/phoenix/page_files_tests.blood",
+        "pkg/pulse/phoenix/pages.blood",
+        "pkg/pulse/phoenix/pages_query_tests.blood",
+        "pkg/pulse/phoenix/pages_tests.blood",
+        "pkg/pulse/phoenix/query.blood",
+        "pkg/pulse/uploads.blood",
+        "pkg/pulse/uploads_tests.blood"
+      ]
+    },
+    "after": {
+      "binary": "phxboard-sheet",
+      "sha256": "f3c4e55a883fcfc4dac4e099c24857f080891a0fd64f3729633334cb83557392",
+      "wire": {
+        "index": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 91,
+            "first_document_bytes": 6492,
+            "join_bytes": 6916,
+            "mean_reply_bytes": 250.5,
+            "frames": [
+              268,
+              233,
+              268,
+              233
+            ],
+            "elapsed_ms": [
+              54,
+              63.900000002235174,
+              53.099999997764826,
+              34
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 646,
+            "first_document_bytes": 35405,
+            "join_bytes": 17685,
+            "mean_reply_bytes": 252,
+            "frames": [
+              270,
+              234,
+              270,
+              234
+            ],
+            "elapsed_ms": [
+              71.89999999850988,
+              91.60000000149012,
+              99.89999999850988,
+              78.80000000074506
+            ]
+          }
+        ],
+        "regroup": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 91,
+            "first_document_bytes": 6492,
+            "join_bytes": 6916,
+            "mean_reply_bytes": 2286,
+            "frames": [
+              2098,
+              2474,
+              2098,
+              2474
+            ],
+            "elapsed_ms": [
+              153.89999999850988,
+              100.80000000074506,
+              111.69999999925494,
+              115
+            ],
+            "target_count": [
+              4,
+              3,
+              4,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 646,
+            "first_document_bytes": 35405,
+            "join_bytes": 17685,
+            "mean_reply_bytes": 9221,
+            "frames": [
+              15453,
+              2989,
+              15453,
+              2989
+            ],
+            "elapsed_ms": [
+              83.40000000223517,
+              85,
+              128.80000000074506,
+              192.60000000149012
+            ],
+            "target_count": [
+              41,
+              3,
+              41,
+              3
+            ]
+          }
+        ],
+        "reorder": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 91,
+            "first_document_bytes": 6492,
+            "join_bytes": 6916,
+            "mean_reply_bytes": 932.5,
+            "frames": [
+              936,
+              929,
+              936,
+              929
+            ],
+            "elapsed_ms": [
+              94.29999999701977,
+              84.69999999925494,
+              78.10000000149012,
+              56.29999999701977
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 646,
+            "first_document_bytes": 35405,
+            "join_bytes": 17685,
+            "mean_reply_bytes": 1440.5,
+            "frames": [
+              1444,
+              1437,
+              1444,
+              1437
+            ],
+            "elapsed_ms": [
+              132.80000000074506,
+              164.69999999925494,
+              115.90000000223517,
+              125.09999999776483
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "collapse": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 91,
+            "first_document_bytes": 6492,
+            "join_bytes": 6916,
+            "mean_reply_bytes": 1305,
+            "frames": [
+              241,
+              2369,
+              241,
+              2369
+            ],
+            "elapsed_ms": [
+              69.20000000298023,
+              69.59999999403954,
+              74.80000000447035,
+              65.80000000447035
+            ],
+            "target_count": [
+              1,
+              3,
+              1,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 646,
+            "first_document_bytes": 35405,
+            "join_bytes": 17685,
+            "mean_reply_bytes": 6766,
+            "frames": [
+              241,
+              13291,
+              241,
+              13291
+            ],
+            "elapsed_ms": [
+              87.89999999850988,
+              89.60000000149012,
+              84,
+              80.10000000149012
+            ],
+            "target_count": [
+              1,
+              40,
+              1,
+              40
+            ]
+          }
+        ]
+      },
+      "driver_checkout": "5f881b1d3768f217a16b0a8d354eefbb73dc9b1a",
+      "browser": "156.0.8078.79",
+      "warmup": 10,
+      "collapse_driver_checkout": "ad5cc342b6468617cb844dbfdf0eb49075b66c5d",
+      "build_source_equivalent": "5f881b1d3768f217a16b0a8d354eefbb73dc9b1a",
+      "integration": "c323c99bac9ed054d880cd7e4eec1f37815f1a09",
+      "blobs": {
+        "examples/pulse/phoenix/outline.blood": "b75f0504f2d5e13f1fa1cf491c63f65e7557886e",
+        "examples/pulse/phoenix/outline_tests.blood": "5c56b0608eb3496c95ffebbec3b029fef2c36585",
+        "tests/pulse/phoenix-outline.mjs": "cdd873252ddebddb70503bf4a421be468d98325c",
+        "tests/pulse/phoenix-bench.mjs": "82d7b773d7c70786d27cfbbd2fae51c29a2b3148"
+      },
+      "pulse_source_differences": [
+        "pkg/pulse/ASYNC.md",
+        "pkg/pulse/phoenix/FILE_INPUT.md",
+        "pkg/pulse/phoenix/FORM_FILES.md",
+        "pkg/pulse/phoenix/PAGES.md",
+        "pkg/pulse/phoenix/README.md",
+        "pkg/pulse/phoenix/completion.blood",
+        "pkg/pulse/phoenix/completion_tests.blood",
+        "pkg/pulse/phoenix/form_files.blood",
+        "pkg/pulse/phoenix/form_files_tests.blood",
+        "pkg/pulse/phoenix/page_files.blood",
+        "pkg/pulse/phoenix/page_files_tests.blood",
+        "pkg/pulse/phoenix/pages.blood",
+        "pkg/pulse/phoenix/pages_query_tests.blood",
+        "pkg/pulse/phoenix/pages_tests.blood",
+        "pkg/pulse/phoenix/query.blood",
+        "pkg/pulse/uploads.blood",
+        "pkg/pulse/uploads_tests.blood"
+      ]
+    },
+    "tracked": {
+      "binary": "phxboard-tools",
+      "sha256": "22f369162ffd22b3acab7bad3e50ed0c89329dc801e9252f03e373ad8d8d5288",
+      "wire": {
+        "index": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 109,
+            "first_document_bytes": 6492,
+            "join_bytes": 7114,
+            "mean_reply_bytes": 250.5,
+            "frames": [
+              268,
+              233,
+              268,
+              233
+            ],
+            "elapsed_ms": [
+              36.599999994039536,
+              48.30000000447035,
+              25.19999999552965,
+              56.80000000447035
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 664,
+            "first_document_bytes": 35405,
+            "join_bytes": 17883,
+            "mean_reply_bytes": 252,
+            "frames": [
+              270,
+              234,
+              270,
+              234
+            ],
+            "elapsed_ms": [
+              90,
+              67.20000000298023,
+              79.30000000447035,
+              41.29999999701977
+            ]
+          }
+        ],
+        "regroup": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 109,
+            "first_document_bytes": 6492,
+            "join_bytes": 7114,
+            "mean_reply_bytes": 2798.5,
+            "frames": [
+              2098,
+              3499,
+              2098,
+              3499
+            ],
+            "elapsed_ms": [
+              100.20000000298023,
+              97.39999999850988,
+              101.69999999552965,
+              74.10000000149012
+            ],
+            "target_count": [
+              4,
+              3,
+              4,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 664,
+            "first_document_bytes": 35405,
+            "join_bytes": 17883,
+            "mean_reply_bytes": 9733.5,
+            "frames": [
+              15453,
+              4014,
+              15453,
+              4014
+            ],
+            "elapsed_ms": [
+              201.39999999850988,
+              179.19999999552965,
+              358.5,
+              227.69999999552965
+            ],
+            "target_count": [
+              41,
+              3,
+              41,
+              3
+            ]
+          }
+        ],
+        "reorder": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 109,
+            "first_document_bytes": 6492,
+            "join_bytes": 7114,
+            "mean_reply_bytes": 239.5,
+            "frames": [
+              243,
+              236,
+              243,
+              236
+            ],
+            "elapsed_ms": [
+              71.79999999701977,
+              29.200000002980232,
+              54.5,
+              36.19999999552965
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 664,
+            "first_document_bytes": 35405,
+            "join_bytes": 17883,
+            "mean_reply_bytes": 747.5,
+            "frames": [
+              751,
+              744,
+              751,
+              744
+            ],
+            "elapsed_ms": [
+              115.30000000447035,
+              105.39999999850988,
+              113.60000000149012,
+              108.89999999850988
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "collapse": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5073,
+            "projected_offset_pairs": 109,
+            "first_document_bytes": 6492,
+            "join_bytes": 7114,
+            "mean_reply_bytes": 2274,
+            "frames": [
+              1111,
+              3437,
+              1111,
+              3437
+            ],
+            "elapsed_ms": [
+              49.20000000298023,
+              72.60000000149012,
+              58.600000001490116,
+              100.5
+            ],
+            "target_count": [
+              1,
+              3,
+              1,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30853,
+            "projected_offset_pairs": 664,
+            "first_document_bytes": 35405,
+            "join_bytes": 17883,
+            "mean_reply_bytes": 7737,
+            "frames": [
+              1113,
+              14361,
+              1113,
+              14361
+            ],
+            "elapsed_ms": [
+              137.80000000447035,
+              80.5,
+              110.29999999701977,
+              85.20000000298023
+            ],
+            "target_count": [
+              1,
+              40,
+              1,
+              40
+            ]
+          }
+        ]
+      },
+      "driver_checkout": "ad5cc342b6468617cb844dbfdf0eb49075b66c5d",
+      "browser": "156.0.8078.79",
+      "warmup": 10,
+      "collapse_driver_checkout": "ad5cc342b6468617cb844dbfdf0eb49075b66c5d",
+      "build_source_equivalent": "ad5cc342b6468617cb844dbfdf0eb49075b66c5d",
+      "blobs": {
+        "examples/pulse/phoenix/outline.blood": "bb18e14c105204c10edb30bcba8e2d5da9cb808d",
+        "examples/pulse/phoenix/outline_tests.blood": "9ef2cc8cb832518d4231b65b466b307f3182bed8",
+        "tests/pulse/phoenix-outline.mjs": "629eb60cc8b854788c24748df1b526db995781e9",
+        "tests/pulse/phoenix-bench.mjs": "21ceae0946cc3fd08ad750166ab54b018fc04287"
+      },
+      "patch_vs_print_action": "diff --git a/examples/pulse/phoenix/outline.blood b/examples/pulse/phoenix/outline.blood\nindex b75f0504..bb18e14c 100644\n--- a/examples/pulse/phoenix/outline.blood\n+++ b/examples/pulse/phoenix/outline.blood\n@@ -99,11 +99,11 @@ priv fn group_order(members: [u64]) -> (str, str) {\n     (\"reverse-group\", \"Reverse order\")\n }\n \n-priv fn group_buttons(key: str, members: [u64], expanded: bool) -> html.Html fails { html.Error } {\n-    if !expanded || members.len() < 2 { return html.Html.empty() }\n+priv fn group_buttons(key: str, members: [u64], expanded: bool) -> pulse.Rendered fails { html.Error } {\n+    if !expanded || members.len() < 2 { return pulse.Rendered.split(html.Html.empty(), \"\", []) }\n     let (action, order) = group_order(members)\n     let sheet = sheet_action(members)\n-    html.strict\"\"\"\n+    pulse.rendered\"\"\"\n         <button id=\"show-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n             value=\"show-group\" aria-labelledby=\"show-$key title-$key\">Show all details</button>\n         <button id=\"hide-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n@@ -152,13 +152,17 @@ priv fn outline_markup(\n         },\n         .Group => {\n             let actions = group_buttons(key, input.members, state)?\n-            pulse.rendered\"\"\"\n+            let panel = pulse.rendered\"\"\"\n                 <div class=\"index-group\" data-group=\"$key\">\n                   <h2 id=\"title-$key\">${input.title}</h2>\n                   <span>${input.members.len()}</span>$form\n                   <div class=\"index-controls\">$actions</div>\n                 </div>\n                 \"\"\"?\n+            // Reversing the order changes three fields on two buttons.\n+            // Keep the other labels and control markup in the browser.\n+            if model.track_fields { let _ = panel.nest(actions) }\n+            panel\n         },\n         .Sighting => {\n             let status = if input.starred { \"Starred\" } else { \"Unstarred\" }\ndiff --git a/examples/pulse/phoenix/outline_tests.blood b/examples/pulse/phoenix/outline_tests.blood\nindex 5c56b060..9ef2cc8c 100644\n--- a/examples/pulse/phoenix/outline_tests.blood\n+++ b/examples/pulse/phoenix/outline_tests.blood\n@@ -178,6 +178,10 @@ test \"the field index reverses one group without changing the log, IDs or local\n     let response = client.reply(outline_event(mut board, reverse, \"\")?)?\n     let bytes = response.encode()\n     assert bytes.contains(\"Restore log order\") && !bytes.contains(\"Brown pelican\") && !bytes.contains(\"Snowy egret\")\n+    assert bytes.contains(\"restore-group\") && bytes.contains(\"print-reversed\")\n+    assert !bytes.contains(\"Show all details\") && !bytes.contains(\"Print group\") && !bytes.contains(\"<button\")\n+    let group = client.markup(\"unmarked\") ?? fail pulse.Error.MissingKey\n+    assert group.contains(\"Show all details\") && group.contains(\"Print group\") && group.contains(\"print-reversed\")\n     assert (try outline_event(mut board, reverse, \"\")) is .Err(.InvalidPatch)\n     assert client.keys()[4] == \"bird-3\" && client.keys()[5] == \"bird-1\"\n     assert client.id(\"bird-1\") == .Some(pelican) && client.id(\"bird-3\") == .Some(egret)\ndiff --git a/tests/pulse/phoenix-bench.mjs b/tests/pulse/phoenix-bench.mjs\nindex 82d7b773..21ceae09 100644\n--- a/tests/pulse/phoenix-bench.mjs\n+++ b/tests/pulse/phoenix-bench.mjs\n@@ -12,24 +12,27 @@ const summary = process.argv[4] === \"--summary\"\n const guide = process.argv[4] === \"--guide\"\n const regroup = process.argv[4] === \"--regroup\"\n const reorder = process.argv[4] === \"--reorder\"\n-const outline = regroup || reorder || process.argv[4] === \"--index\"\n-if (process.argv[4] && !summary && !guide && !outline) throw new Error(\"Expected --guide, --index, --regroup, --reorder, --summary or no fourth argument\")\n+const collapse = process.argv[4] === \"--collapse\"\n+const outline = regroup || reorder || collapse || process.argv[4] === \"--index\"\n+if (process.argv[4] && !summary && !guide && !outline) throw new Error(\"Expected --guide, --index, --regroup, --reorder, --collapse, --summary or no fourth argument\")\n const warmup = 10\n const git = (...args) => execFileSync(\"git\", args, { cwd: root, encoding: \"utf8\" }).trim()\n const checkout = { revision: git(\"rev-parse\", \"HEAD\"), modified: Boolean(git(\"status\", \"--porcelain\")) }\n \n-async function toggle({ samples, warmup, summary, outline, regroup, reorder, count: rows }) {\n-  const target = reorder ? \"#order-unmarked\" : regroup ? \"#verb-index\" : outline ? \"#verb-bird-1\" :\n+async function toggle({ samples, warmup, summary, outline, regroup, reorder, collapse, count: rows }) {\n+  const target = collapse ? \"#verb-unmarked\" : reorder ? \"#order-unmarked\" : regroup ? \"#verb-index\" : outline ? \"#verb-bird-1\" :\n     summary ? '#queue-bird-1 [name=\"mark\"]' : '[data-live-key=\"bird-1\"] .pulse-mark'\n   const sightings = () => [...document.querySelectorAll('[data-live-key^=\"bird-\"]')]\n   const members = () => [...document.querySelectorAll('[data-live-key=\"unmarked\"] > [data-live-key]')]\n     .map(el => el.dataset.liveKey)\n-  const initial = reorder && members()\n-  if (reorder && initial.length !== rows - 1) throw new Error(\"Expected one marked sighting outside this group\")\n-  const ids = (regroup || reorder) && new Map(sightings().map(el => [el.dataset.liveKey, el.dataset.phxComponent]))\n+  const initial = (reorder || collapse) && members()\n+  if (initial && initial.length !== rows - 1) throw new Error(\"Expected one marked sighting outside this group\")\n+  const ids = (regroup || initial) && new Map(sightings().map(el => [el.dataset.liveKey, el.dataset.phxComponent]))\n   if (ids && (ids.size !== rows || new Set(ids.values()).size !== rows || ids.has(undefined) || [...ids.values()].some(v => !v))) {\n     throw new Error(\"Missing initial sighting or duplicate component\")\n   }\n+  // IDs remain unavailable after removal, even to another row on a later reopen.\n+  const seen = collapse && new Set(ids.values())\n   const state = mark => (summary || outline) ? mark.value : mark.dataset.starred\n   const count = () => Number(document.querySelector(\"#summary-stars\").textContent)\n   const latencies = []\n@@ -54,21 +57,38 @@ async function toggle({ samples, warmup, summary, outline, regroup, reorder, cou\n       mark.click()\n     })\n     if (i >= 0) latencies.push(performance.now() - start)\n-    // Check that the measured turn rearranged all existing records. Keep\n-    // the verification outside the click-to-update interval.\n+    // Check the resulting order and identities outside the timed interval.\n+    // Opening a collapsed group mounts fresh children under the same group.\n     if (ids) {\n       const active = sightings()\n       const groups = [...document.querySelectorAll(\".index-group\")].map(el => el.dataset.group)\n-      if (reorder) {\n+      if (initial) {\n         const current = members()\n-        const desired = before === \"reverse-group\" ? [...initial].reverse() : initial\n+        const desired = before === \"fold\" ? [] : before === \"reverse-group\" ? [...initial].reverse() : initial\n         if (current.length !== desired.length || current.some((key, i) => key !== desired[i])) {\n           throw new Error(\"Wrong order in the updated group\")\n         }\n       }\n+      if (collapse) {\n+        const outside = document.querySelector('[data-live-key=\"marked\"] > [data-live-key]')\n+        if (!outside || ids.get(outside.dataset.liveKey) !== outside.dataset.phxComponent) {\n+          throw new Error(\"The other group's child changed\")\n+        }\n+        if (before === \"open\") {\n+          for (const el of active) {\n+            const { liveKey, phxComponent } = el.dataset\n+            if (el === outside) continue\n+            if (seen.has(phxComponent)) throw new Error(\"Reused a retired sighting ID\")\n+            seen.add(phxComponent)\n+            ids.set(liveKey, phxComponent)\n+          }\n+        }\n+      }\n+      const visible = before === \"fold\" ? 1 : rows\n       const expected = before === \"names\" ? Array.from({ length: rows }, (_, i) => \"species-\" + i) : [\"marked\", \"unmarked\"]\n       if (groups.length !== expected.length || groups.some((id, i) => expected[i] !== id) ||\n-          active.length !== rows || new Set(active.map(el => el.dataset.liveKey)).size !== rows ||\n+          active.length !== visible || new Set(active.map(el => el.dataset.liveKey)).size !== visible ||\n+          new Set(active.map(el => el.dataset.phxComponent)).size !== visible ||\n           active.some(el => !el.dataset.phxComponent || ids.get(el.dataset.liveKey) !== el.dataset.phxComponent)) {\n         throw new Error(\"Lost a sighting or component identity during group update\")\n       }\n@@ -184,12 +204,13 @@ async function measure(browser, origin, count) {\n     const assets = await page.evaluate(() => performance.getEntriesByType(\"resource\")\n       .filter(entry => entry.initiatorType === \"script\")\n       .map(({ name, decodedBodySize }) => ({ path: new URL(name).pathname, bytes: decodedBodySize })))\n-    const latency = await page.evaluate(guide ? search : toggle, { samples, warmup, summary, outline, regroup, reorder, count })\n+    const latency = await page.evaluate(guide ? search : toggle, { samples, warmup, summary, outline, regroup, reorder, collapse, count })\n     assert.equal(joins.length, guide ? 2 : 1)\n     if (guide) assert.equal(results.length, samples + warmup)\n     assert.equal(changes.length, samples + warmup)\n     if (summary) assert.ok(targets.every(count => count === 2), \"Expected report and review changes together\")\n     if (regroup) assert.ok(targets.every((size, i) => size === (i % 2 ? 3 : count + 1)), \"Expected all new groups and the heading\")\n+    else if (collapse) assert.ok(targets.every((size, i) => size === (i % 2 ? count : 1)), \"Expected one folded group or one group with remounted children\")\n     else if (reorder) assert.ok(targets.every(size => size === 1), \"Expected just the reordered group\")\n     else if (outline) assert.ok(targets.every(count => count === 1), \"Expected one addressed index leaf\")\n     const ordered = [...latency].sort((a, b) => a - b)\n@@ -204,7 +225,7 @@ async function measure(browser, origin, count) {\n       mount, first_document_bytes: (await doc.body()).length, join_bytes: joins.reduce((sum, size) => sum + size, 0), scripts: assets,\n       raw: latency.map((ms, i) => ({\n         ms, bytes: patch[i], ...(guide && { result_bytes: pushes[i] }),\n-        ...((regroup || reorder) && { components: targets[warmup + i] }),\n+        ...((regroup || reorder || collapse) && { components: targets[warmup + i] }),\n       })),\n     }\n   } finally { await context.close() }\n@@ -215,7 +236,8 @@ try {\n   const results = []\n   for (const rows of [3, 40]) results.push(await measure(browser, origin, rows))\n   console.log(JSON.stringify({\n-    ...(outline && { scenario: reorder ? \"Reverse and restore one group of sightings\" :\n+    ...(outline && { scenario: collapse ? \"Collapse and remount one group of sightings\" :\n+      reorder ? \"Reverse and restore one group of sightings\" :\n       regroup ? \"Regroup the same sightings by species and star\" :\n       \"Toggle one detail under the same recursively loaded group\" }),\n     ...(summary && { scenario: \"Saved star in review and updated summary total\" }),\ndiff --git a/tests/pulse/phoenix-outline.mjs b/tests/pulse/phoenix-outline.mjs\nindex cdd87325..629eb60c 100644\n--- a/tests/pulse/phoenix-outline.mjs\n+++ b/tests/pulse/phoenix-outline.mjs\n@@ -128,6 +128,10 @@ export function outlineCases({ open, link, button, rows, first, interrupt, captu\n         const diff = reply[4].response.diff\n         assert.equal(diff[0], undefined)\n         assert.deepEqual(Object.keys(diff.c), [await id(\"unmarked\")])\n+        const changes = JSON.stringify(diff.c)\n+        assert.match(changes, /restore-group/)\n+        assert.match(changes, /print-reversed/)\n+        assert.doesNotMatch(changes, /Show all details|Print group|<button/)\n       }\n       await page.reload()\n       if (live) await page.locator(\"[data-phx-main].phx-connected #field-index\").waitFor()\n"
+    },
+    "keyed": {
+      "binary": "phxboard-actions",
+      "sha256": "c6e94e6e9924dd7e7b056dff37fc00676279e2d6de5d7137093392ecde0a331c",
+      "wire": {
+        "index": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5070,
+            "projected_offset_pairs": 119,
+            "first_document_bytes": 6489,
+            "join_bytes": 6790,
+            "mean_reply_bytes": 250.5,
+            "frames": [
+              268,
+              233,
+              268,
+              233
+            ],
+            "elapsed_ms": [
+              61,
+              35.100000001490116,
+              52,
+              40.099999994039536
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30850,
+            "projected_offset_pairs": 674,
+            "first_document_bytes": 35402,
+            "join_bytes": 17559,
+            "mean_reply_bytes": 252,
+            "frames": [
+              270,
+              234,
+              270,
+              234
+            ],
+            "elapsed_ms": [
+              104.70000000298023,
+              60,
+              47.5,
+              45.600000001490116
+            ]
+          }
+        ],
+        "regroup": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5070,
+            "projected_offset_pairs": 119,
+            "first_document_bytes": 6489,
+            "join_bytes": 6790,
+            "mean_reply_bytes": 2636.5,
+            "frames": [
+              2098,
+              3175,
+              2098,
+              3175
+            ],
+            "elapsed_ms": [
+              138.19999999552965,
+              108.60000000149012,
+              166,
+              135.19999999552965
+            ],
+            "target_count": [
+              4,
+              3,
+              4,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30850,
+            "projected_offset_pairs": 674,
+            "first_document_bytes": 35402,
+            "join_bytes": 17559,
+            "mean_reply_bytes": 9571.5,
+            "frames": [
+              15453,
+              3690,
+              15453,
+              3690
+            ],
+            "elapsed_ms": [
+              189.89999999850988,
+              140.90000000596046,
+              204.30000000447035,
+              197.60000000149012
+            ],
+            "target_count": [
+              41,
+              3,
+              41,
+              3
+            ]
+          }
+        ],
+        "reorder": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5070,
+            "projected_offset_pairs": 119,
+            "first_document_bytes": 6489,
+            "join_bytes": 6790,
+            "mean_reply_bytes": 268.5,
+            "frames": [
+              272,
+              265,
+              272,
+              265
+            ],
+            "elapsed_ms": [
+              43.30000000447035,
+              52.29999999701977,
+              25.700000002980232,
+              30.399999998509884
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30850,
+            "projected_offset_pairs": 674,
+            "first_document_bytes": 35402,
+            "join_bytes": 17559,
+            "mean_reply_bytes": 776.5,
+            "frames": [
+              780,
+              773,
+              780,
+              773
+            ],
+            "elapsed_ms": [
+              125,
+              126.5,
+              131.79999999701977,
+              121.5
+            ],
+            "target_count": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "collapse": [
+          {
+            "rows": 3,
+            "samples": 4,
+            "projected_html_bytes": 5070,
+            "projected_offset_pairs": 119,
+            "first_document_bytes": 6489,
+            "join_bytes": 6790,
+            "mean_reply_bytes": 1248,
+            "frames": [
+              253,
+              2243,
+              253,
+              2243
+            ],
+            "elapsed_ms": [
+              83.89999999850988,
+              51,
+              324.1000000014901,
+              122
+            ],
+            "target_count": [
+              1,
+              3,
+              1,
+              3
+            ]
+          },
+          {
+            "rows": 40,
+            "samples": 4,
+            "projected_html_bytes": 30850,
+            "projected_offset_pairs": 674,
+            "first_document_bytes": 35402,
+            "join_bytes": 17559,
+            "mean_reply_bytes": 6709,
+            "frames": [
+              253,
+              13165,
+              253,
+              13165
+            ],
+            "elapsed_ms": [
+              107,
+              104.70000000298023,
+              107.30000000447035,
+              72.09999999403954
+            ],
+            "target_count": [
+              1,
+              40,
+              1,
+              40
+            ]
+          }
+        ]
+      },
+      "driver_checkout": "2798051bf22b708667280beb757aef1326437714",
+      "browser": "156.0.8078.79",
+      "warmup": 10,
+      "collapse_driver_checkout": "2798051bf22b708667280beb757aef1326437714",
+      "build_source_equivalent": "2798051bf22b708667280beb757aef1326437714",
+      "blobs": {
+        "examples/pulse/phoenix/outline.blood": "f5924a9a56f911034c48c023f7d9cd63cec22ee0",
+        "examples/pulse/phoenix/outline_tests.blood": "f44d14500252841a8db4fd876c32b8c03accdd38",
+        "tests/pulse/phoenix-outline.mjs": "45f3efd26591cf799f0618ee944db01c6a5d78c8",
+        "tests/pulse/phoenix-bench.mjs": "16e3d75b9a2dfa78d6281c5152cb0365a6ceee2c"
+      },
+      "patch_vs_print_action": "diff --git a/examples/pulse/phoenix/outline.blood b/examples/pulse/phoenix/outline.blood\nindex b75f0504..f5924a9a 100644\n--- a/examples/pulse/phoenix/outline.blood\n+++ b/examples/pulse/phoenix/outline.blood\n@@ -99,26 +99,33 @@ priv fn group_order(members: [u64]) -> (str, str) {\n     (\"reverse-group\", \"Reverse order\")\n }\n \n-priv fn group_buttons(key: str, members: [u64], expanded: bool) -> html.Html fails { html.Error } {\n-    if !expanded || members.len() < 2 { return html.Html.empty() }\n-    let (action, order) = group_order(members)\n-    let sheet = sheet_action(members)\n-    html.strict\"\"\"\n-        <button id=\"show-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n-            value=\"show-group\" aria-labelledby=\"show-$key title-$key\">Show all details</button>\n-        <button id=\"hide-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n-            value=\"hide-group\" aria-labelledby=\"hide-$key title-$key\">Hide all details</button>\n-        <button id=\"order-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n-            value=\"$action\" aria-labelledby=\"order-$key title-$key\">$order</button>\n-        <button id=\"print-$key\" form=\"index-$key\" type=\"submit\" name=\"action\"\n-            value=\"$sheet\" aria-labelledby=\"print-$key title-$key\">Print group</button>\n-        \"\"\"?\n+priv fn group_button(\n+    mut actions: pulse.KeyedRows, key: str, name: str, move choice: (str, str),\n+) fails { pulse.Error, html.Error } {\n+    let (value, label) = move choice\n+    let id = \"$name-$key\"\n+    actions.add(name, pulse.rendered\"\"\"\n+        <button id=\"$id\" form=\"index-$key\" type=\"submit\" name=\"action\"\n+            value=\"$value\" aria-labelledby=\"$id title-$key\">$label</button>\n+        \"\"\"?)?\n+}\n+\n+priv fn group_buttons(\n+    key: str, members: [u64], expanded: bool,\n+) -> pulse.KeyedRows fails { pulse.Error, html.Error } {\n+    if !expanded || members.len() < 2 { return pulse.KeyedRows.new() }\n+    let actions = pulse.KeyedRows.new(4)\n+    group_button(mut actions, key, \"show\", (\"show-group\", \"Show all details\"))?\n+    group_button(mut actions, key, \"hide\", (\"hide-group\", \"Hide all details\"))?\n+    group_button(mut actions, key, \"order\", group_order(members))?\n+    group_button(mut actions, key, \"print\", (sheet_action(members), \"Print group\"))?\n+    move actions\n }\n \n priv fn outline_markup(\n     data: OutlineSource, key: str, input: OutlineItem, state: bool,\n     handoff: Option<view phxview.FormBinding> = .None,\n-) -> pulse.Rendered from {} fails { html.Error, phxview.Error } {\n+) -> pulse.Rendered from {} fails { html.Error, phxview.Error, pulse.Error } {\n     let model = data.log.model\n     let path_to_index = html.Url.parse_local(outline_path(model.root))?\n     let target = \"#${model.root}-$key\"\n@@ -152,13 +159,17 @@ priv fn outline_markup(\n         },\n         .Group => {\n             let actions = group_buttons(key, input.members, state)?\n-            pulse.rendered\"\"\"\n+            let panel = pulse.rendered\"\"\"\n                 <div class=\"index-group\" data-group=\"$key\">\n                   <h2 id=\"title-$key\">${input.title}</h2>\n                   <span>${input.members.len()}</span>$form\n                   <div class=\"index-controls\">$actions</div>\n                 </div>\n                 \"\"\"?\n+            // A collapsed group has the same controls field but no\n+            // buttons. Reordering edits just the two dependent controls.\n+            if model.track_fields && input.members.len() >= 2 { let _ = panel.take_rows(move actions) }\n+            panel\n         },\n         .Sighting => {\n             let status = if input.starred { \"Starred\" } else { \"Unstarred\" }\ndiff --git a/examples/pulse/phoenix/outline_tests.blood b/examples/pulse/phoenix/outline_tests.blood\nindex 5c56b060..f44d1450 100644\n--- a/examples/pulse/phoenix/outline_tests.blood\n+++ b/examples/pulse/phoenix/outline_tests.blood\n@@ -151,9 +151,18 @@ test \"the field index applies group controls only to the server's current childr\n     let second = client.reply(outline_event(mut board, close, \"\")?)?\n     assert second.get(\"diff\")?.get(\"c\")?.len() == 2\n     let collapse = outline_form(client, \"unmarked\", \"fold\")?\n-    let _ = client.reply(outline_event(mut board, collapse, \"\")?)?\n+    let folded = client.reply(outline_event(mut board, collapse, \"\")?)?\n+    let bytes = folded.encode()\n+    assert bytes.contains(\"Expand\") && !bytes.contains(\"<button\") && !bytes.contains(\"_csrf_token\")\n     assert (try outline_event(mut board, all, \"\")) is .Err(.InvalidPatch)\n     assert board.log.snapshot() == before && client.markup(\"bird-1\").is_none()\n+    let hidden = client.markup(\"unmarked\") ?? fail pulse.Error.MissingKey\n+    assert !hidden.contains(\"print-unmarked\") && !hidden.contains(\"order-unmarked\")\n+    let expand = outline_form(client, \"unmarked\", \"open\")?\n+    let _ = client.reply(outline_event(mut board, expand, \"\")?)?\n+    let again = client.markup(\"unmarked\") ?? fail pulse.Error.MissingKey\n+    assert again.contains(\"print-unmarked\") && again.contains(\"order-unmarked\") && again.contains(\"show-unmarked\")\n+    assert client.markup(\"bird-1\").is_some()\n }\n \n test \"the field index reverses one group without changing the log, IDs or local details\" {\n@@ -178,6 +187,10 @@ test \"the field index reverses one group without changing the log, IDs or local\n     let response = client.reply(outline_event(mut board, reverse, \"\")?)?\n     let bytes = response.encode()\n     assert bytes.contains(\"Restore log order\") && !bytes.contains(\"Brown pelican\") && !bytes.contains(\"Snowy egret\")\n+    assert bytes.contains(\"restore-group\") && bytes.contains(\"print-reversed\")\n+    assert !bytes.contains(\"Show all details\") && !bytes.contains(\"Print group\") && !bytes.contains(\"<button\")\n+    let group = client.markup(\"unmarked\") ?? fail pulse.Error.MissingKey\n+    assert group.contains(\"Show all details\") && group.contains(\"Print group\") && group.contains(\"print-reversed\")\n     assert (try outline_event(mut board, reverse, \"\")) is .Err(.InvalidPatch)\n     assert client.keys()[4] == \"bird-3\" && client.keys()[5] == \"bird-1\"\n     assert client.id(\"bird-1\") == .Some(pelican) && client.id(\"bird-3\") == .Some(egret)\ndiff --git a/tests/pulse/phoenix-bench.mjs b/tests/pulse/phoenix-bench.mjs\nindex 82d7b773..16e3d75b 100644\n--- a/tests/pulse/phoenix-bench.mjs\n+++ b/tests/pulse/phoenix-bench.mjs\n@@ -12,24 +12,27 @@ const summary = process.argv[4] === \"--summary\"\n const guide = process.argv[4] === \"--guide\"\n const regroup = process.argv[4] === \"--regroup\"\n const reorder = process.argv[4] === \"--reorder\"\n-const outline = regroup || reorder || process.argv[4] === \"--index\"\n-if (process.argv[4] && !summary && !guide && !outline) throw new Error(\"Expected --guide, --index, --regroup, --reorder, --summary or no fourth argument\")\n+const collapse = process.argv[4] === \"--collapse\"\n+const outline = regroup || reorder || collapse || process.argv[4] === \"--index\"\n+if (process.argv[4] && !summary && !guide && !outline) throw new Error(\"Expected --guide, --index, --regroup, --reorder, --collapse, --summary or no fourth argument\")\n const warmup = 10\n const git = (...args) => execFileSync(\"git\", args, { cwd: root, encoding: \"utf8\" }).trim()\n const checkout = { revision: git(\"rev-parse\", \"HEAD\"), modified: Boolean(git(\"status\", \"--porcelain\")) }\n \n-async function toggle({ samples, warmup, summary, outline, regroup, reorder, count: rows }) {\n-  const target = reorder ? \"#order-unmarked\" : regroup ? \"#verb-index\" : outline ? \"#verb-bird-1\" :\n+async function toggle({ samples, warmup, summary, outline, regroup, reorder, collapse, count: rows }) {\n+  const target = collapse ? \"#verb-unmarked\" : reorder ? \"#order-unmarked\" : regroup ? \"#verb-index\" : outline ? \"#verb-bird-1\" :\n     summary ? '#queue-bird-1 [name=\"mark\"]' : '[data-live-key=\"bird-1\"] .pulse-mark'\n   const sightings = () => [...document.querySelectorAll('[data-live-key^=\"bird-\"]')]\n   const members = () => [...document.querySelectorAll('[data-live-key=\"unmarked\"] > [data-live-key]')]\n     .map(el => el.dataset.liveKey)\n-  const initial = reorder && members()\n-  if (reorder && initial.length !== rows - 1) throw new Error(\"Expected one marked sighting outside this group\")\n-  const ids = (regroup || reorder) && new Map(sightings().map(el => [el.dataset.liveKey, el.dataset.phxComponent]))\n+  const initial = (reorder || collapse) && members()\n+  if (initial && initial.length !== rows - 1) throw new Error(\"Expected one marked sighting outside this group\")\n+  const ids = (regroup || initial) && new Map(sightings().map(el => [el.dataset.liveKey, el.dataset.phxComponent]))\n   if (ids && (ids.size !== rows || new Set(ids.values()).size !== rows || ids.has(undefined) || [...ids.values()].some(v => !v))) {\n     throw new Error(\"Missing initial sighting or duplicate component\")\n   }\n+  // IDs remain unavailable after removal, even to another row on a later reopen.\n+  const seen = collapse && new Set(ids.values())\n   const state = mark => (summary || outline) ? mark.value : mark.dataset.starred\n   const count = () => Number(document.querySelector(\"#summary-stars\").textContent)\n   const latencies = []\n@@ -54,21 +57,38 @@ async function toggle({ samples, warmup, summary, outline, regroup, reorder, cou\n       mark.click()\n     })\n     if (i >= 0) latencies.push(performance.now() - start)\n-    // Check that the measured turn rearranged all existing records. Keep\n-    // the verification outside the click-to-update interval.\n+    // Check the resulting order and identities outside the timed interval.\n+    // Opening a collapsed group mounts fresh children under the same group.\n     if (ids) {\n       const active = sightings()\n       const groups = [...document.querySelectorAll(\".index-group\")].map(el => el.dataset.group)\n-      if (reorder) {\n+      if (initial) {\n         const current = members()\n-        const desired = before === \"reverse-group\" ? [...initial].reverse() : initial\n+        const desired = before === \"fold\" ? [] : before === \"reverse-group\" ? [...initial].reverse() : initial\n         if (current.length !== desired.length || current.some((key, i) => key !== desired[i])) {\n           throw new Error(\"Wrong order in the updated group\")\n         }\n       }\n+      if (collapse) {\n+        const outside = document.querySelector('[data-live-key=\"marked\"] > [data-live-key]')\n+        if (!outside || ids.get(outside.dataset.liveKey) !== outside.dataset.phxComponent) {\n+          throw new Error(\"The other group's child changed\")\n+        }\n+        if (before === \"open\") {\n+          for (const el of active) {\n+            const { liveKey, phxComponent } = el.dataset\n+            if (el === outside) continue\n+            if (seen.has(phxComponent)) throw new Error(\"Reused a retired sighting ID\")\n+            seen.add(phxComponent)\n+            ids.set(liveKey, phxComponent)\n+          }\n+        }\n+      }\n+      const visible = before === \"fold\" ? 1 : rows\n       const expected = before === \"names\" ? Array.from({ length: rows }, (_, i) => \"species-\" + i) : [\"marked\", \"unmarked\"]\n       if (groups.length !== expected.length || groups.some((id, i) => expected[i] !== id) ||\n-          active.length !== rows || new Set(active.map(el => el.dataset.liveKey)).size !== rows ||\n+          active.length !== visible || new Set(active.map(el => el.dataset.liveKey)).size !== visible ||\n+          new Set(active.map(el => el.dataset.phxComponent)).size !== visible ||\n           active.some(el => !el.dataset.phxComponent || ids.get(el.dataset.liveKey) !== el.dataset.phxComponent)) {\n         throw new Error(\"Lost a sighting or component identity during group update\")\n       }\n@@ -158,7 +178,22 @@ async function measure(browser, origin, count) {\n             if (!Array.isArray(value.s) || typeof value[0] !== \"string\") continue\n             fields += value.s.length - 1\n             for (const fragment of value.s) retainedHTML += Buffer.byteLength(fragment)\n-            for (let i = 0; i < value.s.length - 1; i++) retainedHTML += Buffer.byteLength(value[i])\n+            for (let i = 0; i < value.s.length - 1; i++) {\n+              const field = value[i]\n+              if (typeof field === \"string\") {\n+                retainedHTML += Buffer.byteLength(field)\n+                continue\n+              }\n+              // A keyed field shares one set of literal fragments on\n+              // the wire. The server retains each complete sealed row.\n+              assert.ok(Array.isArray(field.s) && Number.isInteger(field.k?.kc))\n+              const staticBytes = field.s.reduce((sum, part) => sum + Buffer.byteLength(part), 0)\n+              for (let row = 0; row < field.k.kc; row++) {\n+                retainedHTML += staticBytes\n+                fields += field.s.length // one row boundary plus its dynamic fields\n+                for (let k = 0; k < field.s.length - 1; k++) retainedHTML += Buffer.byteLength(field.k[row][k])\n+              }\n+            }\n           }\n         }\n         if (packet.response?.diff?.c) {\n@@ -184,12 +219,13 @@ async function measure(browser, origin, count) {\n     const assets = await page.evaluate(() => performance.getEntriesByType(\"resource\")\n       .filter(entry => entry.initiatorType === \"script\")\n       .map(({ name, decodedBodySize }) => ({ path: new URL(name).pathname, bytes: decodedBodySize })))\n-    const latency = await page.evaluate(guide ? search : toggle, { samples, warmup, summary, outline, regroup, reorder, count })\n+    const latency = await page.evaluate(guide ? search : toggle, { samples, warmup, summary, outline, regroup, reorder, collapse, count })\n     assert.equal(joins.length, guide ? 2 : 1)\n     if (guide) assert.equal(results.length, samples + warmup)\n     assert.equal(changes.length, samples + warmup)\n     if (summary) assert.ok(targets.every(count => count === 2), \"Expected report and review changes together\")\n     if (regroup) assert.ok(targets.every((size, i) => size === (i % 2 ? 3 : count + 1)), \"Expected all new groups and the heading\")\n+    else if (collapse) assert.ok(targets.every((size, i) => size === (i % 2 ? count : 1)), \"Expected one folded group or one group with remounted children\")\n     else if (reorder) assert.ok(targets.every(size => size === 1), \"Expected just the reordered group\")\n     else if (outline) assert.ok(targets.every(count => count === 1), \"Expected one addressed index leaf\")\n     const ordered = [...latency].sort((a, b) => a - b)\n@@ -204,7 +240,7 @@ async function measure(browser, origin, count) {\n       mount, first_document_bytes: (await doc.body()).length, join_bytes: joins.reduce((sum, size) => sum + size, 0), scripts: assets,\n       raw: latency.map((ms, i) => ({\n         ms, bytes: patch[i], ...(guide && { result_bytes: pushes[i] }),\n-        ...((regroup || reorder) && { components: targets[warmup + i] }),\n+        ...((regroup || reorder || collapse) && { components: targets[warmup + i] }),\n       })),\n     }\n   } finally { await context.close() }\n@@ -215,7 +251,8 @@ try {\n   const results = []\n   for (const rows of [3, 40]) results.push(await measure(browser, origin, rows))\n   console.log(JSON.stringify({\n-    ...(outline && { scenario: reorder ? \"Reverse and restore one group of sightings\" :\n+    ...(outline && { scenario: collapse ? \"Collapse and remount one group of sightings\" :\n+      reorder ? \"Reverse and restore one group of sightings\" :\n       regroup ? \"Regroup the same sightings by species and star\" :\n       \"Toggle one detail under the same recursively loaded group\" }),\n     ...(summary && { scenario: \"Saved star in review and updated summary total\" }),\ndiff --git a/tests/pulse/phoenix-outline.mjs b/tests/pulse/phoenix-outline.mjs\nindex cdd87325..45f3efd2 100644\n--- a/tests/pulse/phoenix-outline.mjs\n+++ b/tests/pulse/phoenix-outline.mjs\n@@ -128,6 +128,10 @@ export function outlineCases({ open, link, button, rows, first, interrupt, captu\n         const diff = reply[4].response.diff\n         assert.equal(diff[0], undefined)\n         assert.deepEqual(Object.keys(diff.c), [await id(\"unmarked\")])\n+        const changes = JSON.stringify(diff.c)\n+        assert.match(changes, /restore-group/)\n+        assert.match(changes, /print-reversed/)\n+        assert.doesNotMatch(changes, /Show all details|Print group|<button/)\n       }\n       await page.reload()\n       if (live) await page.locator(\"[data-phx-main].phx-connected #field-index\").waitFor()\n@@ -143,7 +147,21 @@ export function outlineCases({ open, link, button, rows, first, interrupt, captu\n       assert.deepEqual(await openDetails(), [])\n       await button(page, \"Collapse Other sightings\").click()\n       await button(page, \"Expand Other sightings\").waitFor()\n-      assert.equal(await page.locator(\"#show-unmarked\").count(), 0)\n+      assert.equal(await page.locator('[data-group=\"unmarked\"] .index-controls button').count(), 0)\n+      if (mode === \"socket\") {\n+        const request = sent.findLast(f => f[3] === \"event\" && f[4]?.event === \"index-toggle\")\n+        const reply = received.findLast(f => f[1] === request[1] && f[3] === \"phx_reply\")\n+        const changed = JSON.stringify(reply[4].response.diff.c)\n+        assert.match(changed, /Expand/)\n+        assert.doesNotMatch(changed, /<button|_csrf_token/)\n+      }\n+      await button(page, \"Expand Other sightings\").click()\n+      await reverse.waitFor()\n+      assert.equal(await page.locator('[data-group=\"unmarked\"] .index-controls button').count(), 4)\n+      assert.deepEqual(await order(), [first[0], first[2]])\n+      await button(page, \"Show all details Other sightings\").click()\n+      await button(page, \"Hide details \" + first[2]).waitFor()\n+      assert.deepEqual(await openDetails(), [\"Log position 1 \u00b7 Unstarred\", \"Log position 3 \u00b7 Unstarred\"])\n     })\n   }\n \n",
+      "additional_sources": {
+        "pkg/pulse/keyed_rows.blood": {
+          "revision": "fa2cc1e088ced92f58b92847e37841cbfa1978f7",
+          "git_blob": "f5995723e091a1c300bbbc056974dde6efd41b07"
+        },
+        "pkg/pulse/keyed_rows_tests.blood": {
+          "revision": "fa2cc1e088ced92f58b92847e37841cbfa1978f7",
+          "git_blob": "0fe877d84e0c9fedcd0a5434282d283f6c15b4e0"
+        },
+        "pkg/pulse/phoenix/test_isolation.blood": {
+          "revision": "e542913fe30d8e9a76d3af07350dd2c40773fa52",
+          "git_blob": "a81cd04772c72f3d34e44b9a5fd6239fc62509cd"
+        },
+        "pkg/pulse/phoenix/test_page.blood": {
+          "revision": "e542913fe30d8e9a76d3af07350dd2c40773fa52",
+          "git_blob": "2ff8f786011b25894ac5eca364ba0fa2db04088d"
+        },
+        "pkg/pulse/phoenix/test_isolation_tests.blood": {
+          "revision": "e542913fe30d8e9a76d3af07350dd2c40773fa52",
+          "git_blob": "6ea4004599d92b11ee18c4d9e425a2526a1fbd9d"
+        },
+        "examples/pulse/phoenix/outline_isolation_tests.blood": {
+          "revision": "e542913fe30d8e9a76d3af07350dd2c40773fa52",
+          "git_blob": "3210a1217ae77fa598dbba771dd0ab1502b1d5f9"
+        }
+      },
+      "additional_sources_note": "The integration references identify the matching blobs for the parent-list fix, isolation test helpers and their tests. They supplement the application patch against Print action."
+    }
+  },
+  "driver_source": "Driver revisions identify the checkout running Node. Use the supplied patches against the Print action commit to rerun the candidates with public source. The changed file blobs match across the local and integrated Print action sources.",
+  "blood_sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de",
+  "illustrative_session_bytes": {
+    "3": {
+      "Open the group index": {
+        "after": 13408,
+        "tracked": 13606,
+        "keyed": 13279
+      },
+      "Reverse and restore": {
+        "after": 15273,
+        "tracked": 14085,
+        "keyed": 13816
+      },
+      "Fold and reopen": {
+        "after": 16018,
+        "tracked": 18154,
+        "keyed": 15775
+      },
+      "Regroup and switch back": {
+        "after": 17980,
+        "tracked": 19203,
+        "keyed": 18552
+      },
+      "All three pairs": {
+        "after": 22455,
+        "tracked": 24230,
+        "keyed": 21585
+      }
+    },
+    "40": {
+      "Open the group index": {
+        "after": 53090,
+        "tracked": 53288,
+        "keyed": 52961
+      },
+      "Reverse and restore": {
+        "after": 55971,
+        "tracked": 54783,
+        "keyed": 54514
+      },
+      "Fold and reopen": {
+        "after": 66622,
+        "tracked": 68762,
+        "keyed": 66379
+      },
+      "Regroup and switch back": {
+        "after": 71532,
+        "tracked": 72755,
+        "keyed": 72104
+      },
+      "All three pairs": {
+        "after": 87945,
+        "tracked": 89724,
+        "keyed": 87075
+      }
+    }
+  },
+  "illustrative_session_counting": "One initial HTTP document body and one join reply, plus the sum of independent warm-state frame measurements listed for the interaction pairs. Excludes scripts, other assets, requests, protocol overhead and framing."
+}

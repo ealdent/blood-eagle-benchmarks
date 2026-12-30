@@ -1,0 +1,129 @@
+{
+  "samples_per_case": 500,
+  "warmup_per_case": 32,
+  "security": "TLS 1.3",
+  "clock": "Python perf_counter_ns from WebSocket send through viewer JSON decode",
+  "counts": "Server counters include warmup, Presence and a final synchronization marker.",
+  "cases": [
+    {
+      "round": 1,
+      "body_bytes": 32,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 66.45,
+      "p95_us": 169.18,
+      "p99_us": 324.51
+    },
+    {
+      "round": 1,
+      "body_bytes": 32,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 56.13,
+      "p95_us": 153.09,
+      "p99_us": 289.09
+    },
+    {
+      "round": 1,
+      "body_bytes": 1024,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 138.29,
+      "p95_us": 313.2,
+      "p99_us": 598.22
+    },
+    {
+      "round": 1,
+      "body_bytes": 1024,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 133.23,
+      "p95_us": 278.36,
+      "p99_us": 422.59
+    },
+    {
+      "round": 2,
+      "body_bytes": 32,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 60.78,
+      "p95_us": 180.71,
+      "p99_us": 366.12
+    },
+    {
+      "round": 2,
+      "body_bytes": 32,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 69.72,
+      "p95_us": 173.66,
+      "p99_us": 397.46
+    },
+    {
+      "round": 2,
+      "body_bytes": 1024,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 146.03,
+      "p95_us": 342.23,
+      "p99_us": 595.19
+    },
+    {
+      "round": 2,
+      "body_bytes": 1024,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 146.62,
+      "p95_us": 346.74,
+      "p99_us": 714.87
+    },
+    {
+      "round": 3,
+      "body_bytes": 32,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 80.36,
+      "p95_us": 217.28,
+      "p99_us": 474.25
+    },
+    {
+      "round": 3,
+      "body_bytes": 32,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 70.15,
+      "p95_us": 202.3,
+      "p99_us": 403.44
+    },
+    {
+      "round": 3,
+      "body_bytes": 1024,
+      "restricted": false,
+      "unrelated_node_received": 537,
+      "sender_excluded": 0,
+      "median_us": 152.74,
+      "p95_us": 459.17,
+      "p99_us": 1060.92
+    },
+    {
+      "round": 3,
+      "body_bytes": 1024,
+      "restricted": true,
+      "unrelated_node_received": 3,
+      "sender_excluded": 533,
+      "median_us": 150.86,
+      "p95_us": 669.31,
+      "p99_us": 1382.68
+    }
+  ]
+}

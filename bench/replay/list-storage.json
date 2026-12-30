@@ -1,0 +1,4057 @@
+{
+  "blood": "0.0.25 #e480e909",
+  "blood_sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de",
+  "host": "Linux 6.18.64 x86-64, Intel Xeon Platinum 8573C, CPU 0, nice 8, shared host",
+  "environment": {
+    "BLOOD_CACHE_MAX_GB": "10",
+    "BLOOD_THREADS": "2",
+    "BLOOD_RT_LOCKDEP": "strict"
+  },
+  "base": "Use group-1 from NEST.md. Supply the two updated keyed_rows sources for the candidate.",
+  "changes": {
+    "keyed_rows.blood": {
+      "git_blob": "46532b29efc7583d2fcd986e7bfa48da44aed524",
+      "sha256": "4209c65e64b116bdd696d5a4c19181f660d3ddb6b726074df5a86496d836296a"
+    },
+    "keyed_rows_tests.blood": {
+      "git_blob": "174f15699a302b7839f26517dcbf3b78881ec73b",
+      "sha256": "946946fbe08649cd9ee3bd8cbd4753ad797e14e11b84caf7790aa7a1e5e77a9b"
+    }
+  },
+  "bind": {
+    "command": "blood build formrun.main --dev --frozen --all-errors",
+    "baseline": {
+      "executable": "bind-probe",
+      "sha256": "6a600861e34251e64ec89eebe0870275231717be158c0783614854fa954b6f81",
+      "raw": [
+        {
+          "name": "replay.bind.1.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 5054132,
+            "min_ns_per_iter": 2123.15625,
+            "median_ns_per_iter": 2145.74609375,
+            "mean_ns_per_iter": 6580.901041666667,
+            "p95_ns_per_iter": 15473.80078125,
+            "max_ns_per_iter": 15473.80078125,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 1312.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1925120,
+          "checksum": 2048,
+          "batch_ns": [
+            549311,
+            543528,
+            3961293
+          ]
+        },
+        {
+          "name": "replay.bind.1.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 1531796,
+            "min_ns_per_iter": 1808.58203125,
+            "median_ns_per_iter": 2056.8515625,
+            "mean_ns_per_iter": 1994.5260416666667,
+            "p95_ns_per_iter": 2118.14453125,
+            "max_ns_per_iter": 2118.14453125,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 736.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 2048,
+          "batch_ns": [
+            462997,
+            542245,
+            526554
+          ]
+        },
+        {
+          "name": "replay.bind.1.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 2572246,
+            "min_ns_per_iter": 1967.3046875,
+            "median_ns_per_iter": 2008.87890625,
+            "mean_ns_per_iter": 3349.2786458333335,
+            "p95_ns_per_iter": 6071.65234375,
+            "max_ns_per_iter": 6071.65234375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 928.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 2048,
+          "batch_ns": [
+            1554343,
+            503630,
+            514273
+          ]
+        },
+        {
+          "name": "replay.bind.1.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 3703451,
+            "min_ns_per_iter": 1925.02734375,
+            "median_ns_per_iter": 1937.46484375,
+            "mean_ns_per_iter": 4822.201822916667,
+            "p95_ns_per_iter": 10604.11328125,
+            "max_ns_per_iter": 10604.11328125,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 1312.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 2048,
+          "batch_ns": [
+            495991,
+            2714653,
+            492807
+          ]
+        },
+        {
+          "name": "replay.bind.2.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 7471259,
+            "min_ns_per_iter": 3515.0625,
+            "median_ns_per_iter": 3546.3828125,
+            "mean_ns_per_iter": 9728.201822916666,
+            "p95_ns_per_iter": 22123.16015625,
+            "max_ns_per_iter": 22123.16015625,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1576.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 3072,
+          "batch_ns": [
+            5663529,
+            899856,
+            907874
+          ]
+        },
+        {
+          "name": "replay.bind.2.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 8296426,
+            "min_ns_per_iter": 9759.3984375,
+            "median_ns_per_iter": 10204.82421875,
+            "mean_ns_per_iter": 10802.638020833334,
+            "p95_ns_per_iter": 12443.69140625,
+            "max_ns_per_iter": 12443.69140625,
+            "allocs_per_iter": 16.0,
+            "heap_bytes_per_iter": 1776.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 3072,
+          "batch_ns": [
+            2612435,
+            2498406,
+            3185585
+          ]
+        },
+        {
+          "name": "replay.bind.2.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 4030424,
+            "min_ns_per_iter": 3571.9765625,
+            "median_ns_per_iter": 3737.3203125,
+            "mean_ns_per_iter": 5247.947916666667,
+            "p95_ns_per_iter": 8434.546875,
+            "max_ns_per_iter": 8434.546875,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1192.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 3072,
+          "batch_ns": [
+            2159244,
+            956754,
+            914426
+          ]
+        },
+        {
+          "name": "replay.bind.2.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 5961792,
+            "min_ns_per_iter": 3776.60546875,
+            "median_ns_per_iter": 3947.58984375,
+            "mean_ns_per_iter": 7762.75,
+            "p95_ns_per_iter": 15564.0546875,
+            "max_ns_per_iter": 15564.0546875,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1576.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 3072,
+          "batch_ns": [
+            966811,
+            1010583,
+            3984398
+          ]
+        },
+        {
+          "name": "replay.bind.3.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 12166137,
+            "min_ns_per_iter": 12486.08984375,
+            "median_ns_per_iter": 17438.1953125,
+            "mean_ns_per_iter": 15841.32421875,
+            "p95_ns_per_iter": 17599.6875,
+            "max_ns_per_iter": 17599.6875,
+            "allocs_per_iter": 21.0,
+            "heap_bytes_per_iter": 1840.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 4096,
+          "batch_ns": [
+            4505520,
+            4464178,
+            3196439
+          ]
+        },
+        {
+          "name": "replay.bind.3.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 20934655,
+            "min_ns_per_iter": 5572.91015625,
+            "median_ns_per_iter": 5699.25,
+            "mean_ns_per_iter": 27258.665364583332,
+            "p95_ns_per_iter": 70503.8359375,
+            "max_ns_per_iter": 70503.8359375,
+            "allocs_per_iter": 22.0,
+            "heap_bytes_per_iter": 2040.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 4096,
+          "batch_ns": [
+            1459008,
+            18048982,
+            1426665
+          ]
+        },
+        {
+          "name": "replay.bind.3.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 8423521,
+            "min_ns_per_iter": 5523.7265625,
+            "median_ns_per_iter": 11553.74609375,
+            "mean_ns_per_iter": 10968.126302083334,
+            "p95_ns_per_iter": 15826.90625,
+            "max_ns_per_iter": 15826.90625,
+            "allocs_per_iter": 22.0,
+            "heap_bytes_per_iter": 2232.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 4096,
+          "batch_ns": [
+            2957759,
+            1414074,
+            4051688
+          ]
+        },
+        {
+          "name": "replay.bind.3.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 11013812,
+            "min_ns_per_iter": 5311.62109375,
+            "median_ns_per_iter": 14109.12890625,
+            "mean_ns_per_iter": 14340.901041666666,
+            "p95_ns_per_iter": 23601.953125,
+            "max_ns_per_iter": 23601.953125,
+            "allocs_per_iter": 21.0,
+            "heap_bytes_per_iter": 1840.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 4096,
+          "batch_ns": [
+            6042100,
+            1359775,
+            3611937
+          ]
+        },
+        {
+          "name": "replay.bind.4.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 16444741,
+            "min_ns_per_iter": 11392.87890625,
+            "median_ns_per_iter": 17547.43359375,
+            "mean_ns_per_iter": 21412.423177083332,
+            "p95_ns_per_iter": 35296.95703125,
+            "max_ns_per_iter": 35296.95703125,
+            "allocs_per_iter": 27.0,
+            "heap_bytes_per_iter": 2104.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 5120,
+          "batch_ns": [
+            9036021,
+            2916577,
+            4492143
+          ]
+        },
+        {
+          "name": "replay.bind.4.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 12764668,
+            "min_ns_per_iter": 6585.8046875,
+            "median_ns_per_iter": 18998.640625,
+            "mean_ns_per_iter": 16620.661458333332,
+            "p95_ns_per_iter": 24277.5390625,
+            "max_ns_per_iter": 24277.5390625,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2304.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 5120,
+          "batch_ns": [
+            4863652,
+            6215050,
+            1685966
+          ]
+        },
+        {
+          "name": "replay.bind.4.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 13762355,
+            "min_ns_per_iter": 16636.05078125,
+            "median_ns_per_iter": 16898.859375,
+            "mean_ns_per_iter": 17919.733072916668,
+            "p95_ns_per_iter": 20224.2890625,
+            "max_ns_per_iter": 20224.2890625,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2496.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 5120,
+          "batch_ns": [
+            5177418,
+            4326108,
+            4258829
+          ]
+        },
+        {
+          "name": "replay.bind.4.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 9300142,
+            "min_ns_per_iter": 6815.62109375,
+            "median_ns_per_iter": 8685.8125,
+            "mean_ns_per_iter": 12109.559895833334,
+            "p95_ns_per_iter": 20827.24609375,
+            "max_ns_per_iter": 20827.24609375,
+            "allocs_per_iter": 27.0,
+            "heap_bytes_per_iter": 2104.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1925120,
+          "peak_rss_bytes": 1925120,
+          "checksum": 5120,
+          "batch_ns": [
+            1744799,
+            5331775,
+            2223568
+          ]
+        },
+        {
+          "name": "replay.bind.8.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 23714365,
+            "min_ns_per_iter": 20672.89453125,
+            "median_ns_per_iter": 23689.01953125,
+            "mean_ns_per_iter": 30878.079427083332,
+            "p95_ns_per_iter": 48272.32421875,
+            "max_ns_per_iter": 48272.32421875,
+            "allocs_per_iter": 52.0,
+            "heap_bytes_per_iter": 4704.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1937408,
+          "peak_rss_bytes": 1937408,
+          "checksum": 9216,
+          "batch_ns": [
+            6064389,
+            12357715,
+            5292261
+          ]
+        },
+        {
+          "name": "replay.bind.8.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 22330801,
+            "min_ns_per_iter": 15948.140625,
+            "median_ns_per_iter": 33453.85546875,
+            "mean_ns_per_iter": 29076.563802083332,
+            "p95_ns_per_iter": 37827.6953125,
+            "max_ns_per_iter": 37827.6953125,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 4904.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1937408,
+          "peak_rss_bytes": 1937408,
+          "checksum": 9216,
+          "batch_ns": [
+            9683890,
+            4082724,
+            8564187
+          ]
+        },
+        {
+          "name": "replay.bind.8.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 31235159,
+            "min_ns_per_iter": 25442.21484375,
+            "median_ns_per_iter": 37287.06640625,
+            "mean_ns_per_iter": 40670.779947916664,
+            "p95_ns_per_iter": 59283.05859375,
+            "max_ns_per_iter": 59283.05859375,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 5096.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1937408,
+          "peak_rss_bytes": 1937408,
+          "checksum": 9216,
+          "batch_ns": [
+            6513207,
+            9545489,
+            15176463
+          ]
+        },
+        {
+          "name": "replay.bind.8.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 23935360,
+            "min_ns_per_iter": 28881.21875,
+            "median_ns_per_iter": 31046.33203125,
+            "mean_ns_per_iter": 31165.833333333332,
+            "p95_ns_per_iter": 33569.94921875,
+            "max_ns_per_iter": 33569.94921875,
+            "allocs_per_iter": 52.0,
+            "heap_bytes_per_iter": 4704.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1937408,
+          "peak_rss_bytes": 1937408,
+          "checksum": 9216,
+          "batch_ns": [
+            7393592,
+            7947861,
+            8593907
+          ]
+        }
+      ],
+      "sources": {
+        "pkg/pulse/probe.blood": "namespace pulse\n\npub fn Rendered.setup_trial(mut panel: Rendered, cap: u64) {\n    if cap > 0 { panel.slots.repeats = Vec.with_capacity<Repeated>(cap) }\n}\n",
+        "bench/replay/toolbar.blood": "namespace replay\n\npriv struct Sample {\n    panel: pulse.Rendered\n    lists: Vec<pulse.KeyedRows>\n}\n\npriv fn sample() -> Sample fails { pulse.Error, html.Error } {\n    let lists = Vec.with_capacity<pulse.KeyedRows>(8)\n    for i in 0..8 {\n        let list = pulse.KeyedRows.new(1)\n        list.add(\"row\", pulse.rendered\"<li>$i</li>\"?)?\n        lists.push(move list)\n    }\n    let panel = pulse.rendered\"\"\"\n        <ol>${lists[0]}</ol><ol>${lists[1]}</ol><ol>${lists[2]}</ol><ol>${lists[3]}</ol>\n        <ol>${lists[4]}</ol><ol>${lists[5]}</ol><ol>${lists[6]}</ol><ol>${lists[7]}</ol>\n        \"\"\"?\n    Sample { panel, lists }\n}\n\npub fn replay(mut b: std.perf.Bencher, count: u64, cap: u64) -> u64 {\n    let data = sample() ?? return 0\n    let total = 0u64\n    while b.step() {\n        let panel = data.panel.clone()\n        panel.setup_trial(cap)\n        for k in 0..count {\n            if !panel.track_rows(data.lists[k]) { return 0 }\n        }\n        let bound = panel.repeats()\n        if bound.len() != count || bound[count - 1].field != count - 1 { return 0 }\n        total = total.wrapping_add((bound.len() + bound[0].keys().len()).black_box())\n    }\n    total\n}\n",
+        "driver/main.blood": "namespace formrun\n\npub fn main() -> u8 fails { std.sys.IoError } {\n    for count in [1u64,2u64,3u64,4u64,8u64] {\n        for reserve in [0u64,1u64,2u64,4u64] {\n            let conf = std.perf.BenchConfig { samples: 3, warmup_batches: 1, fixed_batch_iters: .Some(256u64) }\n            let run = std.perf.Bencher.with_config(\"replay.bind.$count.$reserve\", conf)\n            let checksum = replay.replay(mut run, count, reserve)\n            if checksum == 0 { return 1 }\n            let report = run.finish()\n            report.checksum = checksum.black_box()\n            provide { std.sys.Host } {\n                std.sys.Stdio.write_out(\"${report.to_json()}\\n\")?\n            }\n        }\n    }\n    0\n}\n"
+      }
+    },
+    "candidate": {
+      "executable": "bind-updated",
+      "sha256": "caf783fca1a85eb82284ec09dcc3977dc061675c258636681fd11735fdf4ea11",
+      "raw": [
+        {
+          "name": "replay.bind.1.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 4557825,
+            "min_ns_per_iter": 1636.53125,
+            "median_ns_per_iter": 2040.3203125,
+            "mean_ns_per_iter": 5934.66796875,
+            "p95_ns_per_iter": 14127.15234375,
+            "max_ns_per_iter": 14127.15234375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 736.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1912832,
+          "peak_rss_bytes": 1916928,
+          "checksum": 2048,
+          "batch_ns": [
+            418952,
+            522322,
+            3616551
+          ]
+        },
+        {
+          "name": "replay.bind.1.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 2766699,
+            "min_ns_per_iter": 1616.359375,
+            "median_ns_per_iter": 1950.4375,
+            "mean_ns_per_iter": 3602.47265625,
+            "p95_ns_per_iter": 7240.62109375,
+            "max_ns_per_iter": 7240.62109375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 736.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1916928,
+          "peak_rss_bytes": 1916928,
+          "checksum": 2048,
+          "batch_ns": [
+            1853599,
+            499312,
+            413788
+          ]
+        },
+        {
+          "name": "replay.bind.1.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 1860900,
+            "min_ns_per_iter": 1869.3515625,
+            "median_ns_per_iter": 1959.9296875,
+            "mean_ns_per_iter": 2423.046875,
+            "p95_ns_per_iter": 3439.859375,
+            "max_ns_per_iter": 3439.859375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 928.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1916928,
+          "peak_rss_bytes": 1916928,
+          "checksum": 2048,
+          "batch_ns": [
+            880604,
+            478554,
+            501742
+          ]
+        },
+        {
+          "name": "replay.bind.1.3",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 1241882,
+            "min_ns_per_iter": 1311.5234375,
+            "median_ns_per_iter": 1626.40625,
+            "mean_ns_per_iter": 1617.0338541666667,
+            "p95_ns_per_iter": 1913.171875,
+            "max_ns_per_iter": 1913.171875,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 1056.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1916928,
+          "peak_rss_bytes": 1916928,
+          "checksum": 2048,
+          "batch_ns": [
+            489772,
+            416360,
+            335750
+          ]
+        },
+        {
+          "name": "replay.bind.1.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 1491233,
+            "min_ns_per_iter": 1623.234375,
+            "median_ns_per_iter": 2072.4609375,
+            "mean_ns_per_iter": 1941.7096354166667,
+            "p95_ns_per_iter": 2129.43359375,
+            "max_ns_per_iter": 2129.43359375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 1312.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1916928,
+          "peak_rss_bytes": 1916928,
+          "checksum": 2048,
+          "batch_ns": [
+            530550,
+            415548,
+            545135
+          ]
+        },
+        {
+          "name": "replay.bind.1.8",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 2714500,
+            "min_ns_per_iter": 1480.9453125,
+            "median_ns_per_iter": 3456.921875,
+            "mean_ns_per_iter": 3534.5052083333335,
+            "p95_ns_per_iter": 5665.6484375,
+            "max_ns_per_iter": 5665.6484375,
+            "allocs_per_iter": 9.0,
+            "heap_bytes_per_iter": 2080.0,
+            "buffer_copies_per_iter": 7.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 2048,
+          "batch_ns": [
+            1450406,
+            379122,
+            884972
+          ]
+        },
+        {
+          "name": "replay.bind.2.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 5815445,
+            "min_ns_per_iter": 2881.703125,
+            "median_ns_per_iter": 7065.37109375,
+            "mean_ns_per_iter": 7572.194010416667,
+            "p95_ns_per_iter": 12769.5078125,
+            "max_ns_per_iter": 12769.5078125,
+            "allocs_per_iter": 16.0,
+            "heap_bytes_per_iter": 1776.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            1808735,
+            737716,
+            3268994
+          ]
+        },
+        {
+          "name": "replay.bind.2.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 3511051,
+            "min_ns_per_iter": 1886.421875,
+            "median_ns_per_iter": 5412.5390625,
+            "mean_ns_per_iter": 4571.680989583333,
+            "p95_ns_per_iter": 6416.08203125,
+            "max_ns_per_iter": 6416.08203125,
+            "allocs_per_iter": 16.0,
+            "heap_bytes_per_iter": 1776.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            1642517,
+            1385610,
+            482924
+          ]
+        },
+        {
+          "name": "replay.bind.2.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 26908910,
+            "min_ns_per_iter": 5725.265625,
+            "median_ns_per_iter": 5836.66796875,
+            "mean_ns_per_iter": 35037.643229166664,
+            "p95_ns_per_iter": 93550.99609375,
+            "max_ns_per_iter": 93550.99609375,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1192.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            23949055,
+            1494187,
+            1465668
+          ]
+        },
+        {
+          "name": "replay.bind.2.3",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 5225833,
+            "min_ns_per_iter": 3069.99609375,
+            "median_ns_per_iter": 7980.3984375,
+            "mean_ns_per_iter": 6804.470052083333,
+            "p95_ns_per_iter": 9363.015625,
+            "max_ns_per_iter": 9363.015625,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1320.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            2396932,
+            785919,
+            2042982
+          ]
+        },
+        {
+          "name": "replay.bind.2.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 2101504,
+            "min_ns_per_iter": 2521.08203125,
+            "median_ns_per_iter": 2735.52734375,
+            "mean_ns_per_iter": 2736.3333333333335,
+            "p95_ns_per_iter": 2952.390625,
+            "max_ns_per_iter": 2952.390625,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 1576.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            755812,
+            700295,
+            645397
+          ]
+        },
+        {
+          "name": "replay.bind.2.8",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 15307998,
+            "min_ns_per_iter": 2343.875,
+            "median_ns_per_iter": 2499.2265625,
+            "mean_ns_per_iter": 19932.2890625,
+            "p95_ns_per_iter": 54953.765625,
+            "max_ns_per_iter": 54953.765625,
+            "allocs_per_iter": 15.0,
+            "heap_bytes_per_iter": 2344.0,
+            "buffer_copies_per_iter": 13.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 3072,
+          "batch_ns": [
+            14068164,
+            639802,
+            600032
+          ]
+        },
+        {
+          "name": "replay.bind.3.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 9205408,
+            "min_ns_per_iter": 3742.80859375,
+            "median_ns_per_iter": 14878.4296875,
+            "mean_ns_per_iter": 11986.208333333334,
+            "p95_ns_per_iter": 17337.38671875,
+            "max_ns_per_iter": 17337.38671875,
+            "allocs_per_iter": 22.0,
+            "heap_bytes_per_iter": 2040.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            3808878,
+            958159,
+            4438371
+          ]
+        },
+        {
+          "name": "replay.bind.3.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 6845369,
+            "min_ns_per_iter": 3935.06640625,
+            "median_ns_per_iter": 7209.8671875,
+            "mean_ns_per_iter": 8913.240885416666,
+            "p95_ns_per_iter": 15594.7890625,
+            "max_ns_per_iter": 15594.7890625,
+            "allocs_per_iter": 22.0,
+            "heap_bytes_per_iter": 2040.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            1007377,
+            3992266,
+            1845726
+          ]
+        },
+        {
+          "name": "replay.bind.3.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 22227320,
+            "min_ns_per_iter": 3661.30859375,
+            "median_ns_per_iter": 9928.54296875,
+            "mean_ns_per_iter": 28941.822916666668,
+            "p95_ns_per_iter": 73235.6171875,
+            "max_ns_per_iter": 73235.6171875,
+            "allocs_per_iter": 22.0,
+            "heap_bytes_per_iter": 2232.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            2541707,
+            18748318,
+            937295
+          ]
+        },
+        {
+          "name": "replay.bind.3.3",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 5552865,
+            "min_ns_per_iter": 3399.2890625,
+            "median_ns_per_iter": 3410.63671875,
+            "mean_ns_per_iter": 7230.29296875,
+            "p95_ns_per_iter": 14880.953125,
+            "max_ns_per_iter": 14880.953125,
+            "allocs_per_iter": 21.0,
+            "heap_bytes_per_iter": 1584.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            3809524,
+            873123,
+            870218
+          ]
+        },
+        {
+          "name": "replay.bind.3.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 6637482,
+            "min_ns_per_iter": 3268.7109375,
+            "median_ns_per_iter": 3286.55078125,
+            "mean_ns_per_iter": 8642.5546875,
+            "p95_ns_per_iter": 19372.40234375,
+            "max_ns_per_iter": 19372.40234375,
+            "allocs_per_iter": 21.0,
+            "heap_bytes_per_iter": 1840.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            841357,
+            836790,
+            4959335
+          ]
+        },
+        {
+          "name": "replay.bind.3.8",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 13218849,
+            "min_ns_per_iter": 4799.16796875,
+            "median_ns_per_iter": 8806.19140625,
+            "mean_ns_per_iter": 17212.04296875,
+            "p95_ns_per_iter": 38030.76953125,
+            "max_ns_per_iter": 38030.76953125,
+            "allocs_per_iter": 21.0,
+            "heap_bytes_per_iter": 2608.0,
+            "buffer_copies_per_iter": 19.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 4096,
+          "batch_ns": [
+            9735877,
+            1228587,
+            2254385
+          ]
+        },
+        {
+          "name": "replay.bind.4.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 9276165,
+            "min_ns_per_iter": 9937.88671875,
+            "median_ns_per_iter": 10117.6953125,
+            "mean_ns_per_iter": 12078.33984375,
+            "p95_ns_per_iter": 16179.4375,
+            "max_ns_per_iter": 16179.4375,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2304.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            2590130,
+            2544099,
+            4141936
+          ]
+        },
+        {
+          "name": "replay.bind.4.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 14070772,
+            "min_ns_per_iter": 14956.16796875,
+            "median_ns_per_iter": 19348.44140625,
+            "mean_ns_per_iter": 18321.317708333332,
+            "p95_ns_per_iter": 20659.34375,
+            "max_ns_per_iter": 20659.34375,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2304.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            3828779,
+            4953201,
+            5288792
+          ]
+        },
+        {
+          "name": "replay.bind.4.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 35390310,
+            "min_ns_per_iter": 10652.91796875,
+            "median_ns_per_iter": 13690.078125,
+            "mean_ns_per_iter": 46081.1328125,
+            "p95_ns_per_iter": 113900.40234375,
+            "max_ns_per_iter": 113900.40234375,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2496.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            3504660,
+            2727147,
+            29158503
+          ]
+        },
+        {
+          "name": "replay.bind.4.3",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 93644210,
+            "min_ns_per_iter": 12123.4375,
+            "median_ns_per_iter": 128624.5,
+            "mean_ns_per_iter": 121932.56510416667,
+            "p95_ns_per_iter": 225049.7578125,
+            "max_ns_per_iter": 225049.7578125,
+            "allocs_per_iter": 28.0,
+            "heap_bytes_per_iter": 2624.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            57612738,
+            3103600,
+            32927872
+          ]
+        },
+        {
+          "name": "replay.bind.4.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 15686777,
+            "min_ns_per_iter": 4458.3828125,
+            "median_ns_per_iter": 4759.79296875,
+            "mean_ns_per_iter": 20425.490885416668,
+            "p95_ns_per_iter": 52058.296875,
+            "max_ns_per_iter": 52058.296875,
+            "allocs_per_iter": 27.0,
+            "heap_bytes_per_iter": 2104.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            13326924,
+            1218507,
+            1141346
+          ]
+        },
+        {
+          "name": "replay.bind.4.8",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 8450104,
+            "min_ns_per_iter": 10080.82421875,
+            "median_ns_per_iter": 10157.3359375,
+            "mean_ns_per_iter": 11002.739583333334,
+            "p95_ns_per_iter": 12770.05859375,
+            "max_ns_per_iter": 12770.05859375,
+            "allocs_per_iter": 27.0,
+            "heap_bytes_per_iter": 2872.0,
+            "buffer_copies_per_iter": 25.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 5120,
+          "batch_ns": [
+            3269135,
+            2580691,
+            2600278
+          ]
+        },
+        {
+          "name": "replay.bind.8.0",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 23211910,
+            "min_ns_per_iter": 22139.62890625,
+            "median_ns_per_iter": 33867.4765625,
+            "mean_ns_per_iter": 30223.841145833332,
+            "p95_ns_per_iter": 34664.41796875,
+            "max_ns_per_iter": 34664.41796875,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 4904.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            8670074,
+            8874091,
+            5667745
+          ]
+        },
+        {
+          "name": "replay.bind.8.1",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 24460937,
+            "min_ns_per_iter": 24574.12109375,
+            "median_ns_per_iter": 27063.43359375,
+            "mean_ns_per_iter": 31850.178385416668,
+            "p95_ns_per_iter": 43912.98046875,
+            "max_ns_per_iter": 43912.98046875,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 4904.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            6928239,
+            6290975,
+            11241723
+          ]
+        },
+        {
+          "name": "replay.bind.8.2",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 56985705,
+            "min_ns_per_iter": 44788.73828125,
+            "median_ns_per_iter": 64529.35546875,
+            "mean_ns_per_iter": 74200.13671875,
+            "p95_ns_per_iter": 113282.31640625,
+            "max_ns_per_iter": 113282.31640625,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 5096.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            29000273,
+            11465917,
+            16519515
+          ]
+        },
+        {
+          "name": "replay.bind.8.3",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 40096276,
+            "min_ns_per_iter": 24451.9453125,
+            "median_ns_per_iter": 30400.52734375,
+            "mean_ns_per_iter": 52208.692708333336,
+            "p95_ns_per_iter": 101773.60546875,
+            "max_ns_per_iter": 101773.60546875,
+            "allocs_per_iter": 53.0,
+            "heap_bytes_per_iter": 5224.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            26054043,
+            6259698,
+            7782535
+          ]
+        },
+        {
+          "name": "replay.bind.8.4",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 28519089,
+            "min_ns_per_iter": 16458.0,
+            "median_ns_per_iter": 22239.69140625,
+            "mean_ns_per_iter": 37134.23046875,
+            "p95_ns_per_iter": 72705.0,
+            "max_ns_per_iter": 72705.0,
+            "allocs_per_iter": 52.0,
+            "heap_bytes_per_iter": 4704.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            18612480,
+            4213248,
+            5693361
+          ]
+        },
+        {
+          "name": "replay.bind.8.8",
+          "stats": {
+            "samples": 3,
+            "iters_per_sample": 256,
+            "total_iters": 768,
+            "total_ns": 26976043,
+            "min_ns_per_iter": 28148.4140625,
+            "median_ns_per_iter": 31870.93359375,
+            "mean_ns_per_iter": 35125.055989583336,
+            "p95_ns_per_iter": 45355.8203125,
+            "max_ns_per_iter": 45355.8203125,
+            "allocs_per_iter": 51.0,
+            "heap_bytes_per_iter": 3928.0,
+            "buffer_copies_per_iter": 49.0
+          },
+          "bytes_per_iter": null,
+          "mb_per_sec": null,
+          "hw": null,
+          "rss_bytes": 1921024,
+          "peak_rss_bytes": 1921024,
+          "checksum": 9216,
+          "batch_ns": [
+            7205994,
+            8158959,
+            11611090
+          ]
+        }
+      ],
+      "sources": {
+        "pkg/pulse/probe.blood": "namespace pulse\n\npub fn Rendered.setup_trial(mut panel: Rendered, cap: u64) {\n    if cap > 0 { panel.reserve_lists(cap) }\n}\n",
+        "bench/replay/toolbar.blood": "namespace replay\n\npriv struct Sample {\n    panel: pulse.Rendered\n    lists: Vec<pulse.KeyedRows>\n}\n\npriv fn sample() -> Sample fails { pulse.Error, html.Error } {\n    let lists = Vec.with_capacity<pulse.KeyedRows>(8)\n    for i in 0..8 {\n        let list = pulse.KeyedRows.new(1)\n        list.add(\"row\", pulse.rendered\"<li>$i</li>\"?)?\n        lists.push(move list)\n    }\n    let panel = pulse.rendered\"\"\"\n        <ol>${lists[0]}</ol><ol>${lists[1]}</ol><ol>${lists[2]}</ol><ol>${lists[3]}</ol>\n        <ol>${lists[4]}</ol><ol>${lists[5]}</ol><ol>${lists[6]}</ol><ol>${lists[7]}</ol>\n        \"\"\"?\n    Sample { panel, lists }\n}\n\npub fn replay(mut b: std.perf.Bencher, count: u64, cap: u64) -> u64 {\n    let data = sample() ?? return 0\n    let total = 0u64\n    while b.step() {\n        let panel = data.panel.clone()\n        panel.setup_trial(cap)\n        for k in 0..count {\n            if !panel.track_rows(data.lists[k]) { return 0 }\n        }\n        let bound = panel.repeats()\n        if bound.len() != count || bound[count - 1].field != count - 1 { return 0 }\n        total = total.wrapping_add((bound.len() + bound[0].keys().len()).black_box())\n    }\n    total\n}\n",
+        "driver/main.blood": "namespace formrun\n\npub fn main() -> u8 fails { std.sys.IoError } {\n    for count in [1u64,2u64,3u64,4u64,8u64] {\n        for reserve in [0u64,1u64,2u64,3u64,4u64,8u64] {\n            let conf = std.perf.BenchConfig { samples: 3, warmup_batches: 1, fixed_batch_iters: .Some(256u64) }\n            let run = std.perf.Bencher.with_config(\"replay.bind.$count.$reserve\", conf)\n            let checksum = replay.replay(mut run, count, reserve)\n            if checksum == 0 { return 1 }\n            let report = run.finish()\n            report.checksum = checksum.black_box()\n            provide { std.sys.Host } {\n                std.sys.Stdio.write_out(\"${report.to_json()}\\n\")?\n            }\n        }\n    }\n    0\n}\n"
+      }
+    }
+  },
+  "borrow": {
+    "command": "blood build formrun.main --release --frozen --all-errors",
+    "change": "Only matching_field from the candidate",
+    "keyed_rows_sha256": "5acf30f4c1e09d4b3a21f42b302fde427163efb87a7321a9623298a4f00876b9",
+    "executable": "toolbar-borrow",
+    "sha256": "587677017bf09759bea1162e2b41c6bda1c201139a23e4bc8707538cb64178d5",
+    "raw": [
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          476664579,
+          232219101,
+          172463928,
+          134220062,
+          248652874,
+          133635002,
+          121703831,
+          141996102,
+          162628411
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          153657656,
+          135938448,
+          152237471,
+          132904501,
+          150078624,
+          116907725,
+          133254410,
+          151841659,
+          309191799
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          298496971,
+          300332356,
+          256552510,
+          157478746,
+          144918580,
+          161553514,
+          223724376,
+          257835774,
+          230033089
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          123892775,
+          139478417,
+          121838202,
+          201630325,
+          209891094,
+          215330367,
+          229683418,
+          265502559,
+          184151478
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          146847551,
+          140242594,
+          169313275,
+          270687557,
+          311688048,
+          160268731,
+          256187652,
+          187343968,
+          170508883
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          178222088,
+          165691150,
+          131332815,
+          265792220,
+          293880502,
+          159527617,
+          102537735,
+          75685275,
+          81265094
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          42950217,
+          66444284,
+          61632847,
+          78757606,
+          63333212,
+          52610477,
+          44989926,
+          66461875,
+          40871990
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          36521852,
+          37614598,
+          39537834,
+          36399457,
+          33279678,
+          40927478,
+          36383741,
+          40617291,
+          43662915
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          41471659,
+          36247553,
+          38253579,
+          39274665,
+          42059113,
+          37204591,
+          41132869,
+          41332352,
+          42335635
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          97299487,
+          115850280,
+          64155393,
+          72989893,
+          68087997,
+          101004018,
+          99308419,
+          83682230,
+          84395460
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          128560409,
+          71274476,
+          77791280,
+          37669656,
+          32937924,
+          37661453,
+          40067483,
+          40338508,
+          38820106
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          37725358,
+          38655395,
+          38380696,
+          41635273,
+          44098288,
+          36730340,
+          35760342,
+          41376644,
+          32155774
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          42798766,
+          38422211,
+          37555724,
+          39746252,
+          38307326,
+          40852046,
+          40248630,
+          36391907,
+          41396758
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          37904844,
+          47423842,
+          40964151,
+          40015933,
+          42317766,
+          39350534,
+          45138310,
+          36570261,
+          37049292
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          38500131,
+          39115108,
+          38869904,
+          38531952,
+          37954380,
+          65178929,
+          69915836,
+          75998372,
+          81446092
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          68838406,
+          182900977,
+          102956907,
+          129624361,
+          122316157,
+          122972245,
+          76685063,
+          108831043,
+          85808827
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          36706014,
+          38250149,
+          36292300,
+          35716897,
+          51021903,
+          46808629,
+          37786394,
+          39537627,
+          41893438
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          39733005,
+          40610375,
+          49665157,
+          80119126,
+          70435482,
+          101101926,
+          85727327,
+          91387513,
+          106147644
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          77030188,
+          79022835,
+          73330013,
+          77029217,
+          158248871,
+          207443888,
+          147611763,
+          145726776,
+          154801082
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          72366006,
+          72302643,
+          76777663,
+          75219596,
+          75944160,
+          68272792,
+          73795644,
+          71001342,
+          88590401
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          53141011,
+          59322417,
+          62181778,
+          62373003,
+          95891847,
+          101099961,
+          109901951,
+          70143529,
+          78851680
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          69949783,
+          68352799,
+          159611920,
+          138651106,
+          168039715,
+          163879673,
+          287878043,
+          369961601,
+          235109493
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          71473390,
+          60387609,
+          61003196,
+          65456668,
+          63194764,
+          76040927,
+          66096185,
+          61426138,
+          62332467
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          58451195,
+          59492617,
+          56809949,
+          59529867,
+          62642735,
+          65823712,
+          53474957,
+          56037719,
+          63363304
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          64765794,
+          75528927,
+          94385086,
+          129305327,
+          255781911,
+          317024751,
+          316066196,
+          121654527,
+          86123676
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          88975472,
+          71825586,
+          91647342,
+          84398439,
+          100822574,
+          92733704,
+          89239795,
+          76496472,
+          69329173
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          58412005,
+          74030284,
+          81094764,
+          76335556,
+          81841785,
+          87830548,
+          179238411,
+          129015595,
+          196444170
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          478596775,
+          196138035,
+          139780659,
+          91672159,
+          68177064,
+          70779990,
+          69469085,
+          72213396,
+          73664015
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          75881163,
+          74489302,
+          70115629,
+          76328902,
+          74651543,
+          74744129,
+          72366099,
+          81205576,
+          70529017
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          76508112,
+          62018996,
+          64344604,
+          67360892,
+          106664566,
+          132246139,
+          123789149,
+          175212402,
+          255303161
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          125005179,
+          72459487,
+          38412274,
+          44903584,
+          38039441,
+          39074287,
+          38195384,
+          33540593,
+          50774051
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          32401046,
+          37925755,
+          38214274,
+          42068713,
+          38415533,
+          36566656,
+          39355754,
+          37331100,
+          42106326
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          44014490,
+          66325227,
+          100331264,
+          88628053,
+          87819543,
+          77950267,
+          70976857,
+          68399161,
+          72396427
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          75201567,
+          65331042,
+          172344735,
+          139047675,
+          125792567,
+          136271357,
+          160769397,
+          150442635,
+          325054310
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          52599855,
+          46496618,
+          43277690,
+          46356261,
+          47366548,
+          44588605,
+          54248412,
+          51369339,
+          52615186
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          45475547,
+          46986042,
+          52159455,
+          45364300,
+          58125419,
+          48602836,
+          46160071,
+          39657619,
+          42692121
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          51125395,
+          47958138,
+          41564769,
+          46903682,
+          47277488,
+          74872722,
+          41430987,
+          41444183,
+          44124141
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          91464241,
+          98608218,
+          98146697,
+          85588585,
+          82397146,
+          100963556,
+          90641463,
+          120750459,
+          76581762
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          92563005,
+          81020201,
+          101479229,
+          69567963,
+          40979286,
+          42511273,
+          42806478,
+          37339753,
+          40447230
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          41466922,
+          47531648,
+          40544408,
+          58394408,
+          48575312,
+          47646267,
+          42919272,
+          44817115,
+          41738560
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          42071098,
+          38393672,
+          45218827,
+          51978556,
+          39719141,
+          43151654,
+          41000849,
+          45082525,
+          43218090
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          61900890,
+          85844632,
+          132869285,
+          107264319,
+          122411632,
+          140714254,
+          101209085,
+          94874277,
+          95418928
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          111088961,
+          183878362,
+          194215451,
+          178376885,
+          210711523,
+          183872435,
+          295245777,
+          233553378,
+          210838713
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          319407911,
+          247190727,
+          334336186,
+          300177438,
+          327003840,
+          361644621,
+          203774641,
+          322359761,
+          187088205
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          335674785,
+          439068547,
+          259783844,
+          125278687,
+          112193349,
+          103980870,
+          101282306,
+          107170367,
+          95762756
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          343545222,
+          153919155,
+          193549214,
+          216745914,
+          268686531,
+          266351301,
+          154292117,
+          344560658,
+          155680607
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          81661111,
+          94220767,
+          114245415,
+          91610565,
+          101133100,
+          73486316,
+          93968393,
+          89101027,
+          101455541
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          125561847,
+          102969527,
+          247538490,
+          123378212,
+          152007595,
+          126014553,
+          138142019,
+          129047676,
+          164721503
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          126295288,
+          154626989,
+          134987142,
+          124758259,
+          125977757,
+          237111244,
+          195467795,
+          153030275,
+          156523738
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          64115771,
+          66251335,
+          60912103,
+          67178838,
+          128623667,
+          98031094,
+          83638791,
+          96182131,
+          96216855
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          298501902,
+          219826099,
+          244721716,
+          209942601,
+          195577099,
+          155104899,
+          146193606,
+          143191255,
+          159418095
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          216693567,
+          332700250,
+          213732457,
+          365680950,
+          271408439,
+          231441980,
+          247083083,
+          304467885,
+          182756651
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          198795172,
+          317106484,
+          212481568,
+          224928118,
+          427140515,
+          155092395,
+          111914739,
+          93193369,
+          106612888
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          81083045,
+          67447556,
+          94465871,
+          104385516,
+          104413392,
+          105302822,
+          93165191,
+          101946276,
+          91405937
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          39108998,
+          37774247,
+          35637996,
+          38316359,
+          38130310,
+          37376748,
+          47046407,
+          34585274,
+          42265114
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          90799569,
+          66085223,
+          77981416,
+          97564123,
+          84767784,
+          36807930,
+          44724076,
+          79070601,
+          69194896
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          54981779,
+          47143385,
+          44207797,
+          73064805,
+          65457089,
+          58995847,
+          57455434,
+          63898401,
+          77965746
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          101066739,
+          101017441,
+          117542312,
+          49256487,
+          53668904,
+          42659839,
+          67341744,
+          104493603,
+          146150984
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          106485318,
+          102728924,
+          91927341,
+          55429204,
+          90814984,
+          64632675,
+          67925108,
+          144129035,
+          151735391
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          81219239,
+          83643494,
+          93832309,
+          85278936,
+          115550202,
+          58865097,
+          42252744,
+          75709768,
+          62333611
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          63835472,
+          65517885,
+          57074618,
+          65771056,
+          59625831,
+          60543460,
+          56902376,
+          53027545,
+          55642269
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          85833177,
+          115959041,
+          90465107,
+          132187315,
+          55625942,
+          47797678,
+          52530727,
+          70685776,
+          79972560
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          539466966,
+          244618259,
+          111851952,
+          94960509,
+          102448427,
+          97968267,
+          105863228,
+          93752703,
+          95054275
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          60582046,
+          55756691,
+          76472033,
+          52032264,
+          47827921,
+          42487079,
+          43950243,
+          42030669,
+          43302942
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          44938643,
+          44550141,
+          44943338,
+          45227303,
+          42436904,
+          44875250,
+          48408136,
+          48587721,
+          43661718
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 5496.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          46166711,
+          45533387,
+          46809817,
+          50285775,
+          49363060,
+          41609686,
+          69076903,
+          48661479,
+          41708230
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          104000946,
+          108216458,
+          95782955,
+          81009206,
+          99969741,
+          98118829,
+          66707711,
+          150200835,
+          101109118
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          79904167,
+          112954034,
+          110793599,
+          114149576,
+          99471598,
+          103507097,
+          156261692,
+          204196058,
+          197058023
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          103961414,
+          132918010,
+          417123177,
+          141033160,
+          123375227,
+          96791748,
+          84395642,
+          82836199,
+          104372961
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          84069598,
+          110339752,
+          105006406,
+          111166201,
+          76159855,
+          93457349,
+          69234655,
+          73655500,
+          78016166
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          672875871,
+          207580104,
+          253079276,
+          218183620,
+          141475913,
+          131308186,
+          111203830,
+          139293683,
+          131016697
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 9400.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          101528041,
+          99641977,
+          92877155,
+          100260518,
+          158535660,
+          128023387,
+          107471679,
+          97779281,
+          90561138
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      }
+    ]
+  },
+  "render": {
+    "command": "blood build formrun.main --release --frozen --all-errors",
+    "baseline": "nest-reports.json runs[1]",
+    "executable": "toolbar-reserve",
+    "sha256": "a621266e6fa00ca4caa127e71c19a939cae62f13565826a7a1466d74bba48b84",
+    "raw": [
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          119041404,
+          148401082,
+          123996867,
+          135571141,
+          149625879,
+          122538625,
+          125577473,
+          146152564,
+          125178632
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          184374194,
+          141416237,
+          163142286,
+          168433181,
+          124071516,
+          149012971,
+          151641907,
+          139769011,
+          163674022
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          171764181,
+          211370996,
+          462426281,
+          149323856,
+          168865811,
+          334663971,
+          421427762,
+          359514574,
+          328611019
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          172544780,
+          342811542,
+          154766520,
+          185066063,
+          271173463,
+          141745550,
+          175730163,
+          863934230,
+          250304116
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          140742036,
+          168531019,
+          202332268,
+          325508161,
+          282680445,
+          214559412,
+          187034109,
+          163808149,
+          133547887
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          142311836,
+          172791519,
+          171668554,
+          150111423,
+          412609641,
+          255847966,
+          425185612,
+          253390787,
+          154172862
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          75507486,
+          83763870,
+          84026566,
+          83023709,
+          95784845,
+          79759989,
+          63886148,
+          81717929,
+          156944019
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          74635083,
+          88246697,
+          66918044,
+          80035593,
+          79583885,
+          82494006,
+          87530218,
+          59973410,
+          81515606
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          66041737,
+          133990654,
+          110419365,
+          253414599,
+          81942448,
+          80388763,
+          84426945,
+          64927731,
+          143362513
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          82065159,
+          78821117,
+          80941436,
+          64822463,
+          92529379,
+          85650247,
+          83436147,
+          89127316,
+          105665038
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          79628012,
+          80767998,
+          80238526,
+          59970326,
+          87131596,
+          81991500,
+          116241903,
+          93945892,
+          84833891
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          79805400,
+          87541393,
+          82908151,
+          63981712,
+          75527427,
+          77141182,
+          79723986,
+          64983685,
+          109634423
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          104700688,
+          92921518,
+          83416068,
+          61067370,
+          97593070,
+          75311391,
+          89587581,
+          84847953,
+          69349797
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          65077490,
+          70362419,
+          87997457,
+          81668569,
+          73689079,
+          94623848,
+          101903800,
+          89149774,
+          63511644
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          92501100,
+          102843101,
+          86214675,
+          78658118,
+          88692201,
+          85941104,
+          63473911,
+          86110410,
+          91164991
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          64519463,
+          95051024,
+          80832825,
+          82315253,
+          82844643,
+          87396890,
+          70158475,
+          79983614,
+          80255656
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          72970815,
+          92452164,
+          101670692,
+          90723272,
+          108597601,
+          102039071,
+          77410389,
+          55822691,
+          68731800
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          97854897,
+          96465478,
+          79635381,
+          83273394,
+          138671216,
+          142273477,
+          67290514,
+          90781207,
+          84756716
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          166713669,
+          179180031,
+          236241515,
+          186325283,
+          144734039,
+          164474435,
+          226710963,
+          240645051,
+          140736966
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          138268308,
+          128866312,
+          149786853,
+          133247892,
+          149945956,
+          139418447,
+          129950657,
+          149612834,
+          138915419
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          121219811,
+          133118696,
+          148305689,
+          125278270,
+          179150422,
+          126998080,
+          155143836,
+          123161934,
+          127646586
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          143920457,
+          176917645,
+          182009902,
+          192011574,
+          159808258,
+          177198441,
+          170919918,
+          193539894,
+          280595299
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          176736030,
+          175147397,
+          154766340,
+          240291770,
+          209226857,
+          148566930,
+          153758607,
+          151648840,
+          153228228
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          295210553,
+          557577097,
+          138980574,
+          122402714,
+          153684199,
+          146293371,
+          152252606,
+          130169448,
+          150363060
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          219059897,
+          246161725,
+          412330239,
+          339786722,
+          196844060,
+          171821944,
+          175231378,
+          141199251,
+          155996053
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          173434267,
+          194810462,
+          327632390,
+          274262523,
+          168873971,
+          152203643,
+          130874923,
+          157691999,
+          159366528
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          190108355,
+          174475133,
+          159069011,
+          149669930,
+          154107551,
+          146765212,
+          125613130,
+          162563223,
+          169161272
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          161488444,
+          134609715,
+          157462987,
+          142196268,
+          163328174,
+          145939828,
+          166484184,
+          174240780,
+          137371800
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          193403546,
+          171719114,
+          150877937,
+          179267150,
+          210542285,
+          193165641,
+          167933875,
+          142898075,
+          205992935
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          129919418,
+          151886912,
+          151488982,
+          142989295,
+          138482050,
+          142240550,
+          239714879,
+          154482448,
+          125922747
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          91576043,
+          138934561,
+          150116464,
+          71456554,
+          89682563,
+          94429820,
+          91092715,
+          88711889,
+          124430228
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          113653368,
+          104686813,
+          100355399,
+          77817293,
+          213162691,
+          75256374,
+          105190800,
+          74276913,
+          77580159
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          60954261,
+          68032263,
+          83378518,
+          68954178,
+          64159737,
+          67903238,
+          58615495,
+          69818734,
+          63733765
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          66540979,
+          69012742,
+          65966474,
+          82708856,
+          63151834,
+          56197814,
+          59781058,
+          62716234,
+          70925068
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          62826337,
+          186430674,
+          74300285,
+          97121090,
+          57813899,
+          67224242,
+          65476661,
+          64627266,
+          68920186
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          157238238,
+          71103849,
+          70540023,
+          141492821,
+          95943036,
+          94582885,
+          57797826,
+          86813789,
+          103089949
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          89437493,
+          86215165,
+          119116986,
+          84550783,
+          97476372,
+          88409815,
+          55058231,
+          83601244,
+          81421646
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          95616440,
+          98575649,
+          76612751,
+          60628731,
+          90232338,
+          93522647,
+          80526084,
+          68486545,
+          92703629
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          73890407,
+          57255399,
+          89249841,
+          75078027,
+          80258320,
+          63172906,
+          75147927,
+          79218237,
+          79527592
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          87178020,
+          57084454,
+          81277664,
+          80661875,
+          79200429,
+          59447250,
+          78847725,
+          84963786,
+          74943033
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          229727261,
+          95173209,
+          89076761,
+          81846773,
+          68668932,
+          86014899,
+          60259611,
+          77864708,
+          85163564
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          114011003,
+          236093486,
+          106509599,
+          77040241,
+          61196539,
+          80201467,
+          87205713,
+          81062966,
+          63988358
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          159193934,
+          143423500,
+          161141913,
+          160597106,
+          139651427,
+          162415194,
+          135573069,
+          165193006,
+          147479154
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          151310880,
+          128714593,
+          159361490,
+          117346391,
+          126045069,
+          159439485,
+          123654912,
+          138778262,
+          140812207
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          190927860,
+          154032102,
+          171616276,
+          176329313,
+          203428836,
+          194680228,
+          187738485,
+          203315785,
+          268474097
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          135454087,
+          155492792,
+          154557357,
+          151819698,
+          143288728,
+          163458686,
+          176633993,
+          157705890,
+          159298883
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          161915406,
+          135288728,
+          154426533,
+          124003115,
+          209945035,
+          320768713,
+          145651415,
+          122676284,
+          114275499
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          177348181,
+          317044093,
+          202193916,
+          187085515,
+          187857507,
+          220137413,
+          146782079,
+          201925841,
+          159118998
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          233302133,
+          207091819,
+          186510163,
+          180585163,
+          177427737,
+          149209768,
+          159558500,
+          151207652,
+          170039170
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          111535888,
+          129333524,
+          143531182,
+          133185984,
+          137275071,
+          145601826,
+          149966705,
+          186913538,
+          152651580
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          129376707,
+          138383640,
+          231110241,
+          133900419,
+          195229045,
+          175019138,
+          149087096,
+          204273370,
+          178719848
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          194785295,
+          456608668,
+          162066488,
+          162328393,
+          165915544,
+          193662897,
+          169987861,
+          169658813,
+          177475130
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          134883738,
+          160936240,
+          119471849,
+          146284315,
+          118136062,
+          183024153,
+          147468303,
+          156648185,
+          168570244
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          128365424,
+          163247452,
+          148280323,
+          157823139,
+          141127349,
+          152700917,
+          194167566,
+          134643732,
+          166553417
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          91416138,
+          81214387,
+          65442303,
+          73978179,
+          89268629,
+          75522079,
+          63512033,
+          83517933,
+          88653729
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          62458747,
+          75913522,
+          80238853,
+          82500781,
+          58978696,
+          77911831,
+          75453415,
+          63543134,
+          73687026
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          59812864,
+          83191083,
+          74566687,
+          66546695,
+          68164259,
+          82244138,
+          87121996,
+          82192700,
+          58681521
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          90430174,
+          66755484,
+          90359432,
+          78307792,
+          84378916,
+          84224887,
+          64493689,
+          82623575,
+          74445614
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          76442185,
+          78225776,
+          102237788,
+          88783726,
+          130880424,
+          82410670,
+          90596724,
+          117693306,
+          185923148
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          84203131,
+          86578237,
+          94547916,
+          149265828,
+          61369344,
+          85830665,
+          95108448,
+          74257323,
+          85136864
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.single",
+        "batch_ns": [
+          87362947,
+          65257681,
+          81902624,
+          76144851,
+          78723251,
+          67965514,
+          79505187,
+          81335389,
+          82786583
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.single",
+        "batch_ns": [
+          78102937,
+          78382450,
+          63604103,
+          80221517,
+          79555353,
+          84067224,
+          75365469,
+          75023954,
+          89916170
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.single",
+        "batch_ns": [
+          89536608,
+          138722139,
+          86892824,
+          84498524,
+          96428728,
+          104721467,
+          86645896,
+          69530991,
+          79055339
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.folded",
+        "batch_ns": [
+          87808800,
+          81571160,
+          78284239,
+          60797114,
+          86884773,
+          81062720,
+          77037860,
+          89441955,
+          61505633
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.folded",
+        "batch_ns": [
+          80767043,
+          70120049,
+          83408643,
+          84224269,
+          96003209,
+          90998822,
+          83073276,
+          91914191,
+          105160111
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 20.0,
+        "heap_bytes_per_iter": 4920.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.folded",
+        "batch_ns": [
+          128625568,
+          366419689,
+          370078762,
+          114969594,
+          100966241,
+          149572161,
+          377622736,
+          118841080,
+          66848573
+        ],
+        "checksum": 16293888,
+        "allocs_per_iter": 19.0,
+        "heap_bytes_per_iter": 4720.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.large",
+        "batch_ns": [
+          142517088,
+          129493286,
+          143691554,
+          146751785,
+          141029087,
+          132251090,
+          141602710,
+          172458777,
+          140223332
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.large",
+        "batch_ns": [
+          140710062,
+          155032001,
+          152614677,
+          178921258,
+          167935770,
+          135010595,
+          157254130,
+          162688192,
+          154615180
+        ],
+        "checksum": 33398784,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.large",
+        "batch_ns": [
+          156020385,
+          155589779,
+          175833586,
+          177227118,
+          148758755,
+          166600248,
+          168229202,
+          139335833,
+          153230464
+        ],
+        "checksum": 33472512,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.whole.pair",
+        "batch_ns": [
+          116640814,
+          219787021,
+          337437152,
+          192202175,
+          162962669,
+          143236987,
+          152406496,
+          126554663,
+          155528987
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 21.0,
+        "heap_bytes_per_iter": 7808.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.keyed.pair",
+        "batch_ns": [
+          171223892,
+          183787764,
+          153758884,
+          187698250,
+          159058680,
+          170707966,
+          171218451,
+          154196099,
+          172883962
+        ],
+        "checksum": 33374208,
+        "allocs_per_iter": 35.0,
+        "heap_bytes_per_iter": 8824.0,
+        "buffer_copies_per_iter": 0.0
+      },
+      {
+        "name": "replay.toolbar.nested.pair",
+        "batch_ns": [
+          153741778,
+          168025552,
+          158479622,
+          152720919,
+          342010283,
+          202312756,
+          148020092,
+          162301882,
+          202953093
+        ],
+        "checksum": 33447936,
+        "allocs_per_iter": 23.0,
+        "heap_bytes_per_iter": 8464.0,
+        "buffer_copies_per_iter": 0.0
+      }
+    ]
+  },
+  "commit": "24845eedeae8d59d5b1b85ea3f31c7614757ffbd",
+  "commit_note": "The commit identifier names the local measurement revision. The replacement git_blob values identify the same files in the integrated repository."
+}

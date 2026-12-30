@@ -1,0 +1,89 @@
+{
+  "binary": "work-call",
+  "cases": [
+    {
+      "compact": false,
+      "waiting": 48,
+      "numbers": 12000,
+      "frame_bytes": 24077,
+      "input_limit": 0,
+      "accounted_bytes": 0,
+      "baseline": {
+        "VmHWM": 3391488,
+        "VmRSS": 3391488
+      },
+      "occupied": {
+        "VmHWM": 38903808,
+        "VmRSS": 38903808
+      },
+      "drained": {
+        "VmHWM": 38789120,
+        "VmRSS": 5918720
+      },
+      "rss_increase_bytes": 35512320
+    },
+    {
+      "compact": true,
+      "waiting": 48,
+      "numbers": 12000,
+      "frame_bytes": 24077,
+      "input_limit": 3211264,
+      "accounted_bytes": 1155375,
+      "baseline": {
+        "VmHWM": 3407872,
+        "VmRSS": 3407872
+      },
+      "occupied": {
+        "VmHWM": 6848512,
+        "VmRSS": 6848512
+      },
+      "drained": {
+        "VmHWM": 6852608,
+        "VmRSS": 6852608
+      },
+      "rss_increase_bytes": 3440640
+    },
+    {
+      "compact": true,
+      "waiting": 48,
+      "numbers": 12000,
+      "frame_bytes": 24077,
+      "input_limit": 3211264,
+      "accounted_bytes": 1155375,
+      "baseline": {
+        "VmHWM": 3399680,
+        "VmRSS": 3399680
+      },
+      "occupied": {
+        "VmHWM": 6791168,
+        "VmRSS": 6791168
+      },
+      "drained": {
+        "VmHWM": 6664192,
+        "VmRSS": 5349376
+      },
+      "rss_increase_bytes": 3391488
+    },
+    {
+      "compact": false,
+      "waiting": 48,
+      "numbers": 12000,
+      "frame_bytes": 24077,
+      "input_limit": 0,
+      "accounted_bytes": 0,
+      "baseline": {
+        "VmHWM": 3391488,
+        "VmRSS": 3391488
+      },
+      "occupied": {
+        "VmHWM": 39100416,
+        "VmRSS": 39100416
+      },
+      "drained": {
+        "VmHWM": 38920192,
+        "VmRSS": 10625024
+      },
+      "rss_increase_bytes": 35708928
+    }
+  ]
+}

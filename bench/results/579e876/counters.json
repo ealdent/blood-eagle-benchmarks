@@ -1,0 +1,125 @@
+{
+  "runs": [
+    {
+      "group": "room-quiet-1024-0-0",
+      "from": "2026-12-27T22:25:19+00:00",
+      "through": "2026-12-27T22:25:24+00:00",
+      "steal": 92,
+      "ticks": 527,
+      "throttled": 0,
+      "periods": 52
+    },
+    {
+      "group": "room-quiet-1024-0-1",
+      "from": "2026-12-27T22:25:29+00:00",
+      "through": "2026-12-27T22:25:35+00:00",
+      "steal": 270,
+      "ticks": 647,
+      "throttled": 0,
+      "periods": 64
+    },
+    {
+      "group": "room-quiet-1024-1-0",
+      "from": "2026-12-27T22:25:24+00:00",
+      "through": "2026-12-27T22:25:28+00:00",
+      "steal": 88,
+      "ticks": 401,
+      "throttled": 0,
+      "periods": 40
+    },
+    {
+      "group": "room-quiet-1536-0-0",
+      "from": "2026-12-27T22:25:43+00:00",
+      "through": "2026-12-27T22:25:48+00:00",
+      "steal": 225,
+      "ticks": 491,
+      "throttled": 0,
+      "periods": 49
+    },
+    {
+      "group": "room-quiet-1537-0-0",
+      "from": "2026-12-27T22:25:48+00:00",
+      "through": "2026-12-27T22:25:53+00:00",
+      "steal": 180,
+      "ticks": 493,
+      "throttled": 1,
+      "periods": 50
+    },
+    {
+      "group": "room-quiet-2048-0-0",
+      "from": "2026-12-27T22:25:53+00:00",
+      "through": "2026-12-27T22:25:58+00:00",
+      "steal": 167,
+      "ticks": 528,
+      "throttled": 1,
+      "periods": 52
+    },
+    {
+      "group": "room-quiet-384-0-0",
+      "from": "2026-12-27T22:25:37+00:00",
+      "through": "2026-12-27T22:25:40+00:00",
+      "steal": 122,
+      "ticks": 233,
+      "throttled": 0,
+      "periods": 23
+    },
+    {
+      "group": "room-quiet-385-0-0",
+      "from": "2026-12-27T22:25:40+00:00",
+      "through": "2026-12-27T22:25:41+00:00",
+      "steal": 41,
+      "ticks": 130,
+      "throttled": 0,
+      "periods": 13
+    },
+    {
+      "group": "room-quiet-4096-0-0",
+      "from": "2026-12-27T22:25:59+00:00",
+      "through": "2026-12-27T22:26:07+00:00",
+      "steal": 242,
+      "ticks": 875,
+      "throttled": 0,
+      "periods": 87
+    },
+    {
+      "group": "room-quiet-96-0-0",
+      "from": "2026-12-27T22:25:35+00:00",
+      "through": "2026-12-27T22:25:36+00:00",
+      "steal": 8,
+      "ticks": 40,
+      "throttled": 0,
+      "periods": 4
+    },
+    {
+      "group": "room-quiet-97-0-0",
+      "from": "2026-12-27T22:25:36+00:00",
+      "through": "2026-12-27T22:25:37+00:00",
+      "steal": 64,
+      "ticks": 110,
+      "throttled": 0,
+      "periods": 11
+    }
+  ],
+  "all": {
+    "steal": 1499,
+    "ticks": 4475,
+    "throttled": 2,
+    "periods": 445
+  },
+  "binaries": {
+    "baseline": "d3a34dd246668406d37e54ac26fdd0396918a90a935892aa525a168472024197",
+    "candidate": "e6e09dabb196998692f9d03840f12c179c086c4e2bc1bf91285e1124c07bec52"
+  },
+  "host": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "cpu.max": "400000 100000",
+    "memory.max": "17179869184",
+    "cpuset.cpus.effective": "0-4",
+    "affinity": "1",
+    "build_threads": "2",
+    "profile_threads": "2",
+    "BLOOD_RT_LOCKDEP": "strict"
+  }
+}

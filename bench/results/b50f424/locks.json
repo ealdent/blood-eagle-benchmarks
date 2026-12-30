@@ -1,0 +1,185 @@
+{
+  "sha256": "ac8b18a7df1de35c1a348ae0a898dc25c3556f71a0f2d993c3d4f8a820afc845",
+  "samples": [
+    {
+      "round": 1,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 454.863029,
+      "update_ms": 530.530952
+    },
+    {
+      "round": 1,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.628671,
+      "update_ms": 528.650355
+    },
+    {
+      "round": 1,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.916293,
+      "update_ms": 541.878472
+    },
+    {
+      "round": 1,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 28.926526,
+      "update_ms": 548.733977
+    },
+    {
+      "round": 2,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.346016,
+      "update_ms": 538.579212
+    },
+    {
+      "round": 2,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.64488,
+      "update_ms": 530.970533
+    },
+    {
+      "round": 2,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.388053,
+      "update_ms": 549.909326
+    },
+    {
+      "round": 2,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 468.750276,
+      "update_ms": 549.270507
+    },
+    {
+      "round": 3,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 460.420396,
+      "update_ms": 539.200611
+    },
+    {
+      "round": 3,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.223707,
+      "update_ms": 537.737116
+    },
+    {
+      "round": 3,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.917399,
+      "update_ms": 548.948142
+    },
+    {
+      "round": 3,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.312594,
+      "update_ms": 542.662923
+    },
+    {
+      "round": 4,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 3.323763,
+      "update_ms": 530.797792
+    },
+    {
+      "round": 4,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.655692,
+      "update_ms": 532.247521
+    },
+    {
+      "round": 4,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.309416,
+      "update_ms": 539.511156
+    },
+    {
+      "round": 4,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 455.719786,
+      "update_ms": 531.412311
+    },
+    {
+      "round": 5,
+      "readers": 0,
+      "held_ms": 450,
+      "snapshot": 2,
+      "read_before_release": false,
+      "read_ms": 459.494933,
+      "update_ms": 535.748538
+    },
+    {
+      "round": 5,
+      "readers": 1,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.301515,
+      "update_ms": 536.895128
+    },
+    {
+      "round": 5,
+      "readers": 2,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 2.225384,
+      "update_ms": 541.748611
+    },
+    {
+      "round": 5,
+      "readers": 4,
+      "held_ms": 450,
+      "snapshot": 1,
+      "read_before_release": true,
+      "read_ms": 1.825936,
+      "update_ms": 535.577916
+    }
+  ]
+}

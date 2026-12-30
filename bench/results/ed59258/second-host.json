@@ -1,0 +1,44 @@
+[
+  {
+    "burst": 1,
+    "time_s": 8.15648,
+    "affinity": [
+      1
+    ],
+    "cpu_max": "400000 100000",
+    "cpu1_ticks": 805,
+    "cpu1_steal_ticks": 147,
+    "cgroup_deltas": {
+      "usage_usec": 32674715,
+      "user_usec": 29291050,
+      "system_usec": 3383665,
+      "nice_usec": 8554260,
+      "nr_periods": 81,
+      "nr_throttled": 80,
+      "throttled_usec": 7262879,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    }
+  },
+  {
+    "burst": 8,
+    "time_s": 13.63643,
+    "affinity": [
+      1
+    ],
+    "cpu_max": "400000 100000",
+    "cpu1_ticks": 1338,
+    "cpu1_steal_ticks": 166,
+    "cgroup_deltas": {
+      "usage_usec": 54484025,
+      "user_usec": 47864739,
+      "system_usec": 6619286,
+      "nice_usec": 15678325,
+      "nr_periods": 137,
+      "nr_throttled": 135,
+      "throttled_usec": 12552390,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    }
+  }
+]

@@ -1,0 +1,2746 @@
+[
+  {
+    "revision": "83eef55e740b089683920b18ae5658cbb37f7814",
+    "compiler": "blood 0.0.25 (store vintage #e480e909)",
+    "server_sha256": "4a8cb4507edd4c1028149b4a6b149a191d17d404e88540e9e1ca97ebbe34d326",
+    "eagle_sha256": "7b3b4e8e0a91f5e83d08183fdce65ba513231360c09ab357e3194aab2d21a644",
+    "http_workers": 4,
+    "threads": 2,
+    "rounds": 4,
+    "file_bytes": 12288,
+    "chunk_bytes": 12288,
+    "chromium": "156.0.8078.79",
+    "samples": [
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6015,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 87.29198299999916,
+        "write_ms": 70.41339999999946
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 28.177863000000798,
+        "write_ms": 52.70381199999974
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6017,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 107.72645199999897,
+        "write_ms": 166.20218999999997
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 105.51974300000074,
+        "write_ms": 155.03098099999988
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3164,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 35.09766599999966,
+        "write_ms": 68.39845800000148
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 36.249620999999024,
+        "write_ms": 41.56600799999978
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3163,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 61.378295999998954,
+        "write_ms": 124.846227
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 12.829963000001953,
+        "write_ms": 194.20155299999897
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 18.925210000001243,
+        "write_ms": 425.9414590000015
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3163,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 40.88652400000137,
+        "write_ms": 125.51077399999849
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 11.067503000002034,
+        "write_ms": 129.3670639999982
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 28.852797999999893,
+        "write_ms": 71.70128000000113
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 24.77619400000185,
+        "write_ms": 55.03247199999896
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 5957,
+          "sent": 9,
+          "received": 7,
+          "chunks": 2
+        },
+        "choose_ms": 174.17134000000078,
+        "write_ms": 247.81794099999752
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 51.93836700000247,
+        "write_ms": 137.81799599999795
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6023,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 66.24480100000073,
+        "write_ms": 80.05657799999972
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6025,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 339.48684299999877,
+        "write_ms": 182.1349139999984
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 28.216639999998733,
+        "write_ms": 166.2948060000017
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6027,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 84.8599119999999,
+        "write_ms": 80.95290199999727
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 52.444954000002326,
+        "write_ms": 35.42562999999791
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3167,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 31.96359599999778,
+        "write_ms": 353.96846800000276
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 13.14089999999851,
+        "write_ms": 244.6094720000001
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 32.6769680000034,
+        "write_ms": 76.03762099999949
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 82.54395099999965,
+        "write_ms": 65.70870099999956
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 15.8509129999984,
+        "write_ms": 143.68193800000154
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 31.149061000000074,
+        "write_ms": 64.32572900000014
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 33.5353869999999,
+        "write_ms": 63.18494700000156
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3167,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 67.36824400000114,
+        "write_ms": 195.81502199999886
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 106.31495400000131,
+        "write_ms": 205.92685999999958
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6027,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 100.25608600000123,
+        "write_ms": 152.04509999999937
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 53.18954600000143,
+        "write_ms": 47.89713800000027
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6025,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 156.7983260000001,
+        "write_ms": 133.84050000000207
+      }
+    ]
+  },
+  {
+    "revision": "83eef55e740b089683920b18ae5658cbb37f7814",
+    "compiler": "blood 0.0.25 (store vintage #e480e909)",
+    "server_sha256": "fdc23a14b921d172d98b685aef857674102147b4ab085e36a2e13a1f44ce01d8",
+    "eagle_sha256": "7b3b4e8e0a91f5e83d08183fdce65ba513231360c09ab357e3194aab2d21a644",
+    "http_workers": 4,
+    "threads": 2,
+    "rounds": 4,
+    "file_bytes": 12288,
+    "chunk_bytes": 4096,
+    "chromium": "156.0.8078.79",
+    "samples": [
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 10470,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 67.54477000000043,
+        "write_ms": 85.57335099999909
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 53.279121999999916,
+        "write_ms": 37.46390099999917
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 9477,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 147.0844020000004,
+        "write_ms": 275.87701600000037
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 26.122707999998966,
+        "write_ms": 130.22920300000078
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5241,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 52.58066999999937,
+        "write_ms": 50.47722000000067
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 16.328936000001704,
+        "write_ms": 65.28211399999964
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5240,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 55.146097000000736,
+        "write_ms": 195.00885899999957
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 33.98235300000306,
+        "write_ms": 139.70660999999745
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 12.792678000001615,
+        "write_ms": 34.95002499999828
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5240,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 110.01945599999817,
+        "write_ms": 373.103321999999
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 12.719247000000905,
+        "write_ms": 133.13551300000108
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 42.00687800000014,
+        "write_ms": 49.65481700000237
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 25.51674400000047,
+        "write_ms": 34.714029999999184
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 93.18698599999698,
+        "write_ms": 175.83680000000095
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 26.078158000000258,
+        "write_ms": 200.2598739999994
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 10477,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 68.44630600000164,
+        "write_ms": 78.32842800000071
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 9485,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 70.39000399999713,
+        "write_ms": 190.70158699999956
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 20.889329999998154,
+        "write_ms": 124.21608500000002
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 62.82828700000027,
+        "write_ms": 71.76124700000219
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 41.93104200000016,
+        "write_ms": 214.43255900000077
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5244,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 65.5745879999995,
+        "write_ms": 153.46377800000118
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 11.504546000000119,
+        "write_ms": 168.8110209999977
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 28.996240000000398,
+        "write_ms": 100.75547300000107
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 12.577617000002647,
+        "write_ms": 34.257731999998214
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 11.175993999997445,
+        "write_ms": 198.79259900000034
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 31.996698000002652,
+        "write_ms": 63.05784399999902
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 15.714621999999508,
+        "write_ms": 38.52113399999871
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5244,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 56.962869999999384,
+        "write_ms": 204.7791560000005
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 26.903603999999177,
+        "write_ms": 192.93713999999818
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 164.75748700000258,
+        "write_ms": 95.97727400000076
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 35.11846700000024,
+        "write_ms": 61.37680399999954
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 8491,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 100.69727499999863,
+        "write_ms": 210.71155100000033
+      }
+    ]
+  },
+  {
+    "revision": "83eef55e740b089683920b18ae5658cbb37f7814",
+    "compiler": "blood 0.0.25 (store vintage #e480e909)",
+    "server_sha256": "fdc23a14b921d172d98b685aef857674102147b4ab085e36a2e13a1f44ce01d8",
+    "eagle_sha256": "7b3b4e8e0a91f5e83d08183fdce65ba513231360c09ab357e3194aab2d21a644",
+    "http_workers": 4,
+    "threads": 2,
+    "rounds": 4,
+    "file_bytes": 12288,
+    "chunk_bytes": 4096,
+    "chromium": "156.0.8078.79",
+    "samples": [
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 10469,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 89.53482299999996,
+        "write_ms": 115.14445599999999
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 28.22764400000051,
+        "write_ms": 56.90662899999916
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 8483,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 119.31476199999997,
+        "write_ms": 284.53194600000097
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 25.019562999999835,
+        "write_ms": 153.75452199999927
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5241,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 34.25491599999987,
+        "write_ms": 74.24291699999958
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 11.597438999999213,
+        "write_ms": 59.94931800000086
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5240,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 35.47401799999898,
+        "write_ms": 201.9838490000002
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 12.233072999999422,
+        "write_ms": 145.17496100000062
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 11.744189000000915,
+        "write_ms": 59.69534299999941
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5240,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 33.941038999999364,
+        "write_ms": 191.97253100000125
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 12.153282999999647,
+        "write_ms": 155.61351099999956
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 28.763954000000012,
+        "write_ms": 83.5074880000011
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 30.42912200000137,
+        "write_ms": 57.50713899999937
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 8491,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 93.31968400000005,
+        "write_ms": 207.76140099999975
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 31.527428000001237,
+        "write_ms": 149.630885999999
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 94.38000900000043,
+        "write_ms": 105.3084459999991
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 9485,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 100.76508500000273,
+        "write_ms": 233.54813699999795
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 27.774829000001773,
+        "write_ms": 163.63780100000076
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 96.36445099999764,
+        "write_ms": 108.08587299999999
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 30.081817999998748,
+        "write_ms": 54.05007100000148
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5244,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 32.692870000002586,
+        "write_ms": 204.44347299999936
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 11.951475000001665,
+        "write_ms": 161.8177739999992
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 53.745709000002535,
+        "write_ms": 85.45321799999874
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 197.87479200000234,
+        "write_ms": 98.83662099999856
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 37.59943099999873,
+        "write_ms": 268.4756359999992
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13492,
+          "down": 5246,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 26.20403200000146,
+        "write_ms": 112.64301500000147
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 38.57397700000001,
+        "write_ms": 52.267823999998654
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17609,
+          "down": 5244,
+          "sent": 9,
+          "received": 7,
+          "chunks": 3
+        },
+        "choose_ms": 69.18774900000062,
+        "write_ms": 232.5141229999972
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 55.43883900000219,
+        "write_ms": 449.78475199999957
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 26675,
+          "down": 9486,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 82.15710599999875,
+        "write_ms": 98.95265300000028
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 41.914600000000064,
+        "write_ms": 37.71260099999927
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34911,
+          "down": 8491,
+          "sent": 17,
+          "received": 13,
+          "chunks": 6
+        },
+        "choose_ms": 103.68275900000299,
+        "write_ms": 252.32435599999735
+      }
+    ]
+  },
+  {
+    "revision": "83eef55e740b089683920b18ae5658cbb37f7814",
+    "compiler": "blood 0.0.25 (store vintage #e480e909)",
+    "server_sha256": "4a8cb4507edd4c1028149b4a6b149a191d17d404e88540e9e1ca97ebbe34d326",
+    "eagle_sha256": "7b3b4e8e0a91f5e83d08183fdce65ba513231360c09ab357e3194aab2d21a644",
+    "http_workers": 4,
+    "threads": 2,
+    "rounds": 4,
+    "file_bytes": 12288,
+    "chunk_bytes": 12288,
+    "chromium": "156.0.8078.79",
+    "samples": [
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6019,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 95.38590900000054,
+        "write_ms": 68.74948600000062
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 31.23865300000034,
+        "write_ms": 62.822636999999304
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6017,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 93.86114799999996,
+        "write_ms": 135.46986000000106
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 27.231260000000475,
+        "write_ms": 262.08698000000004
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3164,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 38.09718299999986,
+        "write_ms": 74.51636300000064
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 36.71961700000065,
+        "write_ms": 40.60749699999906
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3163,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 62.956556000001,
+        "write_ms": 127.8283109999993
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 1,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1925,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 13.75438099999883,
+        "write_ms": 130.59751300000062
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 558,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 12.535088000000542,
+        "write_ms": 60.988187999999354
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3163,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 33.1075550000005,
+        "write_ms": 140.84156000000075
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 12.569050000000061,
+        "write_ms": 107.64101300000038
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 2,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 49.62152199999946,
+        "write_ms": 47.79327999999987
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 24.669040999999197,
+        "write_ms": 62.140268999999535
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6025,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 99.52248999999938,
+        "write_ms": 163.92814100000032
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 54.638034999999945,
+        "write_ms": 154.49766900000031
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 2,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6027,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 59.150517000001855,
+        "write_ms": 89.58327300000019
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6025,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 111.88277399999788,
+        "write_ms": 138.03125100000034
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 28.293182000001252,
+        "write_ms": 169.71528599999874
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6027,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 94.16583499999979,
+        "write_ms": 82.19035200000144
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 51.32121600000028,
+        "write_ms": 38.588299999999435
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3167,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 40.28570399999808,
+        "write_ms": 150.8509640000011
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 37.96144599999752,
+        "write_ms": 149.3036060000013
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 57.653394000000844,
+        "write_ms": 80.6741600000023
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 3,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 16.75430899999992,
+        "write_ms": 64.44210499999826
+      },
+      {
+        "mode": "native",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 12987,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 16.47617199999877,
+        "write_ms": 170.07028400000127
+      },
+      {
+        "mode": "socket",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 412,
+          "down": 1241,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13150,
+          "down": 3169,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 34.49049300000115,
+        "write_ms": 85.68894299999738
+      },
+      {
+        "mode": "http",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 13487,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 20.309914999998,
+        "write_ms": 83.68899800000145
+      },
+      {
+        "mode": "poll",
+        "count": 1,
+        "i": 4,
+        "choose": {
+          "up": 411,
+          "down": 1240,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "write": {
+          "up": 17253,
+          "down": 3167,
+          "sent": 5,
+          "received": 5,
+          "chunks": 1
+        },
+        "choose_ms": 63.09997199999998,
+        "write_ms": 122.28034599999955
+      },
+      {
+        "mode": "native",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25284,
+          "down": 1929,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "choose_ms": 45.37781200000245,
+        "write_ms": 141.3372309999977
+      },
+      {
+        "mode": "socket",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 824,
+          "down": 2759,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25991,
+          "down": 6023,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 79.71748200000002,
+        "write_ms": 89.36212599999999
+      },
+      {
+        "mode": "http",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 0,
+          "down": 0,
+          "sent": 0,
+          "received": 0,
+          "chunks": 0
+        },
+        "write": {
+          "up": 25784,
+          "down": 563,
+          "sent": 1,
+          "received": 1,
+          "chunks": 0
+        },
+        "choose_ms": 218.9622309999977,
+        "write_ms": 146.8454270000002
+      },
+      {
+        "mode": "poll",
+        "count": 2,
+        "i": 4,
+        "choose": {
+          "up": 823,
+          "down": 2758,
+          "sent": 2,
+          "received": 2,
+          "chunks": 0
+        },
+        "write": {
+          "up": 34199,
+          "down": 6025,
+          "sent": 9,
+          "received": 9,
+          "chunks": 2
+        },
+        "choose_ms": 126.64909500000067,
+        "write_ms": 169.6081099999974
+      }
+    ]
+  }
+]

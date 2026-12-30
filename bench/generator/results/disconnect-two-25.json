@@ -1,0 +1,990 @@
+{
+  "linked_reads": true,
+  "quick_warmup": 5,
+  "quick_samples": [
+    {
+      "total_ms": 3.8359,
+      "handler_ms": 0.5228
+    },
+    {
+      "total_ms": 3.2308,
+      "handler_ms": 0.7973
+    },
+    {
+      "total_ms": 2.1658,
+      "handler_ms": 0.6946
+    },
+    {
+      "total_ms": 1.1984,
+      "handler_ms": 0.4364
+    },
+    {
+      "total_ms": 13.4009,
+      "handler_ms": 0.4917
+    },
+    {
+      "total_ms": 15.8792,
+      "handler_ms": 5.9697
+    },
+    {
+      "total_ms": 53.1697,
+      "handler_ms": 42.7606
+    },
+    {
+      "total_ms": 27.4852,
+      "handler_ms": 7.562
+    },
+    {
+      "total_ms": 23.018,
+      "handler_ms": 13.3864
+    },
+    {
+      "total_ms": 48.491,
+      "handler_ms": 38.4815
+    },
+    {
+      "total_ms": 20.8588,
+      "handler_ms": 8.0325
+    },
+    {
+      "total_ms": 3.0701,
+      "handler_ms": 0.648
+    },
+    {
+      "total_ms": 8.0336,
+      "handler_ms": 0.5797
+    },
+    {
+      "total_ms": 23.7595,
+      "handler_ms": 4.0203
+    },
+    {
+      "total_ms": 31.5297,
+      "handler_ms": 4.0163
+    },
+    {
+      "total_ms": 20.4807,
+      "handler_ms": 9.454
+    },
+    {
+      "total_ms": 22.8725,
+      "handler_ms": 4.4112
+    },
+    {
+      "total_ms": 13.0375,
+      "handler_ms": 7.6658
+    },
+    {
+      "total_ms": 36.6368,
+      "handler_ms": 30.5852
+    },
+    {
+      "total_ms": 13.9736,
+      "handler_ms": 7.3095
+    },
+    {
+      "total_ms": 9.3293,
+      "handler_ms": 1.5764
+    },
+    {
+      "total_ms": 11.9426,
+      "handler_ms": 5.5306
+    },
+    {
+      "total_ms": 16.898,
+      "handler_ms": 10.2921
+    },
+    {
+      "total_ms": 11.0751,
+      "handler_ms": 5.9861
+    },
+    {
+      "total_ms": 9.5027,
+      "handler_ms": 4.8842
+    },
+    {
+      "total_ms": 30.1816,
+      "handler_ms": 3.5484
+    },
+    {
+      "total_ms": 4.297,
+      "handler_ms": 0.3945
+    },
+    {
+      "total_ms": 12.0501,
+      "handler_ms": 2.7941
+    },
+    {
+      "total_ms": 6.288,
+      "handler_ms": 5.1622
+    },
+    {
+      "total_ms": 8.3489,
+      "handler_ms": 1.6631
+    },
+    {
+      "total_ms": 17.5216,
+      "handler_ms": 2.7709
+    },
+    {
+      "total_ms": 7.9546,
+      "handler_ms": 2.6035
+    },
+    {
+      "total_ms": 7.9944,
+      "handler_ms": 1.8574
+    },
+    {
+      "total_ms": 3.1044,
+      "handler_ms": 1.7395
+    },
+    {
+      "total_ms": 27.5643,
+      "handler_ms": 3.7789
+    },
+    {
+      "total_ms": 13.079,
+      "handler_ms": 2.215
+    },
+    {
+      "total_ms": 15.9806,
+      "handler_ms": 6.2132
+    },
+    {
+      "total_ms": 5.3154,
+      "handler_ms": 3.3548
+    },
+    {
+      "total_ms": 14.7306,
+      "handler_ms": 3.8085
+    },
+    {
+      "total_ms": 11.953,
+      "handler_ms": 0.6706
+    },
+    {
+      "total_ms": 10.33,
+      "handler_ms": 4.8865
+    },
+    {
+      "total_ms": 29.5201,
+      "handler_ms": 1.2465
+    },
+    {
+      "total_ms": 18.7412,
+      "handler_ms": 10.7567
+    },
+    {
+      "total_ms": 5.6889,
+      "handler_ms": 1.1067
+    },
+    {
+      "total_ms": 7.7161,
+      "handler_ms": 5.0449
+    },
+    {
+      "total_ms": 6.2441,
+      "handler_ms": 3.7745
+    },
+    {
+      "total_ms": 10.1726,
+      "handler_ms": 5.162
+    },
+    {
+      "total_ms": 2.5306,
+      "handler_ms": 1.167
+    },
+    {
+      "total_ms": 5.0627,
+      "handler_ms": 1.2738
+    },
+    {
+      "total_ms": 3.0419,
+      "handler_ms": 0.6199
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "blood": "blood 0.0.25 (store vintage #e480e909)",
+  "postgres": "17.12",
+  "framework_revision": "7cb032f2f2f133445a2f0f1b33a283091c0af596",
+  "binary_sha256": "2b73f81b24e3a4351853d2136fb55c5fa4471d1ee9bdf7338e4b7b4b208b0a7c",
+  "eagle_sha256": "89c1220f82887764cbea7d287781311b7140e6582e008930799f4d61346c7d48",
+  "profile": "dev",
+  "http_workers": 2,
+  "max_in_flight": 8,
+  "runtime_threads": 4,
+  "database_workers": 2,
+  "database_wait_ms": 3500,
+  "warmup_pairs": 2,
+  "hold_ms": 150,
+  "summary": {
+    "open": {
+      "samples": 20,
+      "hold_ms": {
+        "p50": 151.7067,
+        "p95": 177.3718
+      },
+      "home_ms": {
+        "p50": 5.9688,
+        "p95": 30.3846
+      },
+      "home_start_ms": {
+        "p50": 1.0031,
+        "p95": 9.2866
+      },
+      "home_finish_ms": {
+        "p50": 6.7522,
+        "p95": 42.2811
+      },
+      "home_worker_delay_ms": {
+        "p50": 1,
+        "p95": 2
+      },
+      "health_ms": {
+        "p50": 3.6263,
+        "p95": 31.6816
+      },
+      "health_start_ms": {
+        "p50": 1.6014,
+        "p95": 23.4627
+      },
+      "health_finish_ms": {
+        "p50": 6.491,
+        "p95": 42.0971
+      },
+      "read_handler_ms": {
+        "p50": 258.0312,
+        "p95": 449.3948
+      },
+      "home_started_late": 0,
+      "home_before_release": 19,
+      "health_started_late": 0,
+      "health_before_release": 20
+    },
+    "closed": {
+      "samples": 20,
+      "hold_ms": {
+        "p50": 154.2909,
+        "p95": 175.1284
+      },
+      "home_ms": {
+        "p50": 4.8864,
+        "p95": 32.6812
+      },
+      "home_start_ms": {
+        "p50": 1.6711,
+        "p95": 9.5867
+      },
+      "home_finish_ms": {
+        "p50": 11.8816,
+        "p95": 33.9014
+      },
+      "home_worker_delay_ms": {
+        "p50": 1,
+        "p95": 5
+      },
+      "health_ms": {
+        "p50": 2.0333,
+        "p95": 11.2029
+      },
+      "health_start_ms": {
+        "p50": 2.4062,
+        "p95": 13.3961
+      },
+      "health_finish_ms": {
+        "p50": 5.6537,
+        "p95": 23.3349
+      },
+      "read_handler_ms": {
+        "p50": 83.2161,
+        "p95": 281.5602
+      },
+      "home_started_late": 0,
+      "home_before_release": 20,
+      "health_started_late": 0,
+      "health_before_release": 20
+    }
+  },
+  "samples": [
+    {
+      "client": "open",
+      "hold_ms": 155.0367,
+      "home_ms": 9.8661,
+      "home_start_ms": 5.4021,
+      "home_finish_ms": 15.2683,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 12.5016,
+      "health_start_ms": 6.0894,
+      "health_finish_ms": 18.591,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 252.4414,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 175.1284,
+      "home_ms": 2.399,
+      "home_start_ms": 2.1204,
+      "home_finish_ms": 4.5193,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.9943,
+      "health_start_ms": 2.4062,
+      "health_finish_ms": 4.4006,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 214.9658,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 168.2527,
+      "home_ms": 3.9184,
+      "home_start_ms": 1.6711,
+      "home_finish_ms": 5.5896,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 3.6618,
+      "health_start_ms": 2.0695,
+      "health_finish_ms": 5.7313,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 81.0511,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.1674,
+      "home_ms": 5.6085,
+      "home_start_ms": 1.0031,
+      "home_finish_ms": 6.6115,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 4.8896,
+      "health_start_ms": 1.6014,
+      "health_finish_ms": 6.491,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 253.4411,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 168.7813,
+      "home_ms": 4.7953,
+      "home_start_ms": 0.2823,
+      "home_finish_ms": 5.0777,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.737,
+      "health_start_ms": 0.6065,
+      "health_finish_ms": 1.3435,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 296.4686,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 153.105,
+      "home_ms": 4.2325,
+      "home_start_ms": 9.1423,
+      "home_finish_ms": 13.3748,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.7886,
+      "health_start_ms": 13.3961,
+      "health_finish_ms": 14.1847,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 92.4716,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.269,
+      "home_ms": 1.6718,
+      "home_start_ms": 11.0712,
+      "home_finish_ms": 12.743,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.4029,
+      "health_start_ms": 11.529,
+      "health_finish_ms": 12.9318,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 97.9487,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.3742,
+      "home_ms": 2.2463,
+      "home_start_ms": 0.2297,
+      "home_finish_ms": 2.4759,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.1885,
+      "health_start_ms": 0.6067,
+      "health_finish_ms": 1.7952,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 258.0312,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.3626,
+      "home_ms": 6.1752,
+      "home_start_ms": 4.0247,
+      "home_finish_ms": 10.1998,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 8.6696,
+      "health_start_ms": 10.2204,
+      "health_finish_ms": 18.89,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 236.7296,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 158.0026,
+      "home_ms": 29.8742,
+      "home_start_ms": 0.1812,
+      "home_finish_ms": 30.0554,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 29.3553,
+      "health_start_ms": 0.4848,
+      "health_finish_ms": 29.8401,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 281.5602,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 232.2768,
+      "home_ms": 5.8388,
+      "home_start_ms": 0.1512,
+      "home_finish_ms": 5.99,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 5.8714,
+      "health_start_ms": 0.4914,
+      "health_finish_ms": 6.3629,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 77.8313,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 163.7776,
+      "home_ms": 5.1332,
+      "home_start_ms": 6.2956,
+      "home_finish_ms": 11.4288,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 4.6168,
+      "health_start_ms": 6.6811,
+      "health_finish_ms": 11.2979,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 263.8701,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 151.7067,
+      "home_ms": 6.7024,
+      "home_start_ms": 1.3619,
+      "home_finish_ms": 8.0643,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 6.2723,
+      "health_start_ms": 1.6678,
+      "health_finish_ms": 7.9401,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 211.1253,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 154.2909,
+      "home_ms": 36.4681,
+      "home_start_ms": 0.2917,
+      "home_finish_ms": 36.7598,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.7686,
+      "health_start_ms": 1.0327,
+      "health_finish_ms": 2.8013,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 302.9429,
+      "home_worker_delay_ms": 2
+    },
+    {
+      "client": "closed",
+      "hold_ms": 160.4679,
+      "home_ms": 4.8864,
+      "home_start_ms": 6.9952,
+      "home_finish_ms": 11.8816,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 4.3426,
+      "health_start_ms": 8.6315,
+      "health_finish_ms": 12.9742,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 50.7268,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.177,
+      "home_ms": 1.4969,
+      "home_start_ms": 0.1808,
+      "home_finish_ms": 1.6777,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 31.6816,
+      "health_start_ms": 0.7404,
+      "health_finish_ms": 32.422,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 259.806,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 151.7531,
+      "home_ms": 6.5621,
+      "home_start_ms": 0.1902,
+      "home_finish_ms": 6.7522,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 2.6562,
+      "health_start_ms": 0.3318,
+      "health_finish_ms": 2.988,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 211.6245,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 151.2904,
+      "home_ms": 2.6414,
+      "home_start_ms": 3.1531,
+      "home_finish_ms": 5.7945,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.8912,
+      "health_start_ms": 4.7625,
+      "health_finish_ms": 5.6537,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 173.3808,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 151.8822,
+      "home_ms": 3.76,
+      "home_start_ms": 3.6881,
+      "home_finish_ms": 7.448,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.2567,
+      "health_start_ms": 6.0749,
+      "health_finish_ms": 7.3315,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 115.8018,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 162.5128,
+      "home_ms": 200.9032,
+      "home_start_ms": 5.0191,
+      "home_finish_ms": 205.9223,
+      "home_started_late": false,
+      "home_before_release": false,
+      "health_ms": 99.2278,
+      "health_start_ms": 5.9088,
+      "health_finish_ms": 105.1366,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 288.9621,
+      "home_worker_delay_ms": 56
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.3433,
+      "home_ms": 1.8151,
+      "home_start_ms": 0.1762,
+      "home_finish_ms": 1.9914,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.2997,
+      "health_start_ms": 0.5447,
+      "health_finish_ms": 1.8444,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 252.4764,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 154.5986,
+      "home_ms": 10.1002,
+      "home_start_ms": 5.2466,
+      "home_finish_ms": 15.3468,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.7818,
+      "health_start_ms": 6.2219,
+      "health_finish_ms": 8.0037,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 109.1246,
+      "home_worker_delay_ms": 8
+    },
+    {
+      "client": "closed",
+      "hold_ms": 163.5282,
+      "home_ms": 2.4619,
+      "home_start_ms": 0.3739,
+      "home_finish_ms": 2.8358,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.9824,
+      "health_start_ms": 2.8556,
+      "health_finish_ms": 3.8381,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 52.2374,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.1765,
+      "home_ms": 5.9688,
+      "home_start_ms": 0.3286,
+      "home_finish_ms": 6.2973,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 4.9821,
+      "health_start_ms": 0.6321,
+      "health_finish_ms": 5.6142,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 188.3076,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 192.3099,
+      "home_ms": 7.7848,
+      "home_start_ms": 0.8864,
+      "home_finish_ms": 8.6711,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 6.6809,
+      "health_start_ms": 1.7593,
+      "health_finish_ms": 8.4402,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 308.6848,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 154.2955,
+      "home_ms": 2.6422,
+      "home_start_ms": 0.3638,
+      "home_finish_ms": 3.006,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 2.4844,
+      "health_start_ms": 0.6436,
+      "health_finish_ms": 3.128,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 63.325,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.2999,
+      "home_ms": 13.2979,
+      "home_start_ms": 1.1716,
+      "home_finish_ms": 14.4695,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 4.0275,
+      "health_start_ms": 1.493,
+      "health_finish_ms": 5.5205,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 98.8994,
+      "home_worker_delay_ms": 3
+    },
+    {
+      "client": "open",
+      "hold_ms": 152.0573,
+      "home_ms": 20.526,
+      "home_start_ms": 21.7552,
+      "home_finish_ms": 42.2811,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 18.6344,
+      "health_start_ms": 23.4627,
+      "health_finish_ms": 42.0971,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 449.3948,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.1836,
+      "home_ms": 5.2698,
+      "home_start_ms": 0.8925,
+      "home_finish_ms": 6.1623,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.9136,
+      "health_start_ms": 1.1957,
+      "health_finish_ms": 2.1092,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 241.6096,
+      "home_worker_delay_ms": 2
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.2192,
+      "home_ms": 6.6726,
+      "home_start_ms": 2.9692,
+      "home_finish_ms": 9.6419,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.5477,
+      "health_start_ms": 3.2723,
+      "health_finish_ms": 3.8199,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 72.142,
+      "home_worker_delay_ms": 3
+    },
+    {
+      "client": "closed",
+      "hold_ms": 155.3819,
+      "home_ms": 26.643,
+      "home_start_ms": 0.1445,
+      "home_finish_ms": 26.7875,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 2.0333,
+      "health_start_ms": 0.4701,
+      "health_finish_ms": 2.5034,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 102.6447,
+      "home_worker_delay_ms": 2
+    },
+    {
+      "client": "open",
+      "hold_ms": 177.3718,
+      "home_ms": 3.6037,
+      "home_start_ms": 0.4855,
+      "home_finish_ms": 4.0891,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 3.1687,
+      "health_start_ms": 0.7955,
+      "health_finish_ms": 3.9642,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 292.9473,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "open",
+      "hold_ms": 152.3466,
+      "home_ms": 5.1559,
+      "home_start_ms": 1.0428,
+      "home_finish_ms": 6.1986,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 0.7754,
+      "health_start_ms": 1.5925,
+      "health_finish_ms": 2.3679,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 263.9033,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.6666,
+      "home_ms": 4.2233,
+      "home_start_ms": 0.2005,
+      "home_finish_ms": 4.4238,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 3.2142,
+      "health_start_ms": 0.6287,
+      "health_finish_ms": 3.8429,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 63.5861,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 161.3452,
+      "home_ms": 7.4568,
+      "home_start_ms": 9.5867,
+      "home_finish_ms": 17.0435,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 6.2719,
+      "health_start_ms": 17.063,
+      "health_finish_ms": 23.3349,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 83.2161,
+      "home_worker_delay_ms": 5
+    },
+    {
+      "client": "open",
+      "hold_ms": 151.4947,
+      "home_ms": 8.4074,
+      "home_start_ms": 2.1287,
+      "home_finish_ms": 10.5362,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 1.5803,
+      "health_start_ms": 2.5653,
+      "health_finish_ms": 4.1456,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 350.3977,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 158.6293,
+      "home_ms": 6.6748,
+      "home_start_ms": 9.2866,
+      "home_finish_ms": 15.9614,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 2.2298,
+      "health_start_ms": 13.6253,
+      "health_finish_ms": 15.8551,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 458.3193,
+      "home_worker_delay_ms": 0
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.2006,
+      "home_ms": 32.6812,
+      "home_start_ms": 1.2202,
+      "home_finish_ms": 33.9014,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 2.2564,
+      "health_start_ms": 1.6209,
+      "health_finish_ms": 3.8773,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 64.334,
+      "home_worker_delay_ms": 2
+    },
+    {
+      "client": "closed",
+      "hold_ms": 150.2045,
+      "home_ms": 11.8578,
+      "home_start_ms": 2.5172,
+      "home_finish_ms": 14.375,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 11.2029,
+      "health_start_ms": 2.7935,
+      "health_finish_ms": 13.9964,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 499,
+      "read_handler_ms": 59.0554,
+      "home_worker_delay_ms": 1
+    },
+    {
+      "client": "open",
+      "hold_ms": 150.2026,
+      "home_ms": 30.3846,
+      "home_start_ms": 4.9575,
+      "home_finish_ms": 35.3421,
+      "home_started_late": false,
+      "home_before_release": true,
+      "health_ms": 3.6263,
+      "health_start_ms": 31.4797,
+      "health_finish_ms": 35.1059,
+      "health_started_late": false,
+      "health_before_release": true,
+      "read_status": 200,
+      "read_handler_ms": 209.5502,
+      "home_worker_delay_ms": 0
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "binaries": {
+    "control": {
+      "mode": "linked",
+      "sha256": "97a4b746afd28519ee3d59f97da23f9fed0546479c814437bb970f98e71d963d"
+    },
+    "linked": {
+      "mode": "linked",
+      "sha256": "74d7b771890a292d0a2a1dc39d9dbc233866eafb21c7b0a31e69c9d392676804"
+    }
+  },
+  "pairs": 16,
+  "delay_ms": 250,
+  "samples": [
+    {
+      "pair": 1,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 1826274,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 1,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 272751699,
+      "retries": 67,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 1,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 262958892,
+      "retries": 44,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 1,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 38903895,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 2,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 289342851,
+      "retries": 81,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 2,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 6538260,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 2,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 527670,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 2,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 228206516,
+      "retries": 60,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 3,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 658420,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 3,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 267053818,
+      "retries": 55,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 3,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 268287497,
+      "retries": 46,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 3,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 8800037,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 4,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 307332965,
+      "retries": 70,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 4,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 7787401,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 4,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 2463971,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 4,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 267530086,
+      "retries": 60,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 5,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 1473229,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 5,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 243462806,
+      "retries": 55,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 5,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 257925836,
+      "retries": 72,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 5,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 8317836,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 6,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 276583222,
+      "retries": 66,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 6,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 565190,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 6,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 27316862,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 6,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 261465239,
+      "retries": 97,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 7,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 10392332,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 7,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 278859801,
+      "retries": 115,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 7,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 246920859,
+      "retries": 104,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 7,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 2560561,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 8,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 245360063,
+      "retries": 23,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 8,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 2194027,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 8,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 10677698,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 8,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 300832125,
+      "retries": 37,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 9,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 15711079,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 9,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 253490297,
+      "retries": 59,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 9,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 245793309,
+      "retries": 55,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 9,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 6232278,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 10,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 249980585,
+      "retries": 69,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 10,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 3992935,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 10,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 12059034,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 10,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 250884228,
+      "retries": 55,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 11,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 5948586,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 11,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 249885796,
+      "retries": 53,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 11,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 231016366,
+      "retries": 22,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 11,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 16538542,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 12,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 249050826,
+      "retries": 76,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 12,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 865267,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 12,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 3701495,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 12,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 256401877,
+      "retries": 86,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 13,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 490561,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 13,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 284137607,
+      "retries": 58,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 13,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 226069156,
+      "retries": 56,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 13,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 30969317,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 14,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 268107549,
+      "retries": 26,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 14,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 8897608,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 14,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 6230501,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 14,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 270222273,
+      "retries": 55,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 15,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 445719,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 15,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 231626798,
+      "retries": 58,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 15,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 244575140,
+      "retries": 40,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 15,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 11513873,
+      "retries": 1,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 16,
+      "name": "control",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 255780190,
+      "retries": 57,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 16,
+      "name": "linked",
+      "close": "ordinary",
+      "misses": 0,
+      "elapsed_ns": 23842000,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 16,
+      "name": "linked",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 777810,
+      "retries": 0,
+      "order": [
+        2,
+        3,
+        1
+      ],
+      "cancelled": false
+    },
+    {
+      "pair": 16,
+      "name": "control",
+      "close": "reset",
+      "misses": 0,
+      "elapsed_ns": 274485446,
+      "retries": 105,
+      "order": [
+        2,
+        1,
+        3
+      ],
+      "cancelled": false
+    }
+  ],
+  "summary": [
+    {
+      "close": "ordinary",
+      "name": "control",
+      "median_ms": 261.417004,
+      "worst_ms": 307.332965,
+      "setup_misses": 0,
+      "before_head": 0,
+      "extra_dispatches": 0,
+      "cancelled_in_app": 0,
+      "median_refusals": 58.5
+    },
+    {
+      "close": "ordinary",
+      "name": "linked",
+      "median_ms": 3.093481,
+      "worst_ms": 23.842,
+      "setup_misses": 0,
+      "before_head": 16,
+      "extra_dispatches": 0,
+      "cancelled_in_app": 0,
+      "median_refusals": 0.0
+    },
+    {
+      "close": "reset",
+      "name": "control",
+      "median_ms": 257.1638565,
+      "worst_ms": 300.832125,
+      "setup_misses": 0,
+      "before_head": 0,
+      "extra_dispatches": 0,
+      "cancelled_in_app": 0,
+      "median_refusals": 55.5
+    },
+    {
+      "close": "reset",
+      "name": "linked",
+      "median_ms": 8.5589365,
+      "worst_ms": 38.903895,
+      "setup_misses": 0,
+      "before_head": 16,
+      "extra_dispatches": 0,
+      "cancelled_in_app": 0,
+      "median_refusals": 0.0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"scope": "call", "payload_bytes": 32, "samples": 300, "request_to_answer": {"median_us": 170.75, "p95_us": 653.11, "p99_us": 1540.09}}
+{"scope": "local", "payload_bytes": 32, "samples": 300, "request_to_ack": {"median_us": 126.28, "p95_us": 367.18, "p99_us": 1272.1}, "request_to_both": {"median_us": 134.72, "p95_us": 383.5, "p99_us": 1288.61}}
+{"scope": "cluster", "payload_bytes": 32, "samples": 300, "request_to_ack": {"median_us": 176.43, "p95_us": 417.86, "p99_us": 946.11}, "request_to_both": {"median_us": 191.22, "p95_us": 470.6, "p99_us": 1187.11}}
+{"scope": "call", "payload_bytes": 1024, "samples": 300, "request_to_answer": {"median_us": 236.82, "p95_us": 921.09, "p99_us": 1446.78}}
+{"scope": "local", "payload_bytes": 1024, "samples": 300, "request_to_ack": {"median_us": 170.27, "p95_us": 719.53, "p99_us": 1785.45}, "request_to_both": {"median_us": 180.39, "p95_us": 742.28, "p99_us": 1808.94}}
+{"scope": "cluster", "payload_bytes": 1024, "samples": 300, "request_to_ack": {"median_us": 225.12, "p95_us": 1441.43, "p99_us": 2392.07}, "request_to_both": {"median_us": 247.95, "p95_us": 1570.29, "p99_us": 2431.92}}

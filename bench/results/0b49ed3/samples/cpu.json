@@ -1,0 +1,226 @@
+{
+  "sha256": {
+    "baseline": "ce273ca67e6d2af9737fcee04f379dbce3eb9948fb69dd75b847dc32b77a43dc",
+    "expanded": "5ab0b76d4cac0aa74cccbfaaa4c269157441735466e0ce63cdb176b608c9e9c4",
+    "compact": "ac56773b68286664e61871d93b6ae30aa434992da1f02e5b5f4126681148c747"
+  },
+  "cycles_per_run": 2000000,
+  "runs": [
+    {
+      "round": 1,
+      "variant": "baseline",
+      "wall_ns": 455647900,
+      "cpu_ns": 373923000
+    },
+    {
+      "round": 1,
+      "variant": "expanded",
+      "wall_ns": 539548184,
+      "cpu_ns": 415860000
+    },
+    {
+      "round": 1,
+      "variant": "compact",
+      "wall_ns": 469401068,
+      "cpu_ns": 403218000
+    },
+    {
+      "round": 2,
+      "variant": "baseline",
+      "wall_ns": 486174032,
+      "cpu_ns": 403729000
+    },
+    {
+      "round": 2,
+      "variant": "compact",
+      "wall_ns": 469037159,
+      "cpu_ns": 378543000
+    },
+    {
+      "round": 2,
+      "variant": "expanded",
+      "wall_ns": 494293001,
+      "cpu_ns": 332929000
+    },
+    {
+      "round": 3,
+      "variant": "expanded",
+      "wall_ns": 299613229,
+      "cpu_ns": 298768000
+    },
+    {
+      "round": 3,
+      "variant": "baseline",
+      "wall_ns": 327913032,
+      "cpu_ns": 327621000
+    },
+    {
+      "round": 3,
+      "variant": "compact",
+      "wall_ns": 324553674,
+      "cpu_ns": 323902000
+    },
+    {
+      "round": 4,
+      "variant": "expanded",
+      "wall_ns": 546358840,
+      "cpu_ns": 411805000
+    },
+    {
+      "round": 4,
+      "variant": "compact",
+      "wall_ns": 366357602,
+      "cpu_ns": 326537000
+    },
+    {
+      "round": 4,
+      "variant": "baseline",
+      "wall_ns": 725960696,
+      "cpu_ns": 430973000
+    },
+    {
+      "round": 5,
+      "variant": "compact",
+      "wall_ns": 585905391,
+      "cpu_ns": 483172000
+    },
+    {
+      "round": 5,
+      "variant": "baseline",
+      "wall_ns": 474016258,
+      "cpu_ns": 392024000
+    },
+    {
+      "round": 5,
+      "variant": "expanded",
+      "wall_ns": 439580322,
+      "cpu_ns": 357633000
+    },
+    {
+      "round": 6,
+      "variant": "compact",
+      "wall_ns": 787330321,
+      "cpu_ns": 607229000
+    },
+    {
+      "round": 6,
+      "variant": "expanded",
+      "wall_ns": 454304052,
+      "cpu_ns": 380012000
+    },
+    {
+      "round": 6,
+      "variant": "baseline",
+      "wall_ns": 419553485,
+      "cpu_ns": 353634000
+    },
+    {
+      "round": 7,
+      "variant": "baseline",
+      "wall_ns": 429511716,
+      "cpu_ns": 340135000
+    },
+    {
+      "round": 7,
+      "variant": "expanded",
+      "wall_ns": 534326856,
+      "cpu_ns": 414362000
+    },
+    {
+      "round": 7,
+      "variant": "compact",
+      "wall_ns": 518652559,
+      "cpu_ns": 412638000
+    },
+    {
+      "round": 8,
+      "variant": "baseline",
+      "wall_ns": 537546967,
+      "cpu_ns": 427454000
+    },
+    {
+      "round": 8,
+      "variant": "compact",
+      "wall_ns": 454577019,
+      "cpu_ns": 381483000
+    },
+    {
+      "round": 8,
+      "variant": "expanded",
+      "wall_ns": 496829804,
+      "cpu_ns": 380343000
+    },
+    {
+      "round": 9,
+      "variant": "expanded",
+      "wall_ns": 560530936,
+      "cpu_ns": 426565000
+    },
+    {
+      "round": 9,
+      "variant": "baseline",
+      "wall_ns": 513666230,
+      "cpu_ns": 384788000
+    },
+    {
+      "round": 9,
+      "variant": "compact",
+      "wall_ns": 532950955,
+      "cpu_ns": 438269000
+    },
+    {
+      "round": 10,
+      "variant": "expanded",
+      "wall_ns": 468728696,
+      "cpu_ns": 373499000
+    },
+    {
+      "round": 10,
+      "variant": "compact",
+      "wall_ns": 531294528,
+      "cpu_ns": 429628000
+    },
+    {
+      "round": 10,
+      "variant": "baseline",
+      "wall_ns": 717632546,
+      "cpu_ns": 582051000
+    },
+    {
+      "round": 11,
+      "variant": "compact",
+      "wall_ns": 630817064,
+      "cpu_ns": 477222000
+    },
+    {
+      "round": 11,
+      "variant": "baseline",
+      "wall_ns": 511692043,
+      "cpu_ns": 386137000
+    },
+    {
+      "round": 11,
+      "variant": "expanded",
+      "wall_ns": 489706862,
+      "cpu_ns": 393985000
+    },
+    {
+      "round": 12,
+      "variant": "compact",
+      "wall_ns": 550712409,
+      "cpu_ns": 427530000
+    },
+    {
+      "round": 12,
+      "variant": "expanded",
+      "wall_ns": 484227391,
+      "cpu_ns": 387539000
+    },
+    {
+      "round": 12,
+      "variant": "baseline",
+      "wall_ns": 487218803,
+      "cpu_ns": 386261000
+    }
+  ]
+}

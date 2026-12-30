@@ -1,0 +1,78 @@
+Input revisions
+control d4dde4b117c8ea23e9ecba3a52adb9aa3ceeb58e
+candidate 7a079c968d579ac5fc7feb53813a05da63a5b647
+Both release builds use Blood 0.0.25 on Linux x86_64, BLOOD_THREADS=2.
+SHA-256 of measured executables
+0b90d2a2125bbd91727c3e906e99d4182099173baedaa7c0bc180baceed0b6f4  build/poll-control-bin
+db9efdc5dd4553ce09327163bb34be4d36c8ab193f480a2751d22c4eb24cb057  build/poll-shared-bin
+
+Environment
+6.18.64 x86_64
+Python 3.12.14
+CPU(s):                                  5
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+cpu.max 400000 100000
+taskset -c 1 python3 tests/chat/poll_fanout.py build/poll-shared-bin --baseline build/poll-control-bin --samples 120 --rounds 4 --readers 1,8,32
+
+Before, shared cgroup
+2026-12-27T23:30:06Z
+usage_usec 20118829832
+user_usec 18207666668
+system_usec 1911163164
+nice_usec 3803878784
+nr_periods 58463
+nr_throttled 31527
+throttled_usec 2217129723
+nr_bursts 0
+burst_usec 0
+
+After, shared cgroup
+2026-12-27T23:30:51Z
+usage_usec 20200630936
+user_usec 18271106695
+system_usec 1929524241
+nice_usec 3803878784
+nr_periods 58915
+nr_throttled 31528
+throttled_usec 2217131444
+nr_bursts 0
+burst_usec 0
+Input revisions
+control d4dde4b117c8ea23e9ecba3a52adb9aa3ceeb58e
+candidate 7a079c968d579ac5fc7feb53813a05da63a5b647
+Both release builds use Blood 0.0.25 on Linux x86_64, BLOOD_THREADS=2.
+SHA-256 of measured executables
+0b90d2a2125bbd91727c3e906e99d4182099173baedaa7c0bc180baceed0b6f4  build/poll-control-bin
+db9efdc5dd4553ce09327163bb34be4d36c8ab193f480a2751d22c4eb24cb057  build/poll-shared-bin
+
+Environment
+6.18.64 x86_64
+Python 3.12.14
+CPU(s):                                  5
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+cpu.max 400000 100000
+taskset -c 1 python3 tests/chat/poll_fanout.py build/poll-shared-bin --samples 600 --rounds 4 --readers 1,8,32
+
+Before, shared cgroup
+2026-12-27T23:31:02Z
+usage_usec 20210586046
+user_usec 18277787192
+system_usec 1932798853
+nice_usec 3803878784
+nr_periods 59026
+nr_throttled 31528
+throttled_usec 2217131444
+nr_bursts 0
+burst_usec 0
+
+After, shared cgroup
+2026-12-27T23:33:22Z
+usage_usec 20473349279
+user_usec 18481233349
+system_usec 1992115930
+nice_usec 3803878784
+nr_periods 60423
+nr_throttled 31528
+throttled_usec 2217131444
+nr_bursts 0
+burst_usec 0

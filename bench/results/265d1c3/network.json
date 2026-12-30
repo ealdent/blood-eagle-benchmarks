@@ -1,0 +1,1034 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "runs": 3,
+  "protocols": {
+    "poll-before": {
+      "procedure": "Loopback HTTP keep-alive, NDJSON POST and GET, 12 warmups, reply and broadcast per message",
+      "cases": [
+        {
+          "messages": 1,
+          "samples": 900,
+          "median_us": 355.87,
+          "p95_us": 2386.176,
+          "server_main_thread_us": 112.316,
+          "roundtrips_per_second": 1317.199,
+          "rounds": [
+            {
+              "messages": 1,
+              "server_main_thread_us": 141.6786833333333,
+              "count": 300,
+              "median_us": 355.8695,
+              "p95_us": 2386.176,
+              "roundtrips_per_second": 1281.8491004846126
+            },
+            {
+              "messages": 1,
+              "server_main_thread_us": 107.30570666666667,
+              "count": 300,
+              "median_us": 409.8665,
+              "p95_us": 2036.796,
+              "roundtrips_per_second": 1382.8752892364334
+            },
+            {
+              "messages": 1,
+              "server_main_thread_us": 112.31594666666668,
+              "count": 300,
+              "median_us": 349.8955,
+              "p95_us": 2862.48,
+              "roundtrips_per_second": 1317.1990037163364
+            }
+          ]
+        },
+        {
+          "messages": 16,
+          "samples": 900,
+          "median_us": 473.746,
+          "p95_us": 2554.091,
+          "server_main_thread_us": 162.363,
+          "roundtrips_per_second": 1250.133,
+          "rounds": [
+            {
+              "messages": 16,
+              "server_main_thread_us": 153.31304999999998,
+              "count": 300,
+              "median_us": 473.746,
+              "p95_us": 2554.091,
+              "roundtrips_per_second": 1250.1332277398578
+            },
+            {
+              "messages": 16,
+              "server_main_thread_us": 225.81504333333334,
+              "count": 300,
+              "median_us": 708.518,
+              "p95_us": 3092.877,
+              "roundtrips_per_second": 838.0110270854215
+            },
+            {
+              "messages": 16,
+              "server_main_thread_us": 162.36329666666666,
+              "count": 300,
+              "median_us": 424.447,
+              "p95_us": 2153.616,
+              "roundtrips_per_second": 1437.3232694257727
+            }
+          ]
+        },
+        {
+          "messages": 48,
+          "samples": 900,
+          "median_us": 661.203,
+          "p95_us": 2299.549,
+          "server_main_thread_us": 312.335,
+          "roundtrips_per_second": 1058.527,
+          "rounds": [
+            {
+              "messages": 48,
+              "server_main_thread_us": 254.37473333333332,
+              "count": 300,
+              "median_us": 639.8565,
+              "p95_us": 2299.549,
+              "roundtrips_per_second": 1088.3373418551066
+            },
+            {
+              "messages": 48,
+              "server_main_thread_us": 312.3348833333334,
+              "count": 300,
+              "median_us": 743.177,
+              "p95_us": 2284.535,
+              "roundtrips_per_second": 960.0913730480827
+            },
+            {
+              "messages": 48,
+              "server_main_thread_us": 335.99511,
+              "count": 300,
+              "median_us": 661.203,
+              "p95_us": 2302.392,
+              "roundtrips_per_second": 1058.5271704465397
+            }
+          ]
+        }
+      ]
+    },
+    "poll-final": {
+      "procedure": "Loopback HTTP keep-alive, NDJSON POST and GET, 12 warmups, reply and broadcast per message",
+      "cases": [
+        {
+          "messages": 1,
+          "samples": 900,
+          "median_us": 481.339,
+          "p95_us": 2514.255,
+          "server_main_thread_us": 345.069,
+          "roundtrips_per_second": 1023.657,
+          "rounds": [
+            {
+              "messages": 1,
+              "server_main_thread_us": 345.06881,
+              "count": 300,
+              "median_us": 481.3385,
+              "p95_us": 3067.983,
+              "roundtrips_per_second": 1075.44492420162
+            },
+            {
+              "messages": 1,
+              "server_main_thread_us": 160.29779000000002,
+              "count": 300,
+              "median_us": 431.864,
+              "p95_us": 2504.492,
+              "roundtrips_per_second": 986.6318715370311
+            },
+            {
+              "messages": 1,
+              "server_main_thread_us": 505.24524333333335,
+              "count": 300,
+              "median_us": 727.421,
+              "p95_us": 2514.255,
+              "roundtrips_per_second": 1023.6570872142634
+            }
+          ]
+        },
+        {
+          "messages": 16,
+          "samples": 900,
+          "median_us": 467.685,
+          "p95_us": 3096.425,
+          "server_main_thread_us": 172.649,
+          "roundtrips_per_second": 1087.093,
+          "rounds": [
+            {
+              "messages": 16,
+              "server_main_thread_us": 149.91016666666667,
+              "count": 300,
+              "median_us": 417.9905,
+              "p95_us": 1924.105,
+              "roundtrips_per_second": 1461.2808291104793
+            },
+            {
+              "messages": 16,
+              "server_main_thread_us": 172.64873666666665,
+              "count": 300,
+              "median_us": 467.6845,
+              "p95_us": 3135.558,
+              "roundtrips_per_second": 1087.0934640056396
+            },
+            {
+              "messages": 16,
+              "server_main_thread_us": 695.5917166666667,
+              "count": 300,
+              "median_us": 1013.331,
+              "p95_us": 3096.425,
+              "roundtrips_per_second": 765.5471448123066
+            }
+          ]
+        },
+        {
+          "messages": 48,
+          "samples": 900,
+          "median_us": 712.864,
+          "p95_us": 2623.682,
+          "server_main_thread_us": 280.099,
+          "roundtrips_per_second": 866.899,
+          "rounds": [
+            {
+              "messages": 48,
+              "server_main_thread_us": 314.7988833333334,
+              "count": 300,
+              "median_us": 712.864,
+              "p95_us": 3485.646,
+              "roundtrips_per_second": 828.4056589185831
+            },
+            {
+              "messages": 48,
+              "server_main_thread_us": 197.73648333333333,
+              "count": 300,
+              "median_us": 457.393,
+              "p95_us": 1806.449,
+              "roundtrips_per_second": 1482.442946391923
+            },
+            {
+              "messages": 48,
+              "server_main_thread_us": 280.09883,
+              "count": 300,
+              "median_us": 753.973,
+              "p95_us": 2623.682,
+              "roundtrips_per_second": 866.89933859626
+            }
+          ]
+        }
+      ]
+    },
+    "frames": {
+      "procedure": "Python loopback, 12 warmups, one sender, two reply frames per message",
+      "cases": [
+        {
+          "messages": 1,
+          "batch": 1,
+          "samples": 1800,
+          "median_us": 85.973,
+          "p95_us": 617.528,
+          "server_main_thread_us": 42.069,
+          "roundtrips_per_second": 5597.975,
+          "rounds": [
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 44.585786666666664,
+              "count": 300,
+              "median_us": 87.794,
+              "p95_us": 621.609,
+              "roundtrips_per_second": 5468.61590498083
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 41.849830000000004,
+              "count": 300,
+              "median_us": 83.811,
+              "p95_us": 507.38,
+              "roundtrips_per_second": 5727.334327356752
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 96.11401,
+              "count": 300,
+              "median_us": 63.264,
+              "p95_us": 526.616,
+              "roundtrips_per_second": 6926.119567402883
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 34.062129999999996,
+              "count": 300,
+              "median_us": 87.231,
+              "p95_us": 613.447,
+              "roundtrips_per_second": 5985.239203077371
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 42.28773333333333,
+              "count": 300,
+              "median_us": 93.047,
+              "p95_us": 918.821,
+              "roundtrips_per_second": 4638.820650978072
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 1,
+              "server_main_thread_us": 39.489356666666666,
+              "count": 300,
+              "median_us": 84.7155,
+              "p95_us": 1349.709,
+              "roundtrips_per_second": 3404.2002338776338
+            }
+          ]
+        },
+        {
+          "messages": 4,
+          "batch": 1,
+          "samples": 1800,
+          "median_us": 116.122,
+          "p95_us": 1147.559,
+          "server_main_thread_us": 59.115,
+          "roundtrips_per_second": 3702.142,
+          "rounds": [
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 55.43516333333333,
+              "count": 300,
+              "median_us": 117.87,
+              "p95_us": 1056.966,
+              "roundtrips_per_second": 3779.2513582723864
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 56.16077,
+              "count": 300,
+              "median_us": 100.2105,
+              "p95_us": 602.021,
+              "roundtrips_per_second": 5138.066967064323
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 413.55556333333334,
+              "count": 300,
+              "median_us": 283.6025,
+              "p95_us": 1740.2,
+              "roundtrips_per_second": 1825.8566016897657
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 62.069293333333334,
+              "count": 300,
+              "median_us": 109.8665,
+              "p95_us": 655.123,
+              "roundtrips_per_second": 4698.6836747321195
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 56.02304,
+              "count": 300,
+              "median_us": 114.3735,
+              "p95_us": 1238.153,
+              "roundtrips_per_second": 3625.03292587198
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 4,
+              "server_main_thread_us": 86.02935333333333,
+              "count": 300,
+              "median_us": 135.179,
+              "p95_us": 1648.289,
+              "roundtrips_per_second": 2485.7279856265263
+            }
+          ]
+        },
+        {
+          "messages": 16,
+          "batch": 1,
+          "samples": 1800,
+          "median_us": 269.377,
+          "p95_us": 1733.15,
+          "server_main_thread_us": 175.236,
+          "roundtrips_per_second": 1693.161,
+          "rounds": [
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 241.31394,
+              "count": 300,
+              "median_us": 402.2145,
+              "p95_us": 1935.51,
+              "roundtrips_per_second": 1550.0235536412465
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 170.56985333333333,
+              "count": 300,
+              "median_us": 253.8435,
+              "p95_us": 1473.758,
+              "roundtrips_per_second": 2035.131166849374
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 472.82788666666664,
+              "count": 300,
+              "median_us": 494.296,
+              "p95_us": 1621.292,
+              "roundtrips_per_second": 1472.4111018913636
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 178.89566333333332,
+              "count": 300,
+              "median_us": 228.128,
+              "p95_us": 1355.336,
+              "roundtrips_per_second": 2412.0665462144957
+            },
+            {
+              "turn": 0,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 162.84176333333335,
+              "count": 300,
+              "median_us": 249.288,
+              "p95_us": 1845.008,
+              "roundtrips_per_second": 1826.4388382283123
+            },
+            {
+              "turn": 3,
+              "batch": 1,
+              "messages": 16,
+              "server_main_thread_us": 171.57544666666666,
+              "count": 300,
+              "median_us": 284.9105,
+              "p95_us": 2307.907,
+              "roundtrips_per_second": 1559.8839932992792
+            }
+          ]
+        },
+        {
+          "messages": 1,
+          "batch": 8,
+          "samples": 1800,
+          "median_us": 77.268,
+          "p95_us": 668.937,
+          "server_main_thread_us": 37.341,
+          "roundtrips_per_second": 5803.323,
+          "rounds": [
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 51.66604666666667,
+              "count": 300,
+              "median_us": 75.533,
+              "p95_us": 662.066,
+              "roundtrips_per_second": 5527.220871891456
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 29.457926666666665,
+              "count": 300,
+              "median_us": 65.2285,
+              "p95_us": 450.656,
+              "roundtrips_per_second": 8100.627069541453
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 123.01284666666666,
+              "count": 300,
+              "median_us": 62.363,
+              "p95_us": 803.493,
+              "roundtrips_per_second": 5596.388777173569
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 40.73206333333333,
+              "count": 300,
+              "median_us": 81.7835,
+              "p95_us": 1162.91,
+              "roundtrips_per_second": 3886.683181788101
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 33.95065666666667,
+              "count": 300,
+              "median_us": 81.556,
+              "p95_us": 675.807,
+              "roundtrips_per_second": 6010.2577068282435
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 1,
+              "server_main_thread_us": 33.93467333333333,
+              "count": 300,
+              "median_us": 79.0035,
+              "p95_us": 548.605,
+              "roundtrips_per_second": 6052.021360004188
+            }
+          ]
+        },
+        {
+          "messages": 4,
+          "batch": 8,
+          "samples": 1800,
+          "median_us": 104.394,
+          "p95_us": 681.548,
+          "server_main_thread_us": 40.349,
+          "roundtrips_per_second": 5062.923,
+          "rounds": [
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 71.43022,
+              "count": 300,
+              "median_us": 103.9335,
+              "p95_us": 911.213,
+              "roundtrips_per_second": 4084.032953136185
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 28.917283333333334,
+              "count": 300,
+              "median_us": 77.194,
+              "p95_us": 301.049,
+              "roundtrips_per_second": 6875.192161620917
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 272.09958,
+              "count": 300,
+              "median_us": 167.992,
+              "p95_us": 1263.527,
+              "roundtrips_per_second": 2691.7174400841195
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 31.65757,
+              "count": 300,
+              "median_us": 35.446,
+              "p95_us": 520.092,
+              "roundtrips_per_second": 8827.449058777658
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 44.07046,
+              "count": 300,
+              "median_us": 111.6885,
+              "p95_us": 732.34,
+              "roundtrips_per_second": 4862.974587213292
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 4,
+              "server_main_thread_us": 36.62752666666667,
+              "count": 300,
+              "median_us": 104.854,
+              "p95_us": 630.757,
+              "roundtrips_per_second": 5262.871022100602
+            }
+          ]
+        },
+        {
+          "messages": 16,
+          "batch": 8,
+          "samples": 1800,
+          "median_us": 206.5,
+          "p95_us": 1482.18,
+          "server_main_thread_us": 118.055,
+          "roundtrips_per_second": 2131.734,
+          "rounds": [
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 94.85001,
+              "count": 300,
+              "median_us": 203.075,
+              "p95_us": 1617.423,
+              "roundtrips_per_second": 2493.5556547658234
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 89.62502333333333,
+              "count": 300,
+              "median_us": 189.0065,
+              "p95_us": 1021.999,
+              "roundtrips_per_second": 2954.7828691105155
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 478.7055766666667,
+              "count": 300,
+              "median_us": 579.474,
+              "p95_us": 2318.344,
+              "roundtrips_per_second": 1218.8881887820853
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 148.95928666666666,
+              "count": 300,
+              "median_us": 216.0155,
+              "p95_us": 2381.736,
+              "roundtrips_per_second": 1597.3276495446098
+            },
+            {
+              "turn": 1,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 51.15606333333333,
+              "count": 300,
+              "median_us": 153.0875,
+              "p95_us": 679.49,
+              "roundtrips_per_second": 3847.2883029611294
+            },
+            {
+              "turn": 2,
+              "batch": 8,
+              "messages": 16,
+              "server_main_thread_us": 141.26045000000002,
+              "count": 300,
+              "median_us": 209.925,
+              "p95_us": 1346.938,
+              "roundtrips_per_second": 1769.9114626569567
+            }
+          ]
+        }
+      ]
+    },
+    "channelwork": {
+      "procedure": "Sequential loopback, 12 warmups, two workers, direct and deferred JSON replies",
+      "cases": [
+        {
+          "operation": "direct",
+          "busy": false,
+          "samples": 1500,
+          "median_us": 106.816,
+          "p95_us": 1099.736,
+          "server_main_thread_us": 40.949,
+          "server_all_threads_us": 40.949,
+          "roundtrips_per_second": 3661.719,
+          "rounds": [
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 101.61502,
+              "count": 250,
+              "median_us": 90.7115,
+              "p95_us": 1764.586,
+              "roundtrips_per_second": 2995.1962084745696,
+              "server_all_threads_us": 101.61502
+            },
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 46.822708,
+              "count": 250,
+              "median_us": 126.5585,
+              "p95_us": 1457.976,
+              "roundtrips_per_second": 3049.3041872057124,
+              "server_all_threads_us": 46.822708
+            },
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 40.839864,
+              "count": 250,
+              "median_us": 94.376,
+              "p95_us": 1130.542,
+              "roundtrips_per_second": 4014.0676049908284,
+              "server_all_threads_us": 40.839864
+            },
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 38.877676,
+              "count": 250,
+              "median_us": 107.3415,
+              "p95_us": 800.754,
+              "roundtrips_per_second": 4243.660675398626,
+              "server_all_threads_us": 39.01908
+            },
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 40.32984,
+              "count": 250,
+              "median_us": 125.7505,
+              "p95_us": 1068.931,
+              "roundtrips_per_second": 3309.3700962167586,
+              "server_all_threads_us": 40.32984
+            },
+            {
+              "operation": "direct",
+              "busy": false,
+              "server_main_thread_us": 41.059048000000004,
+              "count": 250,
+              "median_us": 106.291,
+              "p95_us": 835.038,
+              "roundtrips_per_second": 4481.096467664578,
+              "server_all_threads_us": 41.059048000000004
+            }
+          ]
+        },
+        {
+          "operation": "lookup",
+          "busy": false,
+          "samples": 1500,
+          "median_us": 420.548,
+          "p95_us": 2249.864,
+          "server_main_thread_us": 169.014,
+          "server_all_threads_us": 296.655,
+          "roundtrips_per_second": 1393.434,
+          "rounds": [
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 228.953112,
+              "count": 250,
+              "median_us": 501.2515,
+              "p95_us": 3012.126,
+              "roundtrips_per_second": 1056.2130305635308,
+              "server_all_threads_us": 448.97956
+            },
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 234.8562,
+              "count": 250,
+              "median_us": 482.2555,
+              "p95_us": 2714.698,
+              "roundtrips_per_second": 1062.7271964621048,
+              "server_all_threads_us": 394.142008
+            },
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 168.516372,
+              "count": 250,
+              "median_us": 358.84,
+              "p95_us": 1920.842,
+              "roundtrips_per_second": 1583.5326388626374,
+              "server_all_threads_us": 304.276744
+            },
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 169.511152,
+              "count": 250,
+              "median_us": 333.6065,
+              "p95_us": 1931.575,
+              "roundtrips_per_second": 1781.3104155920466,
+              "server_all_threads_us": 276.737208
+            },
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 123.814924,
+              "count": 250,
+              "median_us": 503.5935,
+              "p95_us": 2087.371,
+              "roundtrips_per_second": 1385.2638841813005,
+              "server_all_threads_us": 289.03232
+            },
+            {
+              "operation": "lookup",
+              "busy": false,
+              "server_main_thread_us": 88.26294800000001,
+              "count": 250,
+              "median_us": 347.311,
+              "p95_us": 2412.356,
+              "roundtrips_per_second": 1401.6046747664652,
+              "server_all_threads_us": 243.539424
+            }
+          ]
+        },
+        {
+          "operation": "heartbeat",
+          "busy": true,
+          "samples": 750,
+          "median_us": 126.809,
+          "p95_us": 1247.632,
+          "server_main_thread_us": 39.543,
+          "server_all_threads_us": 40.237,
+          "roundtrips_per_second": 3465.955,
+          "rounds": [
+            {
+              "operation": "heartbeat",
+              "busy": true,
+              "server_main_thread_us": 50.027368,
+              "count": 250,
+              "median_us": 126.8095,
+              "p95_us": 1247.632,
+              "roundtrips_per_second": 3465.9549573089316,
+              "server_all_threads_us": 50.573408
+            },
+            {
+              "operation": "heartbeat",
+              "busy": true,
+              "server_main_thread_us": 29.03092,
+              "count": 250,
+              "median_us": 57.7485,
+              "p95_us": 525.595,
+              "roundtrips_per_second": 7724.9898663582935,
+              "server_all_threads_us": 29.106583999999998
+            },
+            {
+              "operation": "heartbeat",
+              "busy": true,
+              "server_main_thread_us": 39.543212,
+              "count": 250,
+              "median_us": 129.8475,
+              "p95_us": 1277.994,
+              "roundtrips_per_second": 3221.6636415889407,
+              "server_all_threads_us": 40.237216000000004
+            }
+          ]
+        },
+        {
+          "operation": "lookup",
+          "busy": true,
+          "samples": 750,
+          "median_us": 442.411,
+          "p95_us": 2232.817,
+          "server_main_thread_us": 132.025,
+          "server_all_threads_us": 270.582,
+          "roundtrips_per_second": 1330.577,
+          "rounds": [
+            {
+              "operation": "lookup",
+              "busy": true,
+              "server_main_thread_us": 118.455056,
+              "count": 250,
+              "median_us": 442.4115,
+              "p95_us": 2334.437,
+              "roundtrips_per_second": 1330.577427173346,
+              "server_all_threads_us": 268.919468
+            },
+            {
+              "operation": "lookup",
+              "busy": true,
+              "server_main_thread_us": 267.05900799999995,
+              "count": 250,
+              "median_us": 536.779,
+              "p95_us": 2063.004,
+              "roundtrips_per_second": 1274.1858763906266,
+              "server_all_threads_us": 481.600052
+            },
+            {
+              "operation": "lookup",
+              "busy": true,
+              "server_main_thread_us": 132.024792,
+              "count": 250,
+              "median_us": 355.793,
+              "p95_us": 2232.817,
+              "roundtrips_per_second": 1581.9752123594483,
+              "server_all_threads_us": 270.582252
+            }
+          ]
+        }
+      ]
+    },
+    "h2": [
+      {
+        "node": "v24.22.3",
+        "streams": 2,
+        "workers": 2,
+        "delay_ms": 20,
+        "rows": [
+          {
+            "tls": false,
+            "elapsed_ms": 2138,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.055,
+              "p95": 22.869,
+              "p99": 23.337
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 0.919,
+              "p95": 2.733,
+              "p99": 4.153
+            }
+          },
+          {
+            "tls": true,
+            "elapsed_ms": 2156,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.271,
+              "p95": 23.415,
+              "p99": 24.333
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 1.096,
+              "p95": 3.631,
+              "p99": 4.652
+            }
+          }
+        ]
+      },
+      {
+        "node": "v24.22.3",
+        "streams": 2,
+        "workers": 2,
+        "delay_ms": 20,
+        "rows": [
+          {
+            "tls": false,
+            "elapsed_ms": 2178,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.069,
+              "p95": 22.594,
+              "p99": 23.796
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 0.99,
+              "p95": 2.442,
+              "p99": 4.64
+            }
+          },
+          {
+            "tls": true,
+            "elapsed_ms": 2234,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.321,
+              "p95": 23.945,
+              "p99": 28.813
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 1.14,
+              "p95": 3.936,
+              "p99": 7.452
+            }
+          }
+        ]
+      },
+      {
+        "node": "v24.22.3",
+        "streams": 2,
+        "workers": 2,
+        "delay_ms": 20,
+        "rows": [
+          {
+            "tls": false,
+            "elapsed_ms": 2147,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.068,
+              "p95": 22.84,
+              "p99": 24.848
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 1.012,
+              "p95": 3.071,
+              "p99": 4.701
+            }
+          },
+          {
+            "tls": true,
+            "elapsed_ms": 2128,
+            "fast_first": 100,
+            "delayed_ms": {
+              "count": 100,
+              "p50": 21.044,
+              "p95": 22.359,
+              "p99": 23.442
+            },
+            "fast_ms": {
+              "count": 100,
+              "p50": 0.876,
+              "p95": 2.902,
+              "p99": 4.709
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "executables": {
+    "poll-before": "d64ec88b56bbce4e618b33fd3ba2350089badde464f1672225e3e857632c23c1",
+    "poll-final": "cea5cd3deeb84019f0cdeba78253e46c983ec11f46a1743436bd09391ae32624",
+    "worker-release": "4ff6f699b31eb43230b34370c0aca139815189eb9667fe2b0f81de2eae3ed0b0",
+    "multiplex-release": "56c9f0c4fc53aeb1e13d5bbf609e64319bece89fe71ca11d348d2b5a15792e0d"
+  },
+  "date": "2026-12-26T21:37:32.336383+00:00",
+  "writes": [
+    {
+      "batch": 1,
+      "bursts": 32,
+      "messages_per_burst": 4,
+      "sendto_including_startup_and_join": 260
+    },
+    {
+      "batch": 8,
+      "bursts": 32,
+      "messages_per_burst": 4,
+      "sendto_including_startup_and_join": 35
+    }
+  ]
+}

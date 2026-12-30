@@ -1,0 +1,23 @@
+[
+  {
+    "burst": 8,
+    "time_s": 12.23557,
+    "affinity": [
+      1
+    ],
+    "cpu_max": "400000 100000",
+    "cpu1_ticks": 1208,
+    "cpu1_steal_ticks": 163,
+    "cgroup_deltas": {
+      "usage_usec": 48981404,
+      "user_usec": 41589045,
+      "system_usec": 7392360,
+      "nice_usec": 13055923,
+      "nr_periods": 122,
+      "nr_throttled": 122,
+      "throttled_usec": 10844124,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    }
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "postgres": {
+    "version": "PostgreSQL 17.12 (Debian 17.12-0+deb13u1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "started": "2026-12-29T16:05:43.996467-05:00",
+    "system_identifier": "7724835161389121577",
+    "settings": {
+      "checkpoint_timeout": "1800",
+      "default_transaction_isolation": "read committed",
+      "fsync": "on",
+      "full_page_writes": "on",
+      "jit": "on",
+      "max_connections": "100",
+      "max_wal_size": "2048",
+      "shared_buffers": "16384",
+      "synchronous_commit": "on",
+      "track_io_timing": "off",
+      "wal_sync_method": "fdatasync"
+    }
+  },
+  "cpus": {
+    "server": [
+      2,
+      4
+    ],
+    "db": [
+      0,
+      1
+    ],
+    "driver": [
+      3
+    ]
+  },
+  "samples": [
+    {
+      "round": 1,
+      "server": "eagle",
+      "blocked": 8,
+      "read_before_release": false,
+      "other_write_before_release": false,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    },
+    {
+      "round": 1,
+      "server": "phoenix",
+      "blocked": 8,
+      "read_before_release": false,
+      "other_write_before_release": false,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    },
+    {
+      "round": 1,
+      "server": "cap4",
+      "blocked": 4,
+      "read_before_release": true,
+      "other_write_before_release": true,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    },
+    {
+      "round": 2,
+      "server": "cap4",
+      "blocked": 4,
+      "read_before_release": true,
+      "other_write_before_release": true,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    },
+    {
+      "round": 2,
+      "server": "phoenix",
+      "blocked": 8,
+      "read_before_release": false,
+      "other_write_before_release": false,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    },
+    {
+      "round": 2,
+      "server": "eagle",
+      "blocked": 8,
+      "read_before_release": false,
+      "other_write_before_release": false,
+      "versions": {
+        "42": 16,
+        "1001": 1
+      }
+    }
+  ],
+  "sha256": {
+    "bench/compare/postgres/contention/blocked.py": "eb1df2073a4a9d0d3695fc39897ddef507a5e0ae2910e4f829c11b97e886eba8",
+    "build/pg-eagle": "1ca3799758aac1c11ea212bc76d7d6c7101627679921ec5dcb04507701dd9039",
+    "bench/compare/postgres/phoenix/_build/prod/rel/comparison/bin/comparison": "a94096f3dda0c45b76e10903c755a4cc1f362bb7889e1abcc5c2905a9377dece",
+    "build/pg-keyed": "63bdc63581a59e3dca3a7797c193c959a3b8afbed88b6f313648eca5763f91b1"
+  }
+}

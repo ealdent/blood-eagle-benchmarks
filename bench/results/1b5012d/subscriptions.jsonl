@@ -1,0 +1,6 @@
+{"receivers": 0, "payload_bytes": 32, "samples": 300, "request_to_ack": {"median_us": 155.63, "p95_us": 500.4, "p99_us": 1887.5}, "request_to_socket": {"median_us": 164.86, "p95_us": 513.7, "p99_us": 1943.63}}
+{"receivers": 1, "payload_bytes": 32, "samples": 300, "request_to_ack": {"median_us": 152.25, "p95_us": 469.68, "p99_us": 715.29}, "request_to_socket": {"median_us": 163.94, "p95_us": 492.85, "p99_us": 777.09}}
+{"receivers": 2, "payload_bytes": 32, "samples": 300, "request_to_ack": {"median_us": 130.37, "p95_us": 278.86, "p99_us": 517.79}, "request_to_socket": {"median_us": 139.87, "p95_us": 311.41, "p99_us": 532.37}}
+{"receivers": 0, "payload_bytes": 1024, "samples": 300, "request_to_ack": {"median_us": 287.95, "p95_us": 629.79, "p99_us": 862.83}, "request_to_socket": {"median_us": 311.54, "p95_us": 676.43, "p99_us": 896.56}}
+{"receivers": 1, "payload_bytes": 1024, "samples": 300, "request_to_ack": {"median_us": 181.24, "p95_us": 537.85, "p99_us": 816.36}, "request_to_socket": {"median_us": 197.44, "p95_us": 564.46, "p99_us": 892.37}}
+{"receivers": 2, "payload_bytes": 1024, "samples": 300, "request_to_ack": {"median_us": 122.07, "p95_us": 269.27, "p99_us": 438.75}, "request_to_socket": {"median_us": 132.16, "p95_us": 299.86, "p99_us": 450.36}}

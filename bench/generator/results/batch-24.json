@@ -1,0 +1,48 @@
+{
+  "platform": "Linux",
+  "machine": "x86_64",
+  "cli": "eagle-batch",
+  "resources": 16,
+  "layout": "split, typed, UUIDv7",
+  "files": 235,
+  "bytes": 934952,
+  "excluded": "one warmup pair, input construction, output comparison, deletion, builds",
+  "samples_ms": [
+    {
+      "individual": 310.614588,
+      "batch": 64.417359
+    },
+    {
+      "batch": 64.110177,
+      "individual": 260.039717
+    },
+    {
+      "individual": 256.543694,
+      "batch": 64.083678
+    },
+    {
+      "batch": 64.451091,
+      "individual": 306.867931
+    },
+    {
+      "individual": 271.077787,
+      "batch": 63.979643
+    },
+    {
+      "batch": 116.361833,
+      "individual": 519.873993
+    },
+    {
+      "individual": 276.640131,
+      "batch": 114.944636
+    },
+    {
+      "batch": 64.137397,
+      "individual": 277.290541
+    }
+  ],
+  "median_ms": {
+    "individual": 276.965336,
+    "batch": 64.277378
+  }
+}

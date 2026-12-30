@@ -1,0 +1,223 @@
+{
+  "sha256": {
+    "before": "cdf2055e7d2d7745576b401807c3fe3819d93db42ae55d7b7457f2b922348c36",
+    "after": "9f270148bbec7ad4915f9415a1b7946809c39d21ea609c24acb71ea725aca35d",
+    "indexed": "426b188a7a6cbeafc326005cc5f48bd56b4c702523c0d55819e3397f0a9578a8"
+  },
+  "cpus": [
+    0
+  ],
+  "nice": 8,
+  "checksums": {
+    "replay.bench_selection_three": 352321536,
+    "replay.bench_selection_validated": 352321536,
+    "replay.bench_selection_declined": 172032,
+    "replay.bench_selection_invalid": 57344
+  },
+  "rounds": [
+    {
+      "before": {
+        "user_us": 1139643,
+        "system_us": 10975,
+        "elapsed_ns": 1463027174
+      },
+      "after": {
+        "user_us": 1240185,
+        "system_us": 35219,
+        "elapsed_ns": 1755128550
+      },
+      "indexed": {
+        "user_us": 1163125,
+        "system_us": 18064,
+        "elapsed_ns": 1553868635
+      }
+    },
+    {
+      "before": {
+        "user_us": 1202533,
+        "system_us": 45427,
+        "elapsed_ns": 1697644064
+      },
+      "indexed": {
+        "user_us": 1109965,
+        "system_us": 30661,
+        "elapsed_ns": 1450508065
+      },
+      "after": {
+        "user_us": 1073468,
+        "system_us": 22556,
+        "elapsed_ns": 1394354691
+      }
+    },
+    {
+      "after": {
+        "user_us": 1202618,
+        "system_us": 4330,
+        "elapsed_ns": 1602811578
+      },
+      "before": {
+        "user_us": 1098636,
+        "system_us": 4907,
+        "elapsed_ns": 1365539690
+      },
+      "indexed": {
+        "user_us": 1017210,
+        "system_us": 18284,
+        "elapsed_ns": 1366562637
+      }
+    },
+    {
+      "after": {
+        "user_us": 1167118,
+        "system_us": 4113,
+        "elapsed_ns": 1518462752
+      },
+      "indexed": {
+        "user_us": 1100885,
+        "system_us": 8372,
+        "elapsed_ns": 1400109192
+      },
+      "before": {
+        "user_us": 1093242,
+        "system_us": 8430,
+        "elapsed_ns": 1387016056
+      }
+    },
+    {
+      "indexed": {
+        "user_us": 1146683,
+        "system_us": 3025,
+        "elapsed_ns": 1494501255
+      },
+      "before": {
+        "user_us": 1152271,
+        "system_us": 0,
+        "elapsed_ns": 1470052975
+      },
+      "after": {
+        "user_us": 1120274,
+        "system_us": 24064,
+        "elapsed_ns": 1607654819
+      }
+    },
+    {
+      "indexed": {
+        "user_us": 1120216,
+        "system_us": 1405,
+        "elapsed_ns": 1378327122
+      },
+      "after": {
+        "user_us": 1120707,
+        "system_us": 26192,
+        "elapsed_ns": 1611994886
+      },
+      "before": {
+        "user_us": 1135205,
+        "system_us": 5394,
+        "elapsed_ns": 1409526927
+      }
+    },
+    {
+      "indexed": {
+        "user_us": 1086861,
+        "system_us": 0,
+        "elapsed_ns": 1332492774
+      },
+      "after": {
+        "user_us": 1208888,
+        "system_us": 23060,
+        "elapsed_ns": 1683250036
+      },
+      "before": {
+        "user_us": 1211674,
+        "system_us": 41246,
+        "elapsed_ns": 1791434256
+      }
+    },
+    {
+      "indexed": {
+        "user_us": 1126115,
+        "system_us": 2702,
+        "elapsed_ns": 1518649164
+      },
+      "before": {
+        "user_us": 1081169,
+        "system_us": 6812,
+        "elapsed_ns": 1376349039
+      },
+      "after": {
+        "user_us": 1141654,
+        "system_us": 13706,
+        "elapsed_ns": 1431877083
+      }
+    },
+    {
+      "after": {
+        "user_us": 1189343,
+        "system_us": 17486,
+        "elapsed_ns": 1744175707
+      },
+      "indexed": {
+        "user_us": 1088931,
+        "system_us": 5836,
+        "elapsed_ns": 1348535749
+      },
+      "before": {
+        "user_us": 1140508,
+        "system_us": 35936,
+        "elapsed_ns": 1773871994
+      }
+    },
+    {
+      "after": {
+        "user_us": 1174424,
+        "system_us": 34693,
+        "elapsed_ns": 1680850497
+      },
+      "before": {
+        "user_us": 1081859,
+        "system_us": 53988,
+        "elapsed_ns": 1635183611
+      },
+      "indexed": {
+        "user_us": 1059053,
+        "system_us": 27069,
+        "elapsed_ns": 1893982550
+      }
+    },
+    {
+      "before": {
+        "user_us": 1085100,
+        "system_us": 10451,
+        "elapsed_ns": 1390800187
+      },
+      "indexed": {
+        "user_us": 1162681,
+        "system_us": 57259,
+        "elapsed_ns": 1594370064
+      },
+      "after": {
+        "user_us": 1123400,
+        "system_us": 76722,
+        "elapsed_ns": 1525952780
+      }
+    },
+    {
+      "before": {
+        "user_us": 1093181,
+        "system_us": 64258,
+        "elapsed_ns": 1487946011
+      },
+      "after": {
+        "user_us": 1085109,
+        "system_us": 80282,
+        "elapsed_ns": 1596072275
+      },
+      "indexed": {
+        "user_us": 1118609,
+        "system_us": 28097,
+        "elapsed_ns": 1493856021
+      }
+    }
+  ]
+}

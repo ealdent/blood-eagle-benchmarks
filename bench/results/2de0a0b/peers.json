@@ -1,0 +1,51 @@
+{
+  "samples_per_case": 300,
+  "warmup_per_case": 100,
+  "clock": "Python perf_counter_ns including masking, loopback sockets and observer JSON decoding",
+  "cases": [
+    {
+      "body_bytes": 32,
+      "processes": 1,
+      "median_us": 67.61,
+      "p95_us": 519.19,
+      "p99_us": 1778.9
+    },
+    {
+      "body_bytes": 32,
+      "processes": 2,
+      "median_us": 232.68,
+      "p95_us": 1609.65,
+      "p99_us": 2947.06
+    },
+    {
+      "body_bytes": 32,
+      "processes": 2,
+      "security": "TLS 1.3",
+      "median_us": 172.95,
+      "p95_us": 1864.56,
+      "p99_us": 2559.12
+    },
+    {
+      "body_bytes": 1024,
+      "processes": 1,
+      "median_us": 143.03,
+      "p95_us": 942.92,
+      "p99_us": 2582.79
+    },
+    {
+      "body_bytes": 1024,
+      "processes": 2,
+      "median_us": 193.39,
+      "p95_us": 1620.69,
+      "p99_us": 2454.78
+    },
+    {
+      "body_bytes": 1024,
+      "processes": 2,
+      "security": "TLS 1.3",
+      "median_us": 207.94,
+      "p95_us": 1532.54,
+      "p99_us": 2935.03
+    }
+  ]
+}

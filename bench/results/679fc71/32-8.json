@@ -1,0 +1,828 @@
+{
+  "waiting": 128,
+  "delay_ms": 600,
+  "limit_ms": 300,
+  "rounds": 24,
+  "modes": {
+    "serve": {
+      "medians": {
+        "before": {
+          "drain_ms": 6.057396,
+          "unrelated_ms": 2.5522455,
+          "slow_ms": 636.6484760000001,
+          "follow_ms": 2.785755,
+          "unread_when_sent": 96.0,
+          "server_cpu_ms": 30.054499999999997
+        },
+        "after": {
+          "drain_ms": 7.1367775,
+          "unrelated_ms": 3.4145835,
+          "slow_ms": 636.240916,
+          "follow_ms": 0.900536,
+          "unread_when_sent": 120.0,
+          "server_cpu_ms": 33.8515
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "drain_ms": 29.059281,
+            "unrelated_ms": 2.92962,
+            "slow_ms": 635.556656,
+            "follow_ms": 0.43411,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 67.894
+          },
+          {
+            "drain_ms": 7.03804,
+            "unrelated_ms": 3.123503,
+            "slow_ms": 642.637739,
+            "follow_ms": 2.740656,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 35.382
+          },
+          {
+            "drain_ms": 3.891188,
+            "unrelated_ms": 3.196954,
+            "slow_ms": 628.177592,
+            "follow_ms": 3.857984,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 26.8
+          },
+          {
+            "drain_ms": 2.599989,
+            "unrelated_ms": 0.708319,
+            "slow_ms": 630.132012,
+            "follow_ms": 0.441433,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 30.889
+          },
+          {
+            "drain_ms": 0.516071,
+            "unrelated_ms": 2.455093,
+            "slow_ms": 646.510364,
+            "follow_ms": 0.492777,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 22.912
+          },
+          {
+            "drain_ms": 5.470057,
+            "unrelated_ms": 4.193907,
+            "slow_ms": 619.463254,
+            "follow_ms": 0.973735,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 29.22
+          },
+          {
+            "drain_ms": 0.682188,
+            "unrelated_ms": 5.915278,
+            "slow_ms": 625.768231,
+            "follow_ms": 0.645532,
+            "unread_when_sent": 30,
+            "server_cpu_ms": 21.774
+          },
+          {
+            "drain_ms": 4.779368,
+            "unrelated_ms": 0.785267,
+            "slow_ms": 644.180719,
+            "follow_ms": 2.830854,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 27.799
+          },
+          {
+            "drain_ms": 2.115218,
+            "unrelated_ms": 2.41282,
+            "slow_ms": 625.729162,
+            "follow_ms": 0.876795,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 25.108
+          },
+          {
+            "drain_ms": 7.056133,
+            "unrelated_ms": 0.659037,
+            "slow_ms": 629.549585,
+            "follow_ms": 3.718202,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 36.083
+          },
+          {
+            "drain_ms": 27.210396,
+            "unrelated_ms": 2.649398,
+            "slow_ms": 654.453138,
+            "follow_ms": 26.882362,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 69.567
+          },
+          {
+            "drain_ms": 11.892818,
+            "unrelated_ms": 2.237135,
+            "slow_ms": 640.905434,
+            "follow_ms": 0.529887,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 27.1
+          },
+          {
+            "drain_ms": 19.948344,
+            "unrelated_ms": 0.93831,
+            "slow_ms": 662.408822,
+            "follow_ms": 9.987045,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 67.205
+          },
+          {
+            "drain_ms": 31.854205,
+            "unrelated_ms": 0.758577,
+            "slow_ms": 636.05555,
+            "follow_ms": 31.83416,
+            "unread_when_sent": 33,
+            "server_cpu_ms": 27.388
+          },
+          {
+            "drain_ms": 4.265568,
+            "unrelated_ms": 3.761856,
+            "slow_ms": 616.182938,
+            "follow_ms": 3.203053,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 41.962
+          },
+          {
+            "drain_ms": 5.409867,
+            "unrelated_ms": 0.843309,
+            "slow_ms": 699.898062,
+            "follow_ms": 5.387982,
+            "unread_when_sent": 115,
+            "server_cpu_ms": 75.774
+          },
+          {
+            "drain_ms": 10.565874,
+            "unrelated_ms": 2.947165,
+            "slow_ms": 629.012386,
+            "follow_ms": 2.715632,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 36.27
+          },
+          {
+            "drain_ms": 6.644735,
+            "unrelated_ms": 1.150822,
+            "slow_ms": 641.337267,
+            "follow_ms": 0.987235,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 28.471
+          },
+          {
+            "drain_ms": 3.832515,
+            "unrelated_ms": 40.088808,
+            "slow_ms": 647.27354,
+            "follow_ms": 1.367893,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 53.1
+          },
+          {
+            "drain_ms": 7.889879,
+            "unrelated_ms": 5.207464,
+            "slow_ms": 630.52827,
+            "follow_ms": 5.749082,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 29.086
+          },
+          {
+            "drain_ms": 13.06635,
+            "unrelated_ms": 2.327618,
+            "slow_ms": 660.864172,
+            "follow_ms": 9.795459,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 50.924
+          },
+          {
+            "drain_ms": 8.353963,
+            "unrelated_ms": 9.226608,
+            "slow_ms": 638.960428,
+            "follow_ms": 3.370953,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 33.034
+          },
+          {
+            "drain_ms": 3.509519,
+            "unrelated_ms": 0.806839,
+            "slow_ms": 637.241402,
+            "follow_ms": 3.482156,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 21.571
+          },
+          {
+            "drain_ms": 1.131521,
+            "unrelated_ms": 18.227855,
+            "slow_ms": 631.659489,
+            "follow_ms": 1.100951,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 26.024
+          }
+        ],
+        "after": [
+          {
+            "drain_ms": 8.282074,
+            "unrelated_ms": 1.808136,
+            "slow_ms": 638.482521,
+            "follow_ms": 0.583865,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 30.445
+          },
+          {
+            "drain_ms": 11.149138,
+            "unrelated_ms": 1.411015,
+            "slow_ms": 625.757239,
+            "follow_ms": 0.787983,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 31.089
+          },
+          {
+            "drain_ms": 5.68767,
+            "unrelated_ms": 32.577411,
+            "slow_ms": 631.565069,
+            "follow_ms": 0.684688,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 30.993
+          },
+          {
+            "drain_ms": 9.717062,
+            "unrelated_ms": 5.18814,
+            "slow_ms": 640.990757,
+            "follow_ms": 7.498512,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 38.988
+          },
+          {
+            "drain_ms": 7.253458,
+            "unrelated_ms": 0.677808,
+            "slow_ms": 629.478122,
+            "follow_ms": 0.751645,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 26.283
+          },
+          {
+            "drain_ms": 5.09437,
+            "unrelated_ms": 0.699934,
+            "slow_ms": 628.486826,
+            "follow_ms": 1.013089,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 25.371
+          },
+          {
+            "drain_ms": 13.855143,
+            "unrelated_ms": 4.236889,
+            "slow_ms": 632.489882,
+            "follow_ms": 4.660232,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 36.595
+          },
+          {
+            "drain_ms": 6.794406,
+            "unrelated_ms": 6.126945,
+            "slow_ms": 628.726627,
+            "follow_ms": 2.430289,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 29.475
+          },
+          {
+            "drain_ms": 9.962298,
+            "unrelated_ms": 14.280637,
+            "slow_ms": 696.315841,
+            "follow_ms": 9.328826,
+            "unread_when_sent": 102,
+            "server_cpu_ms": 63.219
+          },
+          {
+            "drain_ms": 5.510627,
+            "unrelated_ms": 3.623265,
+            "slow_ms": 660.339953,
+            "follow_ms": 0.736252,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 33.396
+          },
+          {
+            "drain_ms": 4.959555,
+            "unrelated_ms": 2.452146,
+            "slow_ms": 620.504319,
+            "follow_ms": 0.362485,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 33.773
+          },
+          {
+            "drain_ms": 5.41916,
+            "unrelated_ms": 5.971337,
+            "slow_ms": 615.202586,
+            "follow_ms": 0.61291,
+            "unread_when_sent": 75,
+            "server_cpu_ms": 46.826
+          },
+          {
+            "drain_ms": 5.07927,
+            "unrelated_ms": 0.893832,
+            "slow_ms": 636.918236,
+            "follow_ms": 0.408894,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 33.628
+          },
+          {
+            "drain_ms": 12.84815,
+            "unrelated_ms": 0.709555,
+            "slow_ms": 610.997518,
+            "follow_ms": 5.463592,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 33.93
+          },
+          {
+            "drain_ms": 7.020097,
+            "unrelated_ms": 4.365136,
+            "slow_ms": 641.217216,
+            "follow_ms": 3.427872,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 37.446
+          },
+          {
+            "drain_ms": 19.410503,
+            "unrelated_ms": 3.347995,
+            "slow_ms": 645.538116,
+            "follow_ms": 5.140159,
+            "unread_when_sent": 86,
+            "server_cpu_ms": 36.695
+          },
+          {
+            "drain_ms": 1.307065,
+            "unrelated_ms": 1.445651,
+            "slow_ms": 640.684969,
+            "follow_ms": 0.580828,
+            "unread_when_sent": 39,
+            "server_cpu_ms": 57.226
+          },
+          {
+            "drain_ms": 13.700068,
+            "unrelated_ms": 3.765701,
+            "slow_ms": 622.298074,
+            "follow_ms": 2.700382,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 35.983
+          },
+          {
+            "drain_ms": 8.541639,
+            "unrelated_ms": 18.605721,
+            "slow_ms": 662.328974,
+            "follow_ms": 8.259868,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 43.344
+          },
+          {
+            "drain_ms": 6.490854,
+            "unrelated_ms": 2.475364,
+            "slow_ms": 636.426934,
+            "follow_ms": 0.517832,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 33.067
+          },
+          {
+            "drain_ms": 27.058784,
+            "unrelated_ms": 3.481172,
+            "slow_ms": 659.757678,
+            "follow_ms": 26.622543,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 66.433
+          },
+          {
+            "drain_ms": 4.109629,
+            "unrelated_ms": 2.327816,
+            "slow_ms": 626.271787,
+            "follow_ms": 0.728276,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 28.119
+          },
+          {
+            "drain_ms": 6.080355,
+            "unrelated_ms": 0.894282,
+            "slow_ms": 649.920276,
+            "follow_ms": 0.778058,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 26.077
+          },
+          {
+            "drain_ms": 16.945871,
+            "unrelated_ms": 3.644967,
+            "slow_ms": 636.054898,
+            "follow_ms": 3.12181,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 63.373
+          }
+        ]
+      }
+    },
+    "linked": {
+      "medians": {
+        "before": {
+          "drain_ms": 5.553599,
+          "unrelated_ms": 3.9948585000000003,
+          "slow_ms": 634.1834915,
+          "follow_ms": 2.9504175,
+          "unread_when_sent": 96.0,
+          "server_cpu_ms": 31.3215
+        },
+        "after": {
+          "drain_ms": 8.6689655,
+          "unrelated_ms": 3.8501054999999997,
+          "slow_ms": 634.554423,
+          "follow_ms": 2.3469094999999998,
+          "unread_when_sent": 120.0,
+          "server_cpu_ms": 36.111999999999995
+        }
+      },
+      "samples": {
+        "before": [
+          {
+            "drain_ms": 5.767721,
+            "unrelated_ms": 4.588267,
+            "slow_ms": 633.084405,
+            "follow_ms": 2.467148,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 40.209
+          },
+          {
+            "drain_ms": 7.339627,
+            "unrelated_ms": 0.785288,
+            "slow_ms": 631.219234,
+            "follow_ms": 2.616685,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 32.879
+          },
+          {
+            "drain_ms": 6.389607,
+            "unrelated_ms": 3.544386,
+            "slow_ms": 633.915098,
+            "follow_ms": 2.578526,
+            "unread_when_sent": 84,
+            "server_cpu_ms": 31.896
+          },
+          {
+            "drain_ms": 5.454108,
+            "unrelated_ms": 0.96808,
+            "slow_ms": 618.615577,
+            "follow_ms": 4.872019,
+            "unread_when_sent": 63,
+            "server_cpu_ms": 31.484
+          },
+          {
+            "drain_ms": 5.607486,
+            "unrelated_ms": 1.655503,
+            "slow_ms": 633.194176,
+            "follow_ms": 4.521458,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 25.099
+          },
+          {
+            "drain_ms": 0.0,
+            "unrelated_ms": 3.314473,
+            "slow_ms": 833.470016,
+            "follow_ms": 0.55826,
+            "unread_when_sent": 0,
+            "server_cpu_ms": 23.303
+          },
+          {
+            "drain_ms": 5.309264,
+            "unrelated_ms": 5.81277,
+            "slow_ms": 681.339859,
+            "follow_ms": 5.253554,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 30.532
+          },
+          {
+            "drain_ms": 8.280251,
+            "unrelated_ms": 3.858476,
+            "slow_ms": 662.688475,
+            "follow_ms": 3.58169,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 38.294
+          },
+          {
+            "drain_ms": 5.499712,
+            "unrelated_ms": 1.611059,
+            "slow_ms": 645.378517,
+            "follow_ms": 2.286791,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 23.911
+          },
+          {
+            "drain_ms": 0.0,
+            "unrelated_ms": 14.75388,
+            "slow_ms": 647.480535,
+            "follow_ms": 0.325852,
+            "unread_when_sent": 0,
+            "server_cpu_ms": 22.378
+          },
+          {
+            "drain_ms": 4.697542,
+            "unrelated_ms": 6.211212,
+            "slow_ms": 625.038491,
+            "follow_ms": 1.48585,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 31.616
+          },
+          {
+            "drain_ms": 4.981303,
+            "unrelated_ms": 4.131241,
+            "slow_ms": 633.103451,
+            "follow_ms": 1.341733,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 31.136
+          },
+          {
+            "drain_ms": 24.159207,
+            "unrelated_ms": 2.428488,
+            "slow_ms": 648.550984,
+            "follow_ms": 4.127075,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 27.26
+          },
+          {
+            "drain_ms": 5.061916,
+            "unrelated_ms": 6.87314,
+            "slow_ms": 628.245321,
+            "follow_ms": 5.037749,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 29.701
+          },
+          {
+            "drain_ms": 0.0,
+            "unrelated_ms": 3.714025,
+            "slow_ms": 640.546506,
+            "follow_ms": 0.305687,
+            "unread_when_sent": 0,
+            "server_cpu_ms": 22.082
+          },
+          {
+            "drain_ms": 5.907374,
+            "unrelated_ms": 7.983866,
+            "slow_ms": 641.968958,
+            "follow_ms": 5.89405,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 40.904
+          },
+          {
+            "drain_ms": 7.647204,
+            "unrelated_ms": 5.914766,
+            "slow_ms": 644.510589,
+            "follow_ms": 0.639792,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 24.262
+          },
+          {
+            "drain_ms": 0.0,
+            "unrelated_ms": 14.49586,
+            "slow_ms": 634.451885,
+            "follow_ms": 1.40761,
+            "unread_when_sent": 0,
+            "server_cpu_ms": 25.027
+          },
+          {
+            "drain_ms": 4.242323,
+            "unrelated_ms": 3.132137,
+            "slow_ms": 657.67237,
+            "follow_ms": 3.28415,
+            "unread_when_sent": 97,
+            "server_cpu_ms": 33.316
+          },
+          {
+            "drain_ms": 8.886717,
+            "unrelated_ms": 4.717675,
+            "slow_ms": 629.575348,
+            "follow_ms": 8.694249,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 38.534
+          },
+          {
+            "drain_ms": 2.098221,
+            "unrelated_ms": 2.696685,
+            "slow_ms": 628.450053,
+            "follow_ms": 0.940699,
+            "unread_when_sent": 96,
+            "server_cpu_ms": 31.159
+          },
+          {
+            "drain_ms": 8.884573,
+            "unrelated_ms": 5.754441,
+            "slow_ms": 625.566897,
+            "follow_ms": 5.803062,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 39.213
+          },
+          {
+            "drain_ms": 8.817201,
+            "unrelated_ms": 1.015526,
+            "slow_ms": 632.047625,
+            "follow_ms": 8.302838,
+            "unread_when_sent": 95,
+            "server_cpu_ms": 73.175
+          },
+          {
+            "drain_ms": 41.263794,
+            "unrelated_ms": 5.757495,
+            "slow_ms": 691.550957,
+            "follow_ms": 37.085796,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 82.149
+          }
+        ],
+        "after": [
+          {
+            "drain_ms": 24.131975,
+            "unrelated_ms": 1.590681,
+            "slow_ms": 654.253112,
+            "follow_ms": 22.225636,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 52.8
+          },
+          {
+            "drain_ms": 5.531674,
+            "unrelated_ms": 6.629484,
+            "slow_ms": 643.826786,
+            "follow_ms": 0.524084,
+            "unread_when_sent": 84,
+            "server_cpu_ms": 30.339
+          },
+          {
+            "drain_ms": 7.833373,
+            "unrelated_ms": 5.210408,
+            "slow_ms": 634.450039,
+            "follow_ms": 3.173375,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 34.219
+          },
+          {
+            "drain_ms": 9.578166,
+            "unrelated_ms": 2.634311,
+            "slow_ms": 633.088697,
+            "follow_ms": 0.700886,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 30.331
+          },
+          {
+            "drain_ms": 13.131291,
+            "unrelated_ms": 0.641576,
+            "slow_ms": 622.654212,
+            "follow_ms": 3.14033,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 34.994
+          },
+          {
+            "drain_ms": 12.140826,
+            "unrelated_ms": 3.406242,
+            "slow_ms": 639.599896,
+            "follow_ms": 6.729882,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 38.159
+          },
+          {
+            "drain_ms": 13.364723,
+            "unrelated_ms": 8.520933,
+            "slow_ms": 676.992446,
+            "follow_ms": 8.803899,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 37.266
+          },
+          {
+            "drain_ms": 7.450511,
+            "unrelated_ms": 1.23738,
+            "slow_ms": 624.360049,
+            "follow_ms": 1.087227,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 33.419
+          },
+          {
+            "drain_ms": 10.198548,
+            "unrelated_ms": 4.462946,
+            "slow_ms": 629.07004,
+            "follow_ms": 0.462276,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 41.149
+          },
+          {
+            "drain_ms": 9.977581,
+            "unrelated_ms": 0.778851,
+            "slow_ms": 620.787387,
+            "follow_ms": 3.434701,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 35.555
+          },
+          {
+            "drain_ms": 7.739349,
+            "unrelated_ms": 1.258513,
+            "slow_ms": 635.330112,
+            "follow_ms": 1.283961,
+            "unread_when_sent": 128,
+            "server_cpu_ms": 21.97
+          },
+          {
+            "drain_ms": 5.886888,
+            "unrelated_ms": 2.701852,
+            "slow_ms": 627.486617,
+            "follow_ms": 0.583886,
+            "unread_when_sent": 93,
+            "server_cpu_ms": 51.746
+          },
+          {
+            "drain_ms": 7.4648,
+            "unrelated_ms": 37.852799,
+            "slow_ms": 626.90118,
+            "follow_ms": 0.586933,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 36.86
+          },
+          {
+            "drain_ms": 8.118849,
+            "unrelated_ms": 4.680624,
+            "slow_ms": 634.658807,
+            "follow_ms": 0.817998,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 40.217
+          },
+          {
+            "drain_ms": 5.97047,
+            "unrelated_ms": 4.311768,
+            "slow_ms": 647.856804,
+            "follow_ms": 4.220781,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 36.345
+          },
+          {
+            "drain_ms": 9.555156,
+            "unrelated_ms": 0.749716,
+            "slow_ms": 637.802421,
+            "follow_ms": 2.219291,
+            "unread_when_sent": 117,
+            "server_cpu_ms": 35.879
+          },
+          {
+            "drain_ms": 12.088091,
+            "unrelated_ms": 17.752188,
+            "slow_ms": 639.551787,
+            "follow_ms": 4.135561,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 41.666
+          },
+          {
+            "drain_ms": 6.50925,
+            "unrelated_ms": 0.77331,
+            "slow_ms": 629.96714,
+            "follow_ms": 0.730779,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 24.69
+          },
+          {
+            "drain_ms": 14.282693,
+            "unrelated_ms": 0.770776,
+            "slow_ms": 630.041351,
+            "follow_ms": 9.958931,
+            "unread_when_sent": 93,
+            "server_cpu_ms": 31.393
+          },
+          {
+            "drain_ms": 106.469131,
+            "unrelated_ms": 4.293969,
+            "slow_ms": 680.883128,
+            "follow_ms": 97.104365,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 71.482
+          },
+          {
+            "drain_ms": 9.219082,
+            "unrelated_ms": 6.088652,
+            "slow_ms": 641.486937,
+            "follow_ms": 1.144799,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 34.36
+          },
+          {
+            "drain_ms": 5.755193,
+            "unrelated_ms": 13.602699,
+            "slow_ms": 664.507856,
+            "follow_ms": 2.474528,
+            "unread_when_sent": 75,
+            "server_cpu_ms": 98.424
+          },
+          {
+            "drain_ms": 6.533872,
+            "unrelated_ms": 5.174463,
+            "slow_ms": 629.416844,
+            "follow_ms": 0.76452,
+            "unread_when_sent": 111,
+            "server_cpu_ms": 48.799
+          },
+          {
+            "drain_ms": 5.62204,
+            "unrelated_ms": 0.681628,
+            "slow_ms": 631.444266,
+            "follow_ms": 5.493857,
+            "unread_when_sent": 120,
+            "server_cpu_ms": 31.533
+          }
+        ]
+      }
+    }
+  }
+}

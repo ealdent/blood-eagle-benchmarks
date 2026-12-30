@@ -1,0 +1,109 @@
+{
+  "revision": "97b0a86a5bd428cf675d05b4b5e4bb7099b5b0e7",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threads": "1",
+  "samples": [
+    {
+      "round": 1,
+      "role": "baseline",
+      "pin": "26ae59b9355383d648003ab72d9ed7c3403c4240",
+      "compiler": "blood 0.0.24 (store vintage #e480e909)",
+      "compiler_sha256": "d3a0e24a5fc91c127fc4adf8ea4be7aa233795ffec217e6ed886522de62c35c9",
+      "cold": {
+        "wall_ns": 586288810690,
+        "cpu_ns": 157582339000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 1317518597,
+        "cpu_ns": 491771000,
+        "output": "ok: check"
+      }
+    },
+    {
+      "round": 1,
+      "role": "candidate",
+      "pin": "97b0a86a5bd428cf675d05b4b5e4bb7099b5b0e7",
+      "compiler": "blood 0.0.25 (store vintage #e480e909)",
+      "compiler_sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de",
+      "cold": {
+        "wall_ns": 433897695771,
+        "cpu_ns": 171270265000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 649950517,
+        "cpu_ns": 335441000,
+        "output": "ok: check"
+      }
+    },
+    {
+      "round": 2,
+      "role": "candidate",
+      "pin": "97b0a86a5bd428cf675d05b4b5e4bb7099b5b0e7",
+      "compiler": "blood 0.0.25 (store vintage #e480e909)",
+      "compiler_sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de",
+      "cold": {
+        "wall_ns": 612550654837,
+        "cpu_ns": 183529498000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 1348099554,
+        "cpu_ns": 407210000,
+        "output": "ok: check"
+      }
+    },
+    {
+      "round": 2,
+      "role": "baseline",
+      "pin": "26ae59b9355383d648003ab72d9ed7c3403c4240",
+      "compiler": "blood 0.0.24 (store vintage #e480e909)",
+      "compiler_sha256": "d3a0e24a5fc91c127fc4adf8ea4be7aa233795ffec217e6ed886522de62c35c9",
+      "cold": {
+        "wall_ns": 474199495154,
+        "cpu_ns": 195811967000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 2686651220,
+        "cpu_ns": 818972000,
+        "output": "ok: check"
+      }
+    },
+    {
+      "round": 3,
+      "role": "baseline",
+      "pin": "26ae59b9355383d648003ab72d9ed7c3403c4240",
+      "compiler": "blood 0.0.24 (store vintage #e480e909)",
+      "compiler_sha256": "d3a0e24a5fc91c127fc4adf8ea4be7aa233795ffec217e6ed886522de62c35c9",
+      "cold": {
+        "wall_ns": 561055543670,
+        "cpu_ns": 210674240000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 762594695,
+        "cpu_ns": 254170000,
+        "output": "ok: check"
+      }
+    },
+    {
+      "round": 3,
+      "role": "candidate",
+      "pin": "97b0a86a5bd428cf675d05b4b5e4bb7099b5b0e7",
+      "compiler": "blood 0.0.25 (store vintage #e480e909)",
+      "compiler_sha256": "1b4f8035447afe307ce1c48239579948ddab8b0014e09f44661e7eafd63192de",
+      "cold": {
+        "wall_ns": 311557840284,
+        "cpu_ns": 162656184000,
+        "output": "ok: check"
+      },
+      "warm": {
+        "wall_ns": 347156493,
+        "cpu_ns": 211782000,
+        "output": "ok: check"
+      }
+    }
+  ]
+}

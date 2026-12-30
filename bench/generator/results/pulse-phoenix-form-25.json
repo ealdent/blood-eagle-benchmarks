@@ -1,0 +1,368 @@
+{
+  "revision": "589918a51acd2b6f5207c17f84ee0e9a1c52ee58",
+  "compiler": "blood 0.0.25 (store vintage #e480e909)",
+  "server_sha256": "316c1a27d928ced8ac73ac1c070a5a30bf69b0435ab8c4c854bd1012b77e1bc0",
+  "eagle_sha256": "c2ee1c29b3a5ceca7c91041a039b161393e4718ecc1aa6a42944062254dae206",
+  "initial_rows": 20,
+  "http_workers": 4,
+  "threads": 2,
+  "samples": 24,
+  "idle_seconds": 65,
+  "warmup": 2,
+  "idle_ms": 65004.647538000005,
+  "browser": "156.0.8078.79",
+  "books": {
+    "mode": "push",
+    "p50_ms": 124.89428100000077,
+    "p95_ms": 203.52628599999298,
+    "max_ms": 286.2352150000079,
+    "mount": {
+      "refreshes": 1,
+      "hints": 0,
+      "socket_messages": 2,
+      "socket_bytes": 100,
+      "request_bytes": 119,
+      "reply_bytes": 96
+    },
+    "idle": {
+      "refreshes": 1,
+      "hints": 0,
+      "socket_messages": 8,
+      "socket_bytes": 388,
+      "request_bytes": 119,
+      "reply_bytes": 96
+    },
+    "warmup": {
+      "refreshes": 2,
+      "hints": 2,
+      "socket_messages": 2,
+      "socket_bytes": 72,
+      "request_bytes": 238,
+      "reply_bytes": 412
+    },
+    "measured": {
+      "refreshes": 25,
+      "hints": 24,
+      "socket_messages": 32,
+      "socket_bytes": 1252,
+      "request_bytes": 2994,
+      "reply_bytes": 5095
+    }
+  },
+  "notes": {
+    "mode": "phoenix",
+    "p50_ms": 126.32606400000805,
+    "p95_ms": 180.21325999998953,
+    "max_ms": 285.4217309999949,
+    "mount": {
+      "refreshes": 0,
+      "hints": 0,
+      "socket_messages": 8,
+      "socket_bytes": 6319,
+      "request_bytes": 0,
+      "reply_bytes": 0
+    },
+    "idle": {
+      "refreshes": 0,
+      "hints": 0,
+      "socket_messages": 6,
+      "socket_bytes": 559,
+      "request_bytes": 0,
+      "reply_bytes": 0
+    },
+    "warmup": {
+      "refreshes": 0,
+      "hints": 2,
+      "socket_messages": 6,
+      "socket_bytes": 1314,
+      "request_bytes": 0,
+      "reply_bytes": 0
+    },
+    "measured": {
+      "refreshes": 0,
+      "hints": 24,
+      "socket_messages": 78,
+      "socket_bytes": 16343,
+      "request_bytes": 0,
+      "reply_bytes": 0
+    }
+  },
+  "decoded_asset_bytes": {
+    "books": {
+      "/pulse/books": 3682,
+      "/pulse/books/client.js": 26584
+    },
+    "notes": {
+      "/pulse/notes": 5229,
+      "/pulse/notes/client.js": 1760,
+      "/assets/pulse/phoenix.js": 59290,
+      "/assets/pulse/phoenix_live_view.js": 238928
+    }
+  },
+  "samples_by_pair": [
+    {
+      "delay_ms": 3698,
+      "books": {
+        "response_ms": 57.56292699999176,
+        "display_ms": 203.52628599999298
+      },
+      "notes": {
+        "response_ms": 24.050468000001274,
+        "display_ms": 112.5493060000008
+      }
+    },
+    {
+      "delay_ms": 797,
+      "notes": {
+        "response_ms": 40.012115000005,
+        "display_ms": 142.87446000000637
+      },
+      "books": {
+        "response_ms": 39.008302000002004,
+        "display_ms": 167.67677200000617
+      }
+    },
+    {
+      "delay_ms": 2596,
+      "books": {
+        "response_ms": 127.0666690000071,
+        "display_ms": 286.2352150000079
+      },
+      "notes": {
+        "response_ms": 105.87615499999083,
+        "display_ms": 285.4217309999949
+      }
+    },
+    {
+      "delay_ms": 4395,
+      "notes": {
+        "response_ms": 13.500329999995301,
+        "display_ms": 102.53100299999642
+      },
+      "books": {
+        "response_ms": 8.734823999999207,
+        "display_ms": 106.8246749999962
+      }
+    },
+    {
+      "delay_ms": 1494,
+      "books": {
+        "response_ms": 19.767040999999153,
+        "display_ms": 126.62130500000785
+      },
+      "notes": {
+        "response_ms": 16.84302200000093,
+        "display_ms": 127.29001799999969
+      }
+    },
+    {
+      "delay_ms": 3293,
+      "notes": {
+        "response_ms": 14.763252000004286,
+        "display_ms": 108.77005900000222
+      },
+      "books": {
+        "response_ms": 27.507936000009067,
+        "display_ms": 115.24706600001082
+      }
+    },
+    {
+      "delay_ms": 392,
+      "books": {
+        "response_ms": 16.632171000004746,
+        "display_ms": 120.88277300000482
+      },
+      "notes": {
+        "response_ms": 16.66265700000804,
+        "display_ms": 128.88467100000707
+      }
+    },
+    {
+      "delay_ms": 2191,
+      "notes": {
+        "response_ms": 14.649806000001263,
+        "display_ms": 110.54431100000511
+      },
+      "books": {
+        "response_ms": 16.062611000001198,
+        "display_ms": 138.5904989999981
+      }
+    },
+    {
+      "delay_ms": 3990,
+      "books": {
+        "response_ms": 9.929277999995975,
+        "display_ms": 111.5516779999889
+      },
+      "notes": {
+        "response_ms": 13.540791999999783,
+        "display_ms": 121.98972499999218
+      }
+    },
+    {
+      "delay_ms": 1089,
+      "notes": {
+        "response_ms": 13.396330000003218,
+        "display_ms": 120.30128200000036
+      },
+      "books": {
+        "response_ms": 13.764055999999982,
+        "display_ms": 119.92657199999667
+      }
+    },
+    {
+      "delay_ms": 2888,
+      "books": {
+        "response_ms": 19.12127899999905,
+        "display_ms": 124.89428100000077
+      },
+      "notes": {
+        "response_ms": 17.01771399998688,
+        "display_ms": 122.1871179999871
+      }
+    },
+    {
+      "delay_ms": 4687,
+      "notes": {
+        "response_ms": 7.698646999997436,
+        "display_ms": 103.89752600000065
+      },
+      "books": {
+        "response_ms": 9.286361999998917,
+        "display_ms": 101.55740499999956
+      }
+    },
+    {
+      "delay_ms": 1786,
+      "books": {
+        "response_ms": 14.022668999998132,
+        "display_ms": 110.85668100000476
+      },
+      "notes": {
+        "response_ms": 10.199024000001373,
+        "display_ms": 110.70053200000257
+      }
+    },
+    {
+      "delay_ms": 3585,
+      "notes": {
+        "response_ms": 20.442049999997835,
+        "display_ms": 131.93591200000083
+      },
+      "books": {
+        "response_ms": 21.53620800000499,
+        "display_ms": 126.46963399999368
+      }
+    },
+    {
+      "delay_ms": 684,
+      "books": {
+        "response_ms": 11.735753000000841,
+        "display_ms": 175.26138699999137
+      },
+      "notes": {
+        "response_ms": 14.51341399998637,
+        "display_ms": 180.21325999998953
+      }
+    },
+    {
+      "delay_ms": 2483,
+      "notes": {
+        "response_ms": 15.545062000004691,
+        "display_ms": 137.70522200000414
+      },
+      "books": {
+        "response_ms": 14.212228000003961,
+        "display_ms": 133.28948199999286
+      }
+    },
+    {
+      "delay_ms": 4282,
+      "books": {
+        "response_ms": 22.163730000000214,
+        "display_ms": 115.75654799999029
+      },
+      "notes": {
+        "response_ms": 21.18277100000705,
+        "display_ms": 126.32606400000805
+      }
+    },
+    {
+      "delay_ms": 1381,
+      "notes": {
+        "response_ms": 21.431471999996575,
+        "display_ms": 154.0869909999892
+      },
+      "books": {
+        "response_ms": 19.391529000000446,
+        "display_ms": 120.97583700000541
+      }
+    },
+    {
+      "delay_ms": 3180,
+      "books": {
+        "response_ms": 16.127602000007755,
+        "display_ms": 131.20975400001043
+      },
+      "notes": {
+        "response_ms": 15.737502000003587,
+        "display_ms": 130.3932860000059
+      }
+    },
+    {
+      "delay_ms": 279,
+      "notes": {
+        "response_ms": 11.925111000004108,
+        "display_ms": 138.3844250000111
+      },
+      "books": {
+        "response_ms": 8.174831000011181,
+        "display_ms": 126.60926900000777
+      }
+    },
+    {
+      "delay_ms": 2078,
+      "books": {
+        "response_ms": 9.756708999993862,
+        "display_ms": 115.76644700000179
+      },
+      "notes": {
+        "response_ms": 17.360449999992852,
+        "display_ms": 101.79120199999306
+      }
+    },
+    {
+      "delay_ms": 3877,
+      "notes": {
+        "response_ms": 14.411999999982072,
+        "display_ms": 150.09018599998672
+      },
+      "books": {
+        "response_ms": 18.684978999983286,
+        "display_ms": 143.80139399998006
+      }
+    },
+    {
+      "delay_ms": 976,
+      "books": {
+        "response_ms": 18.541791000025114,
+        "display_ms": 110.07834300000104
+      },
+      "notes": {
+        "response_ms": 10.150110999995377,
+        "display_ms": 101.38577199997962
+      }
+    },
+    {
+      "delay_ms": 2775,
+      "notes": {
+        "response_ms": 18.443430000013905,
+        "display_ms": 148.56851300000562
+      },
+      "books": {
+        "response_ms": 12.691400000010617,
+        "display_ms": 163.82163500000024
+      }
+    }
+  ]
+}

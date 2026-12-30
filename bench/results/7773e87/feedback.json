@@ -1,0 +1,39 @@
+{
+  "revision": "7773e872588f6e543b25da3817c6e65eea06aaba",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "blood": "blood 0.0.23 (#304e45c1, store vintage #ce5d0f30)",
+  "clean_build": {
+    "command": [
+      "blood",
+      "build",
+      "catalog.main",
+      "-o",
+      "./catalog"
+    ],
+    "elapsed_ns": 68669861207,
+    "summary": "ok: built catalog.main -> ./catalog"
+  },
+  "first_test": {
+    "command": [
+      "blood",
+      "test",
+      "examples/catalog"
+    ],
+    "elapsed_ns": 20070215674,
+    "summary": "ok listed=0 picked=13 executed=13 passed=13 failed=0 skipped=0 refused=0"
+  },
+  "edit": {
+    "file": "examples/catalog/reference.blood",
+    "before": "raw.is_empty()",
+    "after": "raw.len() == 0"
+  },
+  "retest": {
+    "command": [
+      "blood",
+      "test",
+      "examples/catalog"
+    ],
+    "elapsed_ns": 3443842768,
+    "summary": "ok listed=0 picked=13 executed=11 passed=13 failed=0 skipped=0 refused=0 cached=2"
+  }
+}
